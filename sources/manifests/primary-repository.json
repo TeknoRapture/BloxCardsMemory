@@ -1,0 +1,1037 @@
+{
+  "schema_version": "1.0",
+  "source_id": "i0mu-bloxcards-66ae8cd",
+  "repository": "I0MU/BloxCards",
+  "url": "https://github.com/I0MU/BloxCards",
+  "description": "Roblox card game remake for playtesting",
+  "source_role": "UNOFFICIAL_PLAYTEST_REMAKE",
+  "default_branch": "main",
+  "commit": "66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+  "commit_url": "https://github.com/I0MU/BloxCards/commit/66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+  "commit_timestamp_utc": "2026-11-11T22:54:11Z",
+  "repository_pushed_at_utc": "2026-11-11T22:58:34Z",
+  "retrieved_on": "2026-12-14",
+  "live_verified_on": null,
+  "tree_manifest": "sources/manifests/i0mu-tree.json",
+  "tree_entries": 1298,
+  "tree_blob_files": 916,
+  "tree_truncated": false,
+  "license": {
+    "github_detected_license": null,
+    "repository_license_file_found": false,
+    "redistribution_permission": "NOT_ESTABLISHED",
+    "policy": "Keep raw source in ignored cache; publish source references and derived factual metadata. No upstream code, artwork, flavor text, or bulk effect prose is rehosted."
+  },
+  "canonical_import_report": "sources/manifests/import-report.json",
+  "import_coverage_summary": {
+    "current_live_card_count": null,
+    "current_live_completeness": "UNKNOWN",
+    "distinct_display_names_including_variants": 7109,
+    "distinct_top_level_display_names": 3764,
+    "library_files": 31,
+    "nested_alt_definitions": 4244,
+    "runtime_generated_foil_records_imported": 0,
+    "settings_files": 13,
+    "top_level_definitions": 4378,
+    "total_source_records": 8622,
+    "unique_source_keys_including_variants": 8622,
+    "unique_top_level_source_keys": 4378
+  },
+  "import_status_counts": {
+    "UNKNOWN": 8073,
+    "UNRELEASED_PLAYTEST": 549
+  },
+  "source_libraries_and_packs": "database/sets/source-libraries.json",
+  "pack_record_count": 30,
+  "libraries_with_static_pack_bindings": 12,
+  "pack_interpretation": "Internal source libraries and display pack names are different concepts. A binding is snapshot evidence, not current release or acquisition verification.",
+  "floor_mode_presets": [
+    {
+      "name": "Overseers",
+      "distinct_source_entries": 17,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L6-L27",
+        "blob_verified": true,
+        "line_start": 6,
+        "line_end": 27
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Redcliffs",
+      "distinct_source_entries": 13,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L28-L45",
+        "blob_verified": true,
+        "line_start": 28,
+        "line_end": 45
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Korblox",
+      "distinct_source_entries": 19,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L46-L69",
+        "blob_verified": true,
+        "line_start": 46,
+        "line_end": 69
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Doge",
+      "distinct_source_entries": 14,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L70-L88",
+        "blob_verified": true,
+        "line_start": 70,
+        "line_end": 88
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Arkhive",
+      "distinct_source_entries": 13,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L89-L106",
+        "blob_verified": true,
+        "line_start": 89,
+        "line_end": 106
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "CRP",
+      "distinct_source_entries": 13,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L107-L124",
+        "blob_verified": true,
+        "line_start": 107,
+        "line_end": 124
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Lordbreakers",
+      "distinct_source_entries": 14,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L125-L143",
+        "blob_verified": true,
+        "line_start": 125,
+        "line_end": 143
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "NeFoCo",
+      "distinct_source_entries": 15,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L144-L163",
+        "blob_verified": true,
+        "line_start": 144,
+        "line_end": 163
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Plurral",
+      "distinct_source_entries": 14,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L164-L182",
+        "blob_verified": true,
+        "line_start": 164,
+        "line_end": 182
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Smiley Familey",
+      "distinct_source_entries": 17,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L183-L204",
+        "blob_verified": true,
+        "line_start": 183,
+        "line_end": 204
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Infurnished",
+      "distinct_source_entries": 17,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L205-L226",
+        "blob_verified": true,
+        "line_start": 205,
+        "line_end": 226
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Toys",
+      "distinct_source_entries": 15,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L227-L246",
+        "blob_verified": true,
+        "line_start": 227,
+        "line_end": 246
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Bees",
+      "distinct_source_entries": 14,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L247-L265",
+        "blob_verified": true,
+        "line_start": 247,
+        "line_end": 265
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Meeboids",
+      "distinct_source_entries": 17,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L266-L287",
+        "blob_verified": true,
+        "line_start": 266,
+        "line_end": 287
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Alar",
+      "distinct_source_entries": 19,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L288-L311",
+        "blob_verified": true,
+        "line_start": 288,
+        "line_end": 311
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Noobs",
+      "distinct_source_entries": 13,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L312-L329",
+        "blob_verified": true,
+        "line_start": 312,
+        "line_end": 329
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "The Federation",
+      "distinct_source_entries": 14,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L330-L348",
+        "blob_verified": true,
+        "line_start": 330,
+        "line_end": 348
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Resistance",
+      "distinct_source_entries": 18,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L349-L371",
+        "blob_verified": true,
+        "line_start": 349,
+        "line_end": 371
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Grinders",
+      "distinct_source_entries": 14,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L372-L390",
+        "blob_verified": true,
+        "line_start": 372,
+        "line_end": 390
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Team Dimensionia",
+      "distinct_source_entries": 16,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L391-L411",
+        "blob_verified": true,
+        "line_start": 391,
+        "line_end": 411
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Mekas",
+      "distinct_source_entries": 16,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L412-L432",
+        "blob_verified": true,
+        "line_start": 412,
+        "line_end": 432
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Stars",
+      "distinct_source_entries": 16,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L433-L453",
+        "blob_verified": true,
+        "line_start": 433,
+        "line_end": 453
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Egg Emporium",
+      "distinct_source_entries": 16,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L454-L474",
+        "blob_verified": true,
+        "line_start": 454,
+        "line_end": 474
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Robloxia Pet Shelter",
+      "distinct_source_entries": 16,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L475-L495",
+        "blob_verified": true,
+        "line_start": 475,
+        "line_end": 495
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Vagabonds",
+      "distinct_source_entries": 19,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L496-L519",
+        "blob_verified": true,
+        "line_start": 496,
+        "line_end": 519
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Bioblades",
+      "distinct_source_entries": 14,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L520-L538",
+        "blob_verified": true,
+        "line_start": 520,
+        "line_end": 538
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Babylon",
+      "distinct_source_entries": 15,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L539-L558",
+        "blob_verified": true,
+        "line_start": 539,
+        "line_end": 558
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Yourei",
+      "distinct_source_entries": 18,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L559-L581",
+        "blob_verified": true,
+        "line_start": 559,
+        "line_end": 581
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "World of Wood",
+      "distinct_source_entries": 15,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L582-L601",
+        "blob_verified": true,
+        "line_start": 582,
+        "line_end": 601
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Dwarves",
+      "distinct_source_entries": 14,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L602-L620",
+        "blob_verified": true,
+        "line_start": 602,
+        "line_end": 620
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Orinthians",
+      "distinct_source_entries": 14,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L621-L639",
+        "blob_verified": true,
+        "line_start": 621,
+        "line_end": 639
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Anthrested",
+      "distinct_source_entries": 18,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L640-L662",
+        "blob_verified": true,
+        "line_start": 640,
+        "line_end": 662
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Neodragons",
+      "distinct_source_entries": 17,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L663-L684",
+        "blob_verified": true,
+        "line_start": 663,
+        "line_end": 684
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Awesome Weapons Guys",
+      "distinct_source_entries": 15,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L685-L704",
+        "blob_verified": true,
+        "line_start": 685,
+        "line_end": 704
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Mega Hunters",
+      "distinct_source_entries": 17,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L705-L726",
+        "blob_verified": true,
+        "line_start": 705,
+        "line_end": 726
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Dubious",
+      "distinct_source_entries": 20,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L727-L751",
+        "blob_verified": true,
+        "line_start": 727,
+        "line_end": 751
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Shinies",
+      "distinct_source_entries": 12,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L752-L768",
+        "blob_verified": true,
+        "line_start": 752,
+        "line_end": 768
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Flaws",
+      "distinct_source_entries": 13,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L769-L786",
+        "blob_verified": true,
+        "line_start": 769,
+        "line_end": 786
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Continued",
+      "distinct_source_entries": 13,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L787-L804",
+        "blob_verified": true,
+        "line_start": 787,
+        "line_end": 804
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    },
+    {
+      "name": "Spiral",
+      "distinct_source_entries": 13,
+      "card_quantity": 40,
+      "source": {
+        "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+        "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+        "size_bytes": 18449,
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua#L805-L822",
+        "blob_verified": true,
+        "line_start": 805,
+        "line_end": 822
+      },
+      "scope": "FLOOR_MODE_PRESET",
+      "status": "SOURCE_SNAPSHOT_ONLY",
+      "current_availability": "UNKNOWN"
+    }
+  ],
+  "quest_inventory": {
+    "source": {
+      "path": "ReplicatedStorage/Quest/AllQuests.lua",
+      "blob_sha": "31b2eb32aaad0e543fea869bd4b209122f9fb689",
+      "size_bytes": 192041,
+      "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Quest/AllQuests.lua",
+      "blob_verified": true
+    },
+    "category_entry_counts": {
+      "Achievements": 223,
+      "Story": 48,
+      "Seasonals": 13,
+      "Metaverse": 156,
+      "Milestones": 0,
+      "Progression": 14,
+      "Hidden": 34
+    },
+    "total_category_entries": 488,
+    "task_definition_count": 10,
+    "current_availability": "UNKNOWN"
+  },
+  "patch_note_inventory": {
+    "source": {
+      "path": "ReplicatedStorage/NewPatchNotes.lua",
+      "blob_sha": "b0198dd2ba9175d726c89f530b40a34ea6a3e08e",
+      "size_bytes": 211473,
+      "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/NewPatchNotes.lua",
+      "blob_verified": true
+    },
+    "authored_entries": 31,
+    "effective_keys": 30,
+    "duplicate_keys": [
+      "24"
+    ],
+    "duplicate_entry_metadata": [
+      {
+        "key": 24,
+        "title": "Demon Wars Preparation Patch",
+        "date_text": "August 21st 2026",
+        "line_start": 2262,
+        "line_end": 2402
+      },
+      {
+        "key": 24,
+        "title": "Post-Demon Wars Snipe Patch",
+        "date_text": "September 6th 2026",
+        "line_start": 2403,
+        "line_end": 2411
+      }
+    ],
+    "latest_explicit_date": "2026-10-16",
+    "latest_explicit_date_text": "October 16th 2026",
+    "latest_title": "Spooky Bowls Balance Patch",
+    "is_current_patch_feed": false
+  },
+  "source_files": [
+    {
+      "path": "ReplicatedStorage/Packs.lua",
+      "blob_sha": "6940eb1b4c47877eab25b2bf8f22eda51acb0982",
+      "size_bytes": 54513,
+      "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Packs.lua",
+      "blob_verified": true,
+      "purpose": "Snapshot pack names, library references, explicit card lists, flags and prices."
+    },
+    {
+      "path": "ReplicatedStorage/CardLibrary.lua",
+      "blob_sha": "b582dcfbbca35396caa555c8eff901191be5d119",
+      "size_bytes": 7324,
+      "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary.lua",
+      "blob_verified": true,
+      "purpose": "Loader, settings application, alternate variants and runtime-generated foils; not executed."
+    },
+    {
+      "path": "ReplicatedStorage/CardStats.lua",
+      "blob_sha": "f3c03895585f94802ed65d5e3791e4997e7efe8e",
+      "size_bytes": 2632,
+      "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardStats.lua",
+      "blob_verified": true,
+      "purpose": "Snapshot catalogue statistics helper; not evidence of live drop odds."
+    },
+    {
+      "path": "ReplicatedStorage/AutoCost.lua",
+      "blob_sha": "504992bf6c8b646b1f3f4e2d43b0730d7c61e0c6",
+      "size_bytes": 2435,
+      "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/AutoCost.lua",
+      "blob_verified": true,
+      "purpose": "Cost display formatting, not payment or alternate-cost rules."
+    },
+    {
+      "path": "ReplicatedStorage/FloorMode/FloorDecks.lua",
+      "blob_sha": "9c897058ebba433397616222203b77e7b560ac93",
+      "size_bytes": 18449,
+      "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/FloorMode/FloorDecks.lua",
+      "blob_verified": true,
+      "purpose": "Forty floor-mode preset deck tables, not automatically current shop or NPC lists."
+    },
+    {
+      "path": "ReplicatedStorage/Quest/AllQuests.lua",
+      "blob_sha": "31b2eb32aaad0e543fea869bd4b209122f9fb689",
+      "size_bytes": 192041,
+      "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Quest/AllQuests.lua",
+      "blob_verified": true,
+      "purpose": "Snapshot quest categories and rewards."
+    },
+    {
+      "path": "ReplicatedStorage/Quest/AllTasks.lua",
+      "blob_sha": "38d4e76ce264e7bfb884f9d4c30d473d15cf59dd",
+      "size_bytes": 1769,
+      "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Quest/AllTasks.lua",
+      "blob_verified": true,
+      "purpose": "Ten snapshot task definitions; not a complete current beginner-task guide."
+    },
+    {
+      "path": "ReplicatedStorage/NewPatchNotes.lua",
+      "blob_sha": "b0198dd2ba9175d726c89f530b40a34ea6a3e08e",
+      "size_bytes": 211473,
+      "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/NewPatchNotes.lua",
+      "blob_verified": true,
+      "purpose": "Historical patch announcements through the latest explicit October 16, 2026 entry."
+    },
+    {
+      "path": "ReplicatedFirst/Main Nieuw/Shop/MainOffers.lua",
+      "blob_sha": "2a51c74cf54674561f9b68af1541390b7ba864e0",
+      "size_bytes": 88179,
+      "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedFirst/Main%20Nieuw/Shop/MainOffers.lua",
+      "blob_verified": true,
+      "purpose": "Shop client and offer identifiers; some contents fetched from a server at runtime."
+    },
+    {
+      "path": "ServerScriptService/Handlers/Deckhandlers.lua",
+      "blob_sha": "43bfba978d5077845801ffd9a2b07a80116a8b0f",
+      "size_bytes": 6400,
+      "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ServerScriptService/Handlers/Deckhandlers.lua",
+      "blob_verified": true,
+      "purpose": "Remake deck handlers with an explicitly guessed starter fallback."
+    },
+    {
+      "path": "ServerScriptService/Modules/DeckUtil.lua",
+      "blob_sha": "ba62c5fc0af60b15109a0b64351587dc2ecff1da",
+      "size_bytes": 4823,
+      "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ServerScriptService/Modules/DeckUtil.lua",
+      "blob_verified": true,
+      "purpose": "Remake deck helpers; do not promote legality assumptions to current official rules."
+    },
+    {
+      "path": "ServerScriptService/Handlers/Battlehandlers.lua",
+      "blob_sha": "beb716dfbf3731a749f94568e42a7b958a707c25",
+      "size_bytes": 356121,
+      "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ServerScriptService/Handlers/Battlehandlers.lua",
+      "blob_verified": true,
+      "purpose": "Approximate remake battle implementation with unsupported operation handling."
+    },
+    {
+      "path": "ReplicatedStorage/Battle.lua",
+      "blob_sha": "5c45fe3217793d94761909a9ef04344d7e6fa89b",
+      "size_bytes": 212002,
+      "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Battle.lua",
+      "blob_verified": true,
+      "purpose": "Battle client; not authoritative server resolution."
+    },
+    {
+      "path": "ReplicatedStorage/Effects.lua",
+      "blob_sha": "2467810c251a9798a44d13b0c1e7643abb30cb66",
+      "size_bytes": 442954,
+      "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Effects.lua",
+      "blob_verified": true,
+      "purpose": "Effects-related client/source reference; not independently validated official rules."
+    },
+    {
+      "path": "ReplicatedStorage/EffectsService.lua",
+      "blob_sha": "5d703082ce1de142e317951d0a4a27835d7389f4",
+      "size_bytes": 54142,
+      "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/EffectsService.lua",
+      "blob_verified": true,
+      "purpose": "Effects-related client/source reference; not independently validated official rules."
+    }
+  ],
+  "known_name_probes": [
+    {
+      "query": "Witch Inquisitor",
+      "method": "CASE_SENSITIVE_LITERAL_STRING_SCAN",
+      "scan_scope": "31 top-level CardLibrary Lua files",
+      "result": "NO_EXACT_LITERAL_TEXT_FOUND",
+      "hits": [],
+      "does_not_establish": "Live existence, release status, unique card identity, or the absence of an alias."
+    },
+    {
+      "query": "Aenigma Scholar",
+      "method": "CASE_SENSITIVE_LITERAL_STRING_SCAN",
+      "scan_scope": "31 top-level CardLibrary Lua files",
+      "result": "NO_EXACT_LITERAL_TEXT_FOUND",
+      "hits": [],
+      "does_not_establish": "Live existence, release status, unique card identity, or the absence of an alias."
+    },
+    {
+      "query": "Aenigmatic Scholar",
+      "method": "CASE_SENSITIVE_LITERAL_STRING_SCAN",
+      "scan_scope": "31 top-level CardLibrary Lua files",
+      "result": "NO_EXACT_LITERAL_TEXT_FOUND",
+      "hits": [],
+      "does_not_establish": "Live existence, release status, unique card identity, or the absence of an alias."
+    },
+    {
+      "query": "Studbomb",
+      "method": "CASE_SENSITIVE_LITERAL_STRING_SCAN",
+      "scan_scope": "31 top-level CardLibrary Lua files",
+      "result": "NO_EXACT_LITERAL_TEXT_FOUND",
+      "hits": [],
+      "does_not_establish": "Live existence, release status, unique card identity, or the absence of an alias."
+    },
+    {
+      "query": "Defiled Dogsbody",
+      "method": "CASE_SENSITIVE_LITERAL_STRING_SCAN",
+      "scan_scope": "31 top-level CardLibrary Lua files",
+      "result": "NO_EXACT_LITERAL_TEXT_FOUND",
+      "hits": [],
+      "does_not_establish": "Live existence, release status, unique card identity, or the absence of an alias."
+    },
+    {
+      "query": "Akitopharan Mortomigrant",
+      "method": "CASE_SENSITIVE_LITERAL_STRING_SCAN",
+      "scan_scope": "31 top-level CardLibrary Lua files",
+      "result": "NO_EXACT_LITERAL_TEXT_FOUND",
+      "hits": [],
+      "does_not_establish": "Live existence, release status, unique card identity, or the absence of an alias."
+    },
+    {
+      "query": "Urbis, the Holy Isles",
+      "method": "CASE_SENSITIVE_LITERAL_STRING_SCAN",
+      "scan_scope": "31 top-level CardLibrary Lua files",
+      "result": "NO_EXACT_LITERAL_TEXT_FOUND",
+      "hits": [],
+      "does_not_establish": "Live existence, release status, unique card identity, or the absence of an alias."
+    },
+    {
+      "query": "Civilised Brute",
+      "method": "CASE_SENSITIVE_LITERAL_STRING_SCAN",
+      "scan_scope": "31 top-level CardLibrary Lua files",
+      "result": "NO_EXACT_LITERAL_TEXT_FOUND",
+      "hits": [],
+      "does_not_establish": "Live existence, release status, unique card identity, or the absence of an alias."
+    },
+    {
+      "query": "Herald of Court Susminstre",
+      "method": "CASE_SENSITIVE_LITERAL_STRING_SCAN",
+      "scan_scope": "31 top-level CardLibrary Lua files",
+      "result": "FOUND_LITERAL_TEXT",
+      "hits": [
+        {
+          "path": "ReplicatedStorage/CardLibrary/DWFuture.lua",
+          "line": 67
+        },
+        {
+          "path": "ReplicatedStorage/CardLibrary/DWFuture.lua",
+          "line": 69
+        }
+      ],
+      "does_not_establish": "Live existence, release status, unique card identity, or the absence of an alias."
+    },
+    {
+      "query": "Pathetic Oddsmaker",
+      "method": "CASE_SENSITIVE_LITERAL_STRING_SCAN",
+      "scan_scope": "31 top-level CardLibrary Lua files",
+      "result": "FOUND_LITERAL_TEXT",
+      "hits": [
+        {
+          "path": "ReplicatedStorage/CardLibrary/PitsWipma.lua",
+          "line": 2831
+        },
+        {
+          "path": "ReplicatedStorage/CardLibrary/PitsWipma.lua",
+          "line": 2833
+        },
+        {
+          "path": "ReplicatedStorage/CardLibrary/PitsWipma.lua",
+          "line": 2849
+        },
+        {
+          "path": "ReplicatedStorage/CardLibrary/PitsWipma.lua",
+          "line": 2851
+        },
+        {
+          "path": "ReplicatedStorage/CardLibrary/PitsWipma.lua",
+          "line": 2856
+        }
+      ],
+      "does_not_establish": "Live existence, release status, unique card identity, or the absence of an alias."
+    }
+  ],
+  "runtime_limitations": [
+    "The source is a playtesting remake, not verified official live server code.",
+    "Battlehandlers describes approximate behavior and skips unsupported operations; Debt and ActivateTrigger are absent from the supported-operation table.",
+    "Deckhandlers has a guessed fallback that constructs starters from StarterCard flags; it does not establish current official starter lists.",
+    "CardLibrary generates foils at runtime; the literal import does not enumerate those generated variants.",
+    "AutoCost formats displayed costs; it is not evidence that alternate-cost or Debt payment behavior is implemented."
+  ],
+  "evidence_notes": [
+    "mechanics/resources/debt.md#why-this-remake-cannot-validate-the-mechanic",
+    "research/unresolved/debt-questions.md#source-conflicts"
+  ],
+  "unknowns": [
+    "Complete current card roster, precise number missing, and exact current playable-card count.",
+    "Final released definitions corresponding to DWFuture entries and other playtest records.",
+    "Current event and NPC deck lists, purchase prices, pack pools, drop rates, and acquisition restrictions.",
+    "Authoritative resolution order and complete official engine semantics.",
+    "Upstream redistribution permission for source, artwork, and long prose."
+  ]
+}

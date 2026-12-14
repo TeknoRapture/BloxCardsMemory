@@ -1,0 +1,3 @@
+# Core acquisition, parsing, search, and wiki tools use the Python standard library.
+# This dependency validates the published JSON Schema during development.
+jsonschema>=4.23,<5

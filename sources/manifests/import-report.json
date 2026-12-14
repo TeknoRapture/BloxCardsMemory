@@ -1,0 +1,791 @@
+{
+  "checked_on": "2026-12-14",
+  "commit": "66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+  "coverage": {
+    "current_live_card_count": null,
+    "current_live_completeness": "UNKNOWN",
+    "distinct_display_names_including_variants": 7109,
+    "distinct_top_level_display_names": 3764,
+    "library_files": 31,
+    "nested_alt_definitions": 4244,
+    "runtime_generated_foil_records_imported": 0,
+    "settings_files": 13,
+    "top_level_definitions": 4378,
+    "total_source_records": 8622,
+    "unique_source_keys_including_variants": 8622,
+    "unique_top_level_source_keys": 4378
+  },
+  "duplicate_source_keys_across_libraries": [],
+  "importer_version": "1.0.0",
+  "libraries": [
+    {
+      "blob_sha": "9ac7ab599c747c90a0baee9725babd0636a95eb3",
+      "imported_records": 61,
+      "library": "AncientPool",
+      "nested_alt_definitions": 4,
+      "output": "database/cards/i0mu-66ae8cd/ancientpool.jsonl",
+      "output_bytes": 122707,
+      "output_sha256": "713f48ab92fd5c895e54812213c16d2653244971446cb7ce1ba1796b59e10cd7",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/AncientPool.lua",
+      "scope_counts": {
+        "TOKEN": 61
+      },
+      "settings_parse_issues": [],
+      "settings_path": null,
+      "settings_scalar_values": {},
+      "status_counts": {
+        "UNKNOWN": 61
+      },
+      "top_level_definitions": 57,
+      "top_level_distinct_display_names": 56
+    },
+    {
+      "blob_sha": "a1be2e0515c4246ad9f372512fd28b195363c688",
+      "imported_records": 0,
+      "library": "BalancePatchHolder",
+      "nested_alt_definitions": 0,
+      "output": "database/cards/i0mu-66ae8cd/balancepatchholder.jsonl",
+      "output_bytes": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/BalancePatchHolder.lua",
+      "scope_counts": {},
+      "settings_parse_issues": [],
+      "settings_path": "ReplicatedStorage/CardLibrary/BalancePatchHolder/Settings.lua",
+      "settings_scalar_values": {
+        "BalancePatch": true,
+        "PlayTest": true,
+        "QATEST": true
+      },
+      "status_counts": {},
+      "top_level_definitions": 0,
+      "top_level_distinct_display_names": 0
+    },
+    {
+      "blob_sha": "ec2838f61d3debd366f5ddb5c02227fa52d37927",
+      "imported_records": 515,
+      "library": "BeckonMaster",
+      "nested_alt_definitions": 312,
+      "output": "database/cards/i0mu-66ae8cd/beckonmaster.jsonl",
+      "output_bytes": 1089942,
+      "output_sha256": "51020ed3bc3fcdde48ee4e0641a256852bd32093d1d983ccc65b0a0695b8c774",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/BeckonMaster.lua",
+      "scope_counts": {
+        "TOKEN": 80,
+        "UNKNOWN": 435
+      },
+      "settings_parse_issues": [],
+      "settings_path": null,
+      "settings_scalar_values": {},
+      "status_counts": {
+        "UNKNOWN": 512,
+        "UNRELEASED_PLAYTEST": 3
+      },
+      "top_level_definitions": 203,
+      "top_level_distinct_display_names": 196
+    },
+    {
+      "blob_sha": "4545c19ea132998a60df62d792f5cea205b813ac",
+      "imported_records": 489,
+      "library": "BotCards",
+      "nested_alt_definitions": 17,
+      "output": "database/cards/i0mu-66ae8cd/botcards.jsonl",
+      "output_bytes": 1034800,
+      "output_sha256": "7dea50672ebcab32623ae3a103971f0d62a16c245d396f129f5891f09bd67d39",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/BotCards.lua",
+      "scope_counts": {
+        "NPC_EXCLUSIVE": 483,
+        "TOKEN": 6
+      },
+      "settings_parse_issues": [],
+      "settings_path": "ReplicatedStorage/CardLibrary/BotCards/Settings.lua",
+      "settings_scalar_values": {
+        "IsBotCard": true,
+        "Rarity": "Token"
+      },
+      "status_counts": {
+        "UNKNOWN": 486,
+        "UNRELEASED_PLAYTEST": 3
+      },
+      "top_level_definitions": 472,
+      "top_level_distinct_display_names": 423
+    },
+    {
+      "blob_sha": "4a3f6efca19c5e390bfbd68194a5599188c8593a",
+      "imported_records": 44,
+      "library": "CataclysmPool",
+      "nested_alt_definitions": 0,
+      "output": "database/cards/i0mu-66ae8cd/cataclysmpool.jsonl",
+      "output_bytes": 93879,
+      "output_sha256": "15425b0b0b9c91849d6f60040beabba5b46056e4a3069ab58658c1189f995a1f",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/CataclysmPool.lua",
+      "scope_counts": {
+        "TOKEN": 44
+      },
+      "settings_parse_issues": [],
+      "settings_path": "ReplicatedStorage/CardLibrary/CataclysmPool/Settings.lua",
+      "settings_scalar_values": {
+        "Fading": true,
+        "IsFromCataclysm": true,
+        "Rarity": "Token"
+      },
+      "status_counts": {
+        "UNKNOWN": 44
+      },
+      "top_level_definitions": 44,
+      "top_level_distinct_display_names": 25
+    },
+    {
+      "blob_sha": "1993f36c3ef8870cc846ad0dbecd9cf8cac8d287",
+      "imported_records": 225,
+      "library": "CityTrek",
+      "nested_alt_definitions": 51,
+      "output": "database/cards/i0mu-66ae8cd/citytrek.jsonl",
+      "output_bytes": 477300,
+      "output_sha256": "58e696cee438ab4635dc1febd25972590f7270d059b8b88ae365ad2768ee77b5",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/CityTrek.lua",
+      "scope_counts": {
+        "TOKEN": 225
+      },
+      "settings_parse_issues": [],
+      "settings_path": "ReplicatedStorage/CardLibrary/CityTrek/Settings.lua",
+      "settings_scalar_values": {
+        "Rarity": "Token"
+      },
+      "status_counts": {
+        "UNKNOWN": 213,
+        "UNRELEASED_PLAYTEST": 12
+      },
+      "top_level_definitions": 174,
+      "top_level_distinct_display_names": 170
+    },
+    {
+      "blob_sha": "bf96b95ca280aa50fcd81768b91117ac04cee8d7",
+      "imported_records": 253,
+      "library": "CommCards",
+      "nested_alt_definitions": 53,
+      "output": "database/cards/i0mu-66ae8cd/commcards.jsonl",
+      "output_bytes": 550398,
+      "output_sha256": "f9a4245440df8ba888434a5288111f402331faf30554992b0e3b4c4b61e0d313",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/CommCards.lua",
+      "scope_counts": {
+        "TOKEN": 74,
+        "UNKNOWN": 179
+      },
+      "settings_parse_issues": [],
+      "settings_path": "ReplicatedStorage/CardLibrary/CommCards/Settings.lua",
+      "settings_scalar_values": {
+        "PackDisplayOverride": "Hallow's Bargains Shop"
+      },
+      "status_counts": {
+        "UNKNOWN": 220,
+        "UNRELEASED_PLAYTEST": 33
+      },
+      "top_level_definitions": 200,
+      "top_level_distinct_display_names": 197
+    },
+    {
+      "blob_sha": "862b207edaaeafa6b6837ff18827b53982da877a",
+      "imported_records": 3,
+      "library": "DSA2TestLibrary",
+      "nested_alt_definitions": 1,
+      "output": "database/cards/i0mu-66ae8cd/dsa2testlibrary.jsonl",
+      "output_bytes": 6645,
+      "output_sha256": "1d533fa8d2015a21e79875cafd39f28c68460c3de2a3c67c3bccc6d7e6013e9e",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/DSA2TestLibrary.lua",
+      "scope_counts": {
+        "TEST_ONLY": 3
+      },
+      "settings_parse_issues": [],
+      "settings_path": "ReplicatedStorage/CardLibrary/DSA2TestLibrary/Settings.lua",
+      "settings_scalar_values": {
+        "InDSA2": true,
+        "PlayTest": true
+      },
+      "status_counts": {
+        "UNRELEASED_PLAYTEST": 3
+      },
+      "top_level_definitions": 2,
+      "top_level_distinct_display_names": 2
+    },
+    {
+      "blob_sha": "25f314b0584d8a20622c2c9d5fd194b282c8585a",
+      "imported_records": 32,
+      "library": "DWFuture",
+      "nested_alt_definitions": 4,
+      "output": "database/cards/i0mu-66ae8cd/dwfuture.jsonl",
+      "output_bytes": 68539,
+      "output_sha256": "a64f985695f07332e10cca7a6cf943c126d25d9311ea8a3f31b0952da8236321",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/DWFuture.lua",
+      "scope_counts": {
+        "TOKEN": 9,
+        "UNKNOWN": 23
+      },
+      "settings_parse_issues": [],
+      "settings_path": "ReplicatedStorage/CardLibrary/DWFuture/Settings.lua",
+      "settings_scalar_values": {
+        "InDemonWars": true,
+        "PlayTest": true
+      },
+      "status_counts": {
+        "UNRELEASED_PLAYTEST": 32
+      },
+      "top_level_definitions": 28,
+      "top_level_distinct_display_names": 28
+    },
+    {
+      "blob_sha": "0324d65fc5c7d66f2d85b3191594dbd63ea3a054",
+      "imported_records": 84,
+      "library": "DemonWars",
+      "nested_alt_definitions": 15,
+      "output": "database/cards/i0mu-66ae8cd/demonwars.jsonl",
+      "output_bytes": 180701,
+      "output_sha256": "2ee64e5fc2e1389e8402767cb3950bc513e2da697e3709cdc672bf9d37e1fb99",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/DemonWars.lua",
+      "scope_counts": {
+        "TOKEN": 19,
+        "UNKNOWN": 65
+      },
+      "settings_parse_issues": [],
+      "settings_path": "ReplicatedStorage/CardLibrary/DemonWars/Settings.lua",
+      "settings_scalar_values": {
+        "InDemonWars": true
+      },
+      "status_counts": {
+        "UNKNOWN": 84
+      },
+      "top_level_definitions": 69,
+      "top_level_distinct_display_names": 69
+    },
+    {
+      "blob_sha": "5620500077f05e37ec2ab89b94f3801c9bcf11d0",
+      "imported_records": 446,
+      "library": "DoomSpire",
+      "nested_alt_definitions": 148,
+      "output": "database/cards/i0mu-66ae8cd/doomspire.jsonl",
+      "output_bytes": 948338,
+      "output_sha256": "2ed8f8d4897b7c4ae02b2062cc870e49cbb4250919a6299e41945b95a686d695",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/DoomSpire.lua",
+      "scope_counts": {
+        "TOKEN": 120,
+        "UNKNOWN": 326
+      },
+      "settings_parse_issues": [],
+      "settings_path": null,
+      "settings_scalar_values": {},
+      "status_counts": {
+        "UNKNOWN": 444,
+        "UNRELEASED_PLAYTEST": 2
+      },
+      "top_level_definitions": 298,
+      "top_level_distinct_display_names": 297
+    },
+    {
+      "blob_sha": "c616c763cfcb4df51c16b53fb46cf786a9354723",
+      "imported_records": 204,
+      "library": "FluffleCards",
+      "nested_alt_definitions": 12,
+      "output": "database/cards/i0mu-66ae8cd/flufflecards.jsonl",
+      "output_bytes": 410966,
+      "output_sha256": "fc905066459764f4c284303eae726e13f97de6d8be97014fbd0c5498351c7f9d",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/FluffleCards.lua",
+      "scope_counts": {
+        "TOKEN": 159,
+        "UNKNOWN": 45
+      },
+      "settings_parse_issues": [],
+      "settings_path": null,
+      "settings_scalar_values": {},
+      "status_counts": {
+        "UNKNOWN": 190,
+        "UNRELEASED_PLAYTEST": 14
+      },
+      "top_level_definitions": 192,
+      "top_level_distinct_display_names": 170
+    },
+    {
+      "blob_sha": "b3cf5c56cb5674a63495b8e23377e58fc342911b",
+      "imported_records": 66,
+      "library": "HouseOfHorrors",
+      "nested_alt_definitions": 28,
+      "output": "database/cards/i0mu-66ae8cd/houseofhorrors.jsonl",
+      "output_bytes": 147396,
+      "output_sha256": "df87791332176c2ec628e2ce984dfab639e2ccb2a71b175a986f49a56a326273",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/HouseOfHorrors.lua",
+      "scope_counts": {
+        "TOKEN": 18,
+        "UNKNOWN": 48
+      },
+      "settings_parse_issues": [],
+      "settings_path": "ReplicatedStorage/CardLibrary/HouseOfHorrors/Settings.lua",
+      "settings_scalar_values": {
+        "PackDisplayOverride": "Metaverse Series: House of Horror"
+      },
+      "status_counts": {
+        "UNKNOWN": 64,
+        "UNRELEASED_PLAYTEST": 2
+      },
+      "top_level_definitions": 38,
+      "top_level_distinct_display_names": 37
+    },
+    {
+      "blob_sha": "3c30df7bf9c91933a173fd3e109f544eeb9d349f",
+      "imported_records": 247,
+      "library": "Living Worlds",
+      "nested_alt_definitions": 127,
+      "output": "database/cards/i0mu-66ae8cd/living-worlds.jsonl",
+      "output_bytes": 520759,
+      "output_sha256": "3e5442814b7a6d25d58e593fe9d4875ba48a9ab63e4b55472101be30e04ccfa0",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/Living Worlds.lua",
+      "scope_counts": {
+        "TOKEN": 247
+      },
+      "settings_parse_issues": [],
+      "settings_path": null,
+      "settings_scalar_values": {},
+      "status_counts": {
+        "UNKNOWN": 234,
+        "UNRELEASED_PLAYTEST": 13
+      },
+      "top_level_definitions": 120,
+      "top_level_distinct_display_names": 120
+    },
+    {
+      "blob_sha": "ebcd8b4060bcccedf9a072b33847e98e99dc4b2b",
+      "imported_records": 717,
+      "library": "LunarImpact",
+      "nested_alt_definitions": 400,
+      "output": "database/cards/i0mu-66ae8cd/lunarimpact.jsonl",
+      "output_bytes": 1511329,
+      "output_sha256": "42c45006ce752b876eb5578751ae96e7a33410bef094d4f5aa6ba1f9bd5103e9",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/LunarImpact.lua",
+      "scope_counts": {
+        "TOKEN": 115,
+        "UNKNOWN": 602
+      },
+      "settings_parse_issues": [],
+      "settings_path": null,
+      "settings_scalar_values": {},
+      "status_counts": {
+        "UNKNOWN": 717
+      },
+      "top_level_definitions": 317,
+      "top_level_distinct_display_names": 309
+    },
+    {
+      "blob_sha": "9fbec7a2b797d979c36941971eb20095e99f00f0",
+      "imported_records": 161,
+      "library": "MetaverseCards",
+      "nested_alt_definitions": 51,
+      "output": "database/cards/i0mu-66ae8cd/metaversecards.jsonl",
+      "output_bytes": 359037,
+      "output_sha256": "423a9b1a8d940c2b48b6bee966c48ed55f4655271c19195c4a13c21ae820cb63",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/MetaverseCards.lua",
+      "scope_counts": {
+        "TOKEN": 54,
+        "UNKNOWN": 107
+      },
+      "settings_parse_issues": [],
+      "settings_path": null,
+      "settings_scalar_values": {},
+      "status_counts": {
+        "UNKNOWN": 148,
+        "UNRELEASED_PLAYTEST": 13
+      },
+      "top_level_definitions": 110,
+      "top_level_distinct_display_names": 110
+    },
+    {
+      "blob_sha": "bbb0febd6dc4478bb5af86411aa0ce2a29558bf0",
+      "imported_records": 0,
+      "library": "MiscCards",
+      "nested_alt_definitions": 0,
+      "output": "database/cards/i0mu-66ae8cd/misccards.jsonl",
+      "output_bytes": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/MiscCards.lua",
+      "scope_counts": {},
+      "settings_parse_issues": [],
+      "settings_path": null,
+      "settings_scalar_values": {},
+      "status_counts": {},
+      "top_level_definitions": 0,
+      "top_level_distinct_display_names": 0
+    },
+    {
+      "blob_sha": "b41d0916f91b9a46131971bf805a7014ffe16639",
+      "imported_records": 29,
+      "library": "NPE",
+      "nested_alt_definitions": 4,
+      "output": "database/cards/i0mu-66ae8cd/npe.jsonl",
+      "output_bytes": 63329,
+      "output_sha256": "f776e3f22a961da33b8e03881f69b60313177ced116bc3837b21aebd7854a131",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/NPE.lua",
+      "scope_counts": {
+        "TOKEN": 11,
+        "UNKNOWN": 18
+      },
+      "settings_parse_issues": [],
+      "settings_path": "ReplicatedStorage/CardLibrary/NPE/Settings.lua",
+      "settings_scalar_values": {
+        "PackDisplayOverride": "Post Cataclysm"
+      },
+      "status_counts": {
+        "UNKNOWN": 13,
+        "UNRELEASED_PLAYTEST": 16
+      },
+      "top_level_definitions": 25,
+      "top_level_distinct_display_names": 25
+    },
+    {
+      "blob_sha": "041238583d73672edc2bb6df5100a3a796146fac",
+      "imported_records": 721,
+      "library": "NecroSyndicates",
+      "nested_alt_definitions": 454,
+      "output": "database/cards/i0mu-66ae8cd/necrosyndicates.jsonl",
+      "output_bytes": 1606969,
+      "output_sha256": "5b4183e7113828ff91f58101a3f4ab9496ee68432dfc4469fd083de25482ff4d",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/NecroSyndicates.lua",
+      "scope_counts": {
+        "TOKEN": 64,
+        "UNKNOWN": 657
+      },
+      "settings_parse_issues": [],
+      "settings_path": null,
+      "settings_scalar_values": {},
+      "status_counts": {
+        "UNKNOWN": 721
+      },
+      "top_level_definitions": 267,
+      "top_level_distinct_display_names": 267
+    },
+    {
+      "blob_sha": "97020a555720e3d6fc7c2c28a3b9bb153c427cae",
+      "imported_records": 2,
+      "library": "PBETempCards",
+      "nested_alt_definitions": 0,
+      "output": "database/cards/i0mu-66ae8cd/pbetempcards.jsonl",
+      "output_bytes": 4300,
+      "output_sha256": "3ac5518fc6fcb07022369b89ba7bc9ae95b5f8ab1e22ad8d03eea16e75ba4200",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/PBETempCards.lua",
+      "scope_counts": {
+        "TEST_ONLY": 2
+      },
+      "settings_parse_issues": [],
+      "settings_path": "ReplicatedStorage/CardLibrary/PBETempCards/Settings.lua",
+      "settings_scalar_values": {
+        "PlayTest": true,
+        "QATEST": true
+      },
+      "status_counts": {
+        "UNRELEASED_PLAYTEST": 2
+      },
+      "top_level_definitions": 2,
+      "top_level_distinct_display_names": 2
+    },
+    {
+      "blob_sha": "a1be2e0515c4246ad9f372512fd28b195363c688",
+      "imported_records": 0,
+      "library": "PLAYTESTCommCards",
+      "nested_alt_definitions": 0,
+      "output": "database/cards/i0mu-66ae8cd/playtestcommcards.jsonl",
+      "output_bytes": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/PLAYTESTCommCards.lua",
+      "scope_counts": {},
+      "settings_parse_issues": [],
+      "settings_path": "ReplicatedStorage/CardLibrary/PLAYTESTCommCards/Settings.lua",
+      "settings_scalar_values": {
+        "LunaTest": true,
+        "PlayTest": true
+      },
+      "status_counts": {},
+      "top_level_definitions": 0,
+      "top_level_distinct_display_names": 0
+    },
+    {
+      "blob_sha": "e43891962f8320d326d118cdade63cd3f96cbf78",
+      "imported_records": 543,
+      "library": "PitsWipma",
+      "nested_alt_definitions": 355,
+      "output": "database/cards/i0mu-66ae8cd/pitswipma.jsonl",
+      "output_bytes": 1162424,
+      "output_sha256": "e604da424cf4587940e0cc73f3e01d0a12374eaf0f17a6c965be2a5ea13f60f1",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/PitsWipma.lua",
+      "scope_counts": {
+        "TOKEN": 77,
+        "UNKNOWN": 466
+      },
+      "settings_parse_issues": [],
+      "settings_path": null,
+      "settings_scalar_values": {},
+      "status_counts": {
+        "UNKNOWN": 543
+      },
+      "top_level_definitions": 188,
+      "top_level_distinct_display_names": 182
+    },
+    {
+      "blob_sha": "2303e20ae298662c7521ee16bbb90335585a1e44",
+      "imported_records": 348,
+      "library": "RaidCards",
+      "nested_alt_definitions": 111,
+      "output": "database/cards/i0mu-66ae8cd/raidcards.jsonl",
+      "output_bytes": 810733,
+      "output_sha256": "efd4f01cf72a3480c722ae065e07de7b2ff38f5c19b260ff2f2ccd901e8b2450",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/RaidCards.lua",
+      "scope_counts": {
+        "NPC_EXCLUSIVE": 228,
+        "TOKEN": 120
+      },
+      "settings_parse_issues": [],
+      "settings_path": "ReplicatedStorage/CardLibrary/RaidCards/Settings.lua",
+      "settings_scalar_values": {
+        "DiscardBlock": true,
+        "PlayTest": true,
+        "RandomAddBypass": "IncludePlayTest",
+        "Rarity": "Token"
+      },
+      "status_counts": {
+        "UNRELEASED_PLAYTEST": 348
+      },
+      "top_level_definitions": 237,
+      "top_level_distinct_display_names": 226
+    },
+    {
+      "blob_sha": "7bb7dd54cea97647abefbd881c9f3966a167f0d2",
+      "imported_records": 485,
+      "library": "SolarConquest",
+      "nested_alt_definitions": 293,
+      "output": "database/cards/i0mu-66ae8cd/solarconquest.jsonl",
+      "output_bytes": 1020098,
+      "output_sha256": "a60bc8b4b3ce82df523493c24e871db073ef8eb424b7be84f63262c621bb3127",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/SolarConquest.lua",
+      "scope_counts": {
+        "TOKEN": 82,
+        "UNKNOWN": 403
+      },
+      "settings_parse_issues": [],
+      "settings_path": null,
+      "settings_scalar_values": {},
+      "status_counts": {
+        "UNKNOWN": 485
+      },
+      "top_level_definitions": 192,
+      "top_level_distinct_display_names": 181
+    },
+    {
+      "blob_sha": "2635107da6dff5ac1c3066be11d524a0f5e33d00",
+      "imported_records": 553,
+      "library": "StirringsRedux",
+      "nested_alt_definitions": 343,
+      "output": "database/cards/i0mu-66ae8cd/stirringsredux.jsonl",
+      "output_bytes": 1204794,
+      "output_sha256": "d5c0d7de3637d03eda2e36041dfb645d541b7c085841febcd7fd5a8e02491af5",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/StirringsRedux.lua",
+      "scope_counts": {
+        "TOKEN": 220,
+        "UNKNOWN": 333
+      },
+      "settings_parse_issues": [],
+      "settings_path": null,
+      "settings_scalar_values": {},
+      "status_counts": {
+        "UNKNOWN": 553
+      },
+      "top_level_definitions": 210,
+      "top_level_distinct_display_names": 179
+    },
+    {
+      "blob_sha": "e7b5fd91cde376b6cc9a2c4fa65eab229c98f1fa",
+      "imported_records": 482,
+      "library": "StrifeArsenal",
+      "nested_alt_definitions": 318,
+      "output": "database/cards/i0mu-66ae8cd/strifearsenal.jsonl",
+      "output_bytes": 1017710,
+      "output_sha256": "1d8de4961e63bfb001003ff909a3b2695b1e3d54d47bc97e894e90c87b7d4d7f",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/StrifeArsenal.lua",
+      "scope_counts": {
+        "TOKEN": 25,
+        "UNKNOWN": 457
+      },
+      "settings_parse_issues": [],
+      "settings_path": null,
+      "settings_scalar_values": {},
+      "status_counts": {
+        "UNKNOWN": 482
+      },
+      "top_level_definitions": 164,
+      "top_level_distinct_display_names": 161
+    },
+    {
+      "blob_sha": "ed322f6e1e67501b3dd4ba5420c88f70b7565042",
+      "imported_records": 44,
+      "library": "TEST_CARDS",
+      "nested_alt_definitions": 0,
+      "output": "database/cards/i0mu-66ae8cd/test-cards.jsonl",
+      "output_bytes": 88592,
+      "output_sha256": "158c538d82a49ccaabe76ed8d62939381be97e6b9be0af9433b9758292974e7c",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/TEST_CARDS.lua",
+      "scope_counts": {
+        "TEST_ONLY": 44
+      },
+      "settings_parse_issues": [],
+      "settings_path": null,
+      "settings_scalar_values": {},
+      "status_counts": {
+        "UNRELEASED_PLAYTEST": 44
+      },
+      "top_level_definitions": 44,
+      "top_level_distinct_display_names": 44
+    },
+    {
+      "blob_sha": "cae844252a8d4d9b8d5fb72d9c9c6d4a9595a25f",
+      "imported_records": 521,
+      "library": "TemporalHalo",
+      "nested_alt_definitions": 333,
+      "output": "database/cards/i0mu-66ae8cd/temporalhalo.jsonl",
+      "output_bytes": 1130892,
+      "output_sha256": "f6dce8339affe867979933058993cd4165cceeb3ecaedff9a758beb59ce97835",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/TemporalHalo.lua",
+      "scope_counts": {
+        "TOKEN": 123,
+        "UNKNOWN": 398
+      },
+      "settings_parse_issues": [],
+      "settings_path": null,
+      "settings_scalar_values": {},
+      "status_counts": {
+        "UNKNOWN": 520,
+        "UNRELEASED_PLAYTEST": 1
+      },
+      "top_level_definitions": 188,
+      "top_level_distinct_display_names": 178
+    },
+    {
+      "blob_sha": "c402d1b0fabcf9ac921143fde5b12efb576ba7cf",
+      "imported_records": 580,
+      "library": "TycoonSimulator",
+      "nested_alt_definitions": 347,
+      "output": "database/cards/i0mu-66ae8cd/tycoonsimulator.jsonl",
+      "output_bytes": 1222131,
+      "output_sha256": "5448cf99bcaa3f83c75d4edbd6b62f50edf46180475a3002f6da18b2ff20070f",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/TycoonSimulator.lua",
+      "scope_counts": {
+        "TOKEN": 99,
+        "UNKNOWN": 481
+      },
+      "settings_parse_issues": [],
+      "settings_path": null,
+      "settings_scalar_values": {},
+      "status_counts": {
+        "UNKNOWN": 580
+      },
+      "top_level_definitions": 233,
+      "top_level_distinct_display_names": 223
+    },
+    {
+      "blob_sha": "7caf17ee6656970cae20712975b2792e81668832",
+      "imported_records": 645,
+      "library": "UltimatePower",
+      "nested_alt_definitions": 403,
+      "output": "database/cards/i0mu-66ae8cd/ultimatepower.jsonl",
+      "output_bytes": 1376491,
+      "output_sha256": "5275ad54b342f41f1096892f996ba4f520a49233b775f05a25332fddfc3795c4",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/UltimatePower.lua",
+      "scope_counts": {
+        "TOKEN": 173,
+        "UNKNOWN": 472
+      },
+      "settings_parse_issues": [],
+      "settings_path": null,
+      "settings_scalar_values": {},
+      "status_counts": {
+        "UNKNOWN": 644,
+        "UNRELEASED_PLAYTEST": 1
+      },
+      "top_level_definitions": 242,
+      "top_level_distinct_display_names": 234
+    },
+    {
+      "blob_sha": "1bf5b13dfc98784ead2e3cf009ab5fcd5ffd5c95",
+      "imported_records": 122,
+      "library": "baselibrary",
+      "nested_alt_definitions": 60,
+      "output": "database/cards/i0mu-66ae8cd/baselibrary.jsonl",
+      "output_bytes": 253901,
+      "output_sha256": "af2f6ba922c053e43a5171a1ac63c0d5398a1d7464da8a47ee0dd321dcb161a8",
+      "parse_issues": [],
+      "path": "ReplicatedStorage/CardLibrary/baselibrary.lua",
+      "scope_counts": {
+        "TOKEN": 110,
+        "UNKNOWN": 12
+      },
+      "settings_parse_issues": [],
+      "settings_path": null,
+      "settings_scalar_values": {},
+      "status_counts": {
+        "UNKNOWN": 115,
+        "UNRELEASED_PLAYTEST": 7
+      },
+      "top_level_definitions": 62,
+      "top_level_distinct_display_names": 46
+    }
+  ],
+  "limitations": [
+    "Source identities and art variants are not a count of unique collectible gameplay cards.",
+    "Library names are source modules, not independently verified expansion names.",
+    "Runtime-generated foils, CardLibUpdate changes, and execution-time mutations are excluded.",
+    "Current availability, event legality, card text, and behavior require independent verification.",
+    "Card descriptions, flavor text, and full effect code are not redistributed; complex logic retains pinned source references.",
+    "Ability operation labels are an unordered inventory, not an execution plan or verified rules engine.",
+    "Alt art inherits raw parent fields before library Settings in the inspected loader; playtest provenance still conservatively blocks release promotion.",
+    "Source code in this unofficial remake may differ from the live game and does not establish runtime authority."
+  ],
+  "repository": "I0MU/BloxCards",
+  "schema_version": "1.0.0",
+  "scope_counts": {
+    "NPC_EXCLUSIVE": 711,
+    "TEST_ONLY": 49,
+    "TOKEN": 2335,
+    "UNKNOWN": 5527
+  },
+  "source_integrity": {
+    "algorithm": "GIT_BLOB_SHA1_AND_BYTE_LENGTH",
+    "files_verified": 44
+  },
+  "status": "COMPLETE_SOURCE_METADATA_IMPORT",
+  "status_counts": {
+    "UNKNOWN": 8073,
+    "UNRELEASED_PLAYTEST": 549
+  }
+}

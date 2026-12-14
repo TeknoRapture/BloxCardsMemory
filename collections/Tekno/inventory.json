@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "player": "Tekno",
+  "coverage": "unknown",
+  "verified_on": null,
+  "preferences": {"avoid_robux_only": true},
+  "cards": [],
+  "notes": ["No complete current inventory has been imported.", "Do not infer ownership from a proposed deck or a truncated export."]
+}

@@ -1,0 +1,648 @@
+{
+  "schema_version": "1.0",
+  "id": "debt-snapshot-study",
+  "created_on": "2026-12-14",
+  "source_repository": "I0MU/BloxCards",
+  "source_commit": "66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+  "verification_status": "SOURCE_SNAPSHOT_ONLY",
+  "scope": "Relationships declared by historical/playtest card data; no live gameplay validation or proven infinite loop.",
+  "release_policy": "All DWFuture nodes remain UNRELEASED_PLAYTEST relative to the source snapshot until separate release evidence is recorded. A release announcement alone does not verify card behavior.",
+  "nodes": [
+    {
+      "id": "debt",
+      "label": "Debt amount",
+      "kind": "resource"
+    },
+    {
+      "id": "bankruptcy",
+      "label": "Stud Debt threshold event",
+      "kind": "mechanic"
+    },
+    {
+      "id": "baseplate",
+      "label": "Baseplate",
+      "kind": "zone"
+    },
+    {
+      "id": "baseplate-exit",
+      "label": "Card leaving the baseplate",
+      "kind": "event"
+    },
+    {
+      "id": "battlefield",
+      "label": "Field",
+      "kind": "zone"
+    },
+    {
+      "id": "power",
+      "label": "Fighter Power",
+      "kind": "stat"
+    },
+    {
+      "id": "health",
+      "label": "Fighter Health",
+      "kind": "stat"
+    },
+    {
+      "id": "card-draw",
+      "label": "Drawing cards",
+      "kind": "effect"
+    },
+    {
+      "id": "life",
+      "label": "Player life",
+      "kind": "resource"
+    },
+    {
+      "id": "neutral-studs",
+      "label": "Neutral studs",
+      "kind": "resource"
+    },
+    {
+      "id": "stud-debt",
+      "label": "Stud Debt",
+      "kind": "card",
+      "source_key": "Stud Debt",
+      "source_library": "DemonWars",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DemonWars.lua#L2828-L2911",
+      "release_status": "UNKNOWN",
+      "verification_status": "SOURCE_SNAPSHOT_ONLY",
+      "card_id": "card-7cd505f444fb2a28",
+      "definition_id": "card-7cd505f444fb2a28@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "wiki_path": "wiki/cards/card-7cd505f444fb2a28.md"
+    },
+    {
+      "id": "abbey-tyrant",
+      "label": "Abbey Tyrant",
+      "kind": "card",
+      "source_key": "Abbey Tyrant",
+      "source_library": "DWFuture",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L656-L706",
+      "release_status": "UNRELEASED_PLAYTEST",
+      "verification_status": "SOURCE_SNAPSHOT_ONLY",
+      "card_id": "card-aa2337453a5365d5",
+      "definition_id": "card-aa2337453a5365d5@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "wiki_path": "wiki/cards/card-aa2337453a5365d5.md"
+    },
+    {
+      "id": "the-gunderworld",
+      "label": "The Gunderworld",
+      "kind": "card",
+      "source_key": "The Gunderworld",
+      "source_library": "DWFuture",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L879-L922",
+      "release_status": "UNRELEASED_PLAYTEST",
+      "verification_status": "SOURCE_SNAPSHOT_ONLY",
+      "card_id": "card-bb7b8831ad2e452a",
+      "definition_id": "card-bb7b8831ad2e452a@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "wiki_path": "wiki/cards/card-bb7b8831ad2e452a.md"
+    },
+    {
+      "id": "margaret-castor",
+      "label": "Margaret Castor",
+      "kind": "card",
+      "source_key": "Margaret Castor",
+      "source_library": "DWFuture",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L923-L957",
+      "release_status": "UNRELEASED_PLAYTEST",
+      "verification_status": "SOURCE_SNAPSHOT_ONLY",
+      "card_id": "card-36811ca47d9d5f04",
+      "definition_id": "card-36811ca47d9d5f04@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "wiki_path": "wiki/cards/card-36811ca47d9d5f04.md"
+    },
+    {
+      "id": "drakobloxxer-cavalry",
+      "label": "Drakobloxxer Cavalry",
+      "kind": "card",
+      "source_key": "Drakobloxxer Cavalry",
+      "source_library": "DWFuture",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L787-L813",
+      "release_status": "UNRELEASED_PLAYTEST",
+      "verification_status": "SOURCE_SNAPSHOT_ONLY",
+      "card_id": "card-82b800010a27e841",
+      "definition_id": "card-82b800010a27e841@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "wiki_path": "wiki/cards/card-82b800010a27e841.md"
+    },
+    {
+      "id": "the-phlogiston-plot",
+      "label": "The Phlogiston Plot",
+      "kind": "card",
+      "source_key": "The Phlogiston Plot",
+      "source_library": "DWFuture",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L958-L1013",
+      "release_status": "UNRELEASED_PLAYTEST",
+      "verification_status": "SOURCE_SNAPSHOT_ONLY",
+      "card_id": "card-d42970d61da8f993",
+      "definition_id": "card-d42970d61da8f993@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "wiki_path": "wiki/cards/card-d42970d61da8f993.md"
+    },
+    {
+      "id": "lowly-squire",
+      "label": "Lowly Squire",
+      "kind": "card",
+      "source_key": "Lowly Squire",
+      "source_library": "DWFuture",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L620-L655",
+      "release_status": "UNRELEASED_PLAYTEST",
+      "verification_status": "SOURCE_SNAPSHOT_ONLY",
+      "card_id": "card-9b2915bd8250f068",
+      "definition_id": "card-9b2915bd8250f068@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "wiki_path": "wiki/cards/card-9b2915bd8250f068.md"
+    },
+    {
+      "id": "illicit-prorogator",
+      "label": "Illicit Prorogator",
+      "kind": "card",
+      "source_key": "Illicit Prorogator",
+      "source_library": "DWFuture",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L731-L765",
+      "release_status": "UNRELEASED_PLAYTEST",
+      "verification_status": "SOURCE_SNAPSHOT_ONLY",
+      "card_id": "card-74396215995be470",
+      "definition_id": "card-74396215995be470@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "wiki_path": "wiki/cards/card-74396215995be470.md"
+    },
+    {
+      "id": "royal-torturer",
+      "label": "Royal Torturer",
+      "kind": "card",
+      "source_key": "Royal Torturer",
+      "source_library": "DWFuture",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L766-L786",
+      "release_status": "UNRELEASED_PLAYTEST",
+      "verification_status": "SOURCE_SNAPSHOT_ONLY",
+      "card_id": "card-f9dcd6e6ee9c7cc0",
+      "definition_id": "card-f9dcd6e6ee9c7cc0@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "wiki_path": "wiki/cards/card-f9dcd6e6ee9c7cc0.md"
+    },
+    {
+      "id": "spiteheart-cluster",
+      "label": "Spiteheart Cluster",
+      "kind": "card",
+      "source_key": "Spiteheart Cluster",
+      "source_library": "DWFuture",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L707-L730",
+      "release_status": "UNRELEASED_PLAYTEST",
+      "verification_status": "SOURCE_SNAPSHOT_ONLY",
+      "card_id": "card-eecfe8af04933de6",
+      "definition_id": "card-eecfe8af04933de6@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "wiki_path": "wiki/cards/card-eecfe8af04933de6.md"
+    },
+    {
+      "id": "sacrilege-of-the-monasteries",
+      "label": "Sacrilege of the Monasteries",
+      "kind": "card",
+      "source_key": "Sacrilege of the Monasteries",
+      "source_library": "DWFuture",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L814-L854",
+      "release_status": "UNRELEASED_PLAYTEST",
+      "verification_status": "SOURCE_SNAPSHOT_ONLY",
+      "card_id": "card-812d5fc01c9c7aae",
+      "definition_id": "card-812d5fc01c9c7aae@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "wiki_path": "wiki/cards/card-812d5fc01c9c7aae.md"
+    },
+    {
+      "id": "high-treason",
+      "label": "High Treason",
+      "kind": "card",
+      "source_key": "High Treason",
+      "source_library": "DWFuture",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L855-L878",
+      "release_status": "UNRELEASED_PLAYTEST",
+      "verification_status": "SOURCE_SNAPSHOT_ONLY",
+      "card_id": "card-38732712b9f4d7f1",
+      "definition_id": "card-38732712b9f4d7f1@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "wiki_path": "wiki/cards/card-38732712b9f4d7f1.md"
+    },
+    {
+      "id": "unnatural-order",
+      "label": "Unnatural Order",
+      "kind": "card",
+      "source_key": "Unnatural Order",
+      "source_library": "DemonWars",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DemonWars.lua#L2290-L2337",
+      "release_status": "UNKNOWN",
+      "verification_status": "SOURCE_SNAPSHOT_ONLY",
+      "card_id": "card-fa66c9b96c4523a0",
+      "definition_id": "card-fa66c9b96c4523a0@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "wiki_path": "wiki/cards/card-fa66c9b96c4523a0.md"
+    }
+  ],
+  "edges": [
+    {
+      "id": "debt-edge-001",
+      "from": "stud-debt",
+      "to": "bankruptcy",
+      "relation": "TRIGGERS_BANKRUPTCY",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DemonWars.lua#L2828-L2911",
+      "conditions": [
+        "Owner's endstep in the token description.",
+        "Debt amount is at least 10."
+      ],
+      "parameters": {
+        "minimum_debt": 10
+      },
+      "notes": "The table checks a value greater than nine. Live scheduling is unverified."
+    },
+    {
+      "id": "debt-edge-002",
+      "from": "stud-debt",
+      "to": "baseplate",
+      "relation": "OBLITERATES",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DemonWars.lua#L2828-L2911",
+      "conditions": [
+        "The threshold handler passes.",
+        "The source target predicate matches the baseplate card."
+      ],
+      "parameters": {},
+      "notes": "Declared event dispatch precedes the baseplate-to-Nil operation. The internal archetype exclusion and dispatch semantics need verification."
+    },
+    {
+      "id": "debt-edge-003",
+      "from": "abbey-tyrant",
+      "to": "debt",
+      "relation": "BENEFITS_FROM_DEBT",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L656-L706",
+      "conditions": [
+        "Its update ability runs.",
+        "A matching Debt token supplies the amount."
+      ],
+      "parameters": {
+        "power_per_debt": 100
+      },
+      "notes": "Sets Power from Debt rather than declaring a permanent additive bonus."
+    },
+    {
+      "id": "debt-edge-004",
+      "from": "abbey-tyrant",
+      "to": "power",
+      "relation": "STRENGTHENS",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L656-L706",
+      "conditions": [
+        "The declared update resolves."
+      ],
+      "parameters": {
+        "mode": "set",
+        "multiplier_of_debt": 100
+      },
+      "notes": "The operation is SetPower; the value can fall when Debt falls."
+    },
+    {
+      "id": "debt-edge-005",
+      "from": "the-gunderworld",
+      "to": "debt",
+      "relation": "GENERATES_DEBT",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L879-L922",
+      "conditions": [
+        "Owner's start-of-turn trigger."
+      ],
+      "parameters": {
+        "amount": 3
+      },
+      "notes": "Debt generation is listed before the prior-event flag check."
+    },
+    {
+      "id": "debt-edge-006",
+      "from": "the-gunderworld",
+      "to": "bankruptcy",
+      "relation": "BENEFITS_FROM_BANKRUPTCY",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L879-L922",
+      "conditions": [
+        "Stored StudDebtObliteration flag is positive.",
+        "Terrain's owner-start trigger resolves.",
+        "An eligible card is available in hand."
+      ],
+      "parameters": {},
+      "notes": "Checks prior occurrence rather than only current Debt."
+    },
+    {
+      "id": "debt-edge-007",
+      "from": "the-gunderworld",
+      "to": "battlefield",
+      "relation": "SUMMONS",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L879-L922",
+      "conditions": [
+        "Prior-bankruptcy flag is positive.",
+        "Source filter matches an unranked Red fighter with Red cost at most 3 in the owner's hand."
+      ],
+      "parameters": {
+        "red_cost_maximum": 3,
+        "from_zone": "hand"
+      },
+      "notes": "Declares a hand-to-field operation; payment, selection and entry-trigger semantics require current verification."
+    },
+    {
+      "id": "debt-edge-008",
+      "from": "margaret-castor",
+      "to": "bankruptcy",
+      "relation": "BENEFITS_FROM_BANKRUPTCY",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L923-L957",
+      "conditions": [
+        "Allied DebtObliterate event dispatches.",
+        "Margaret is in an eligible baseplate or graveyard zone."
+      ],
+      "parameters": {},
+      "notes": "Responds to the specific Debt event. Ordinary destruction does not establish this trigger."
+    },
+    {
+      "id": "debt-edge-009",
+      "from": "margaret-castor",
+      "to": "battlefield",
+      "relation": "RECURS",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L923-L957",
+      "conditions": [
+        "Allied DebtObliterate event.",
+        "Card is in the owner's graveyard or baseplate."
+      ],
+      "parameters": {
+        "from_zones": [
+          "baseplate",
+          "graveyard"
+        ]
+      },
+      "notes": "The definition has one move for each eligible origin and excludes triggering while already on the field."
+    },
+    {
+      "id": "debt-edge-010",
+      "from": "drakobloxxer-cavalry",
+      "to": "baseplate-exit",
+      "relation": "BENEFITS_FROM_BASEPLATE_LOSS",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L787-L813",
+      "conditions": [
+        "An allied baseplate-removal event is received.",
+        "The per-turn trigger limit has not been reached."
+      ],
+      "parameters": {
+        "per_turn_limit": 1
+      },
+      "notes": "Draw is paired with a life cost. Self-removal and multiple-copy behavior remain unverified."
+    },
+    {
+      "id": "debt-edge-011",
+      "from": "drakobloxxer-cavalry",
+      "to": "card-draw",
+      "relation": "GENERATES_RESOURCE",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L787-L813",
+      "conditions": [
+        "An eligible baseplate-removal trigger resolves."
+      ],
+      "parameters": {
+        "cards": 1
+      },
+      "notes": "Draw occurs before the listed life-cost operation."
+    },
+    {
+      "id": "debt-edge-012",
+      "from": "drakobloxxer-cavalry",
+      "to": "life",
+      "relation": "CONSUMES_RESOURCE",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L787-L813",
+      "conditions": [
+        "An eligible baseplate-removal trigger resolves."
+      ],
+      "parameters": {
+        "amount": 600
+      },
+      "notes": "Keep the life cost attached to the draw when analyzing expected benefit."
+    },
+    {
+      "id": "debt-edge-013",
+      "from": "the-phlogiston-plot",
+      "to": "neutral-studs",
+      "relation": "REDUCES_COST",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L958-L1013",
+      "conditions": [
+        "Owner has zero or one baseplate card."
+      ],
+      "parameters": {
+        "waived_neutral": 12,
+        "remaining_red": 3
+      },
+      "notes": "Only the Neutral component is waived; the listed Red cost remains."
+    },
+    {
+      "id": "debt-edge-014",
+      "from": "the-phlogiston-plot",
+      "to": "baseplate",
+      "relation": "DESTROYS",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L958-L1013",
+      "conditions": [
+        "Its cast effect resolves for both sides.",
+        "Color-specific baseplate operations behave as intended."
+      ],
+      "parameters": {},
+      "notes": "Declared resource reset also targets hands and terrains. It imposes a same-turn casting restriction on its owner."
+    },
+    {
+      "id": "debt-edge-015",
+      "from": "lowly-squire",
+      "to": "debt",
+      "relation": "GENERATES_DEBT",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L620-L655",
+      "conditions": [
+        "Its cast ability resolves."
+      ],
+      "parameters": {
+        "amount": 10
+      },
+      "notes": "Paired with searching a card whose Red cost is three; no current release verification."
+    },
+    {
+      "id": "debt-edge-016",
+      "from": "lowly-squire",
+      "to": "abbey-tyrant",
+      "relation": "SYNERGIZES_WITH",
+      "evidence_level": "INFERRED_STRATEGY",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L620-L706",
+      "conditions": [
+        "Abbey is a legal search target in the deck.",
+        "Required costs and timing permit using the resulting Debt before removal.",
+        "Current rules match the relevant snapshot definitions."
+      ],
+      "parameters": {},
+      "notes": "Candidate search-plus-Power interaction, not a tested combo or proven match advantage."
+    },
+    {
+      "id": "debt-edge-017",
+      "from": "illicit-prorogator",
+      "to": "debt",
+      "relation": "GENERATES_DEBT",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L731-L765",
+      "conditions": [
+        "Its cast ability resolves after selecting an allied baseplate card."
+      ],
+      "parameters": {
+        "amount": 2
+      },
+      "notes": "Source lists baseplate-to-graveyard movement before Debt generation."
+    },
+    {
+      "id": "debt-edge-018",
+      "from": "illicit-prorogator",
+      "to": "baseplate",
+      "relation": "DESTROYS",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L731-L765",
+      "conditions": [
+        "A valid selected allied baseplate card is available."
+      ],
+      "parameters": {},
+      "notes": "The explicit destination is graveyard; it does not dispatch the Debt event itself."
+    },
+    {
+      "id": "debt-edge-019",
+      "from": "royal-torturer",
+      "to": "debt",
+      "relation": "GENERATES_DEBT",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L766-L786",
+      "conditions": [
+        "Its cast ability resolves."
+      ],
+      "parameters": {
+        "amount": 3,
+        "affected_players": "each"
+      },
+      "notes": "Affects each player; each side's Debt payoffs need separate analysis."
+    },
+    {
+      "id": "debt-edge-020",
+      "from": "spiteheart-cluster",
+      "to": "debt",
+      "relation": "GENERATES_DEBT",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L707-L730",
+      "conditions": [
+        "Its attack destroys another card.",
+        "The attack-destroy trigger resolves."
+      ],
+      "parameters": {
+        "amount": 4
+      },
+      "notes": "The same ability unlocks its source. Repeated attacks require valid attacks and qualifying destructions."
+    },
+    {
+      "id": "debt-edge-021",
+      "from": "sacrilege-of-the-monasteries",
+      "to": "debt",
+      "relation": "GENERATES_DEBT",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L814-L854",
+      "conditions": [
+        "Its cast ability resolves with a valid baseplate selection."
+      ],
+      "parameters": {
+        "amount": 8
+      },
+      "notes": "Debt follows selected-card removal and Neutral-resource generation."
+    },
+    {
+      "id": "debt-edge-022",
+      "from": "sacrilege-of-the-monasteries",
+      "to": "baseplate",
+      "relation": "DESTROYS",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L814-L854",
+      "conditions": [
+        "A valid allied baseplate card is selected."
+      ],
+      "parameters": {},
+      "notes": "The source movement destination is graveyard."
+    },
+    {
+      "id": "debt-edge-023",
+      "from": "sacrilege-of-the-monasteries",
+      "to": "neutral-studs",
+      "relation": "GENERATES_RESOURCE",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L814-L854",
+      "conditions": [
+        "A valid allied baseplate card is selected and the operations resolve."
+      ],
+      "parameters": {
+        "amount_basis": "selected_card_neutral_cost"
+      },
+      "notes": "Reads the selected card's Neutral cost and declares that amount of Neutral resource generation."
+    },
+    {
+      "id": "debt-edge-024",
+      "from": "high-treason",
+      "to": "debt",
+      "relation": "GENERATES_DEBT",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L855-L878",
+      "conditions": [
+        "Its cast ability resolves."
+      ],
+      "parameters": {
+        "description_amount": 13,
+        "operation_amount": 8
+      },
+      "notes": "UNRESOLVED CONFLICT: effect prose says 13; operation data says 8. No single amount is selected as current."
+    },
+    {
+      "id": "debt-edge-025",
+      "from": "unnatural-order",
+      "to": "debt",
+      "relation": "GENERATES_DEBT",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DemonWars.lua#L2290-L2337",
+      "conditions": [
+        "Its cast ability resolves."
+      ],
+      "parameters": {
+        "amount": 2
+      },
+      "notes": "Older Green definition; current event availability and legality remain unknown."
+    },
+    {
+      "id": "debt-edge-026",
+      "from": "unnatural-order",
+      "to": "debt",
+      "relation": "BENEFITS_FROM_DEBT",
+      "evidence_level": "SOURCE_DEFINITION",
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DemonWars.lua#L2290-L2337",
+      "conditions": [
+        "A valid target is available.",
+        "Its scaling operations resolve after the listed Debt gain."
+      ],
+      "parameters": {
+        "health_and_power_per_debt": 100
+      },
+      "notes": "Provides a source-defined example of Debt scaling outside the Red playtest package."
+    }
+  ],
+  "unresolved_references": [
+    {
+      "id": "DEBT-001",
+      "path": "../../research/unresolved/debt-questions.md",
+      "issue": "High Treason: 13 versus 8 Debt."
+    },
+    {
+      "id": "DEBT-002",
+      "path": "../../research/unresolved/debt-questions.md",
+      "issue": "Phlogiston Barrel frequency text versus total-trigger flag."
+    },
+    {
+      "id": "DEBT-005",
+      "path": "../../research/unresolved/debt-questions.md",
+      "issue": "Declared event-before-removal order has not been verified live."
+    }
+  ]
+}

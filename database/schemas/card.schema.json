@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/TeknoRapture/BloxCardsMemory/database/schemas/card.schema.json",
+  "title": "Source-versioned Blox Cards metadata record",
+  "description": "An immutable source definition, not a verified current gameplay identity. Numeric card facts and source references are canonical; ability labels do not constitute executable or normalized rules.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "id", "definition_id", "source_key", "name", "aliases", "library", "variant_of", "card_type", "type_basis", "color", "rarity", "costs", "alternate_costs", "stats", "artwork_asset_id", "mechanical_labels", "numeric_properties", "card_references", "flags", "flag_provenance", "status", "source", "abilities", "alternate_art", "unresolved"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "id": {"type": "string", "pattern": "^card-[0-9a-f]{16}$"},
+    "definition_id": {"type": "string", "pattern": "^card-[0-9a-f]{16}@[0-9a-f]{40}$"},
+    "source_key": {"type": "string", "minLength": 1},
+    "name": {"type": ["string", "null"]},
+    "aliases": {"$ref": "#/$defs/strings"},
+    "library": {"type": "string", "minLength": 1},
+    "variant_of": {"anyOf": [{"type": "string", "pattern": "^card-[0-9a-f]{16}$"}, {"type": "null"}]},
+    "card_type": {"enum": ["TERRAIN", "GEAR", "ACTION", "FIGHTER", "UNKNOWN"]},
+    "type_basis": {"type": "string", "minLength": 1},
+    "color": {"type": ["string", "null"]},
+    "rarity": {"type": ["string", "null"]},
+    "costs": {"$ref": "#/$defs/costs"},
+    "alternate_costs": {"$ref": "#/$defs/costs"},
+    "stats": {
+      "type": "object", "additionalProperties": false,
+      "required": ["health", "power"],
+      "properties": {"health": {"type": ["number", "null"]}, "power": {"type": ["number", "null"]}}
+    },
+    "artwork_asset_id": {"type": ["number", "null"], "description": "Artwork asset identifier only; never a canonical card ID."},
+    "mechanical_labels": {"$ref": "#/$defs/stringMap"},
+    "numeric_properties": {"type": "object", "additionalProperties": {"type": "number"}},
+    "card_references": {"$ref": "#/$defs/stringMap"},
+    "flags": {"$ref": "#/$defs/booleanMap"},
+    "flag_provenance": {
+      "type": "object", "additionalProperties": false,
+      "required": ["declared", "library", "library_settings_path", "library_settings_applied_to_this_record", "inherited_from_parent"],
+      "properties": {
+        "declared": {"$ref": "#/$defs/booleanMap"},
+        "library": {"$ref": "#/$defs/booleanMap"},
+        "library_settings_path": {"type": ["string", "null"]},
+        "library_settings_applied_to_this_record": {"type": "boolean"},
+        "inherited_from_parent": {"$ref": "#/$defs/strings"}
+      }
+    },
+    "status": {
+      "type": "object", "additionalProperties": false,
+      "required": ["release", "verification", "scope", "scope_basis", "release_basis"],
+      "properties": {
+        "release": {"enum": ["UNKNOWN", "UNRELEASED_PLAYTEST", "RELEASED", "DEPRECATED"]},
+        "verification": {"enum": ["SOURCE_SNAPSHOT_ONLY", "VERIFIED_CURRENT", "USER_OBSERVED", "CONFLICTING"]},
+        "scope": {"enum": ["UNKNOWN", "TOKEN", "NPC_EXCLUSIVE", "TEST_ONLY"]},
+        "scope_basis": {"type": "string"},
+        "release_basis": {"type": "string"}
+      }
+    },
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["repository", "commit", "path", "blob_sha", "line_start", "line_end", "definition_sha256", "url", "checked_on", "authority"],
+      "properties": {
+        "repository": {"type": "string"},
+        "commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+        "path": {"type": "string"},
+        "blob_sha": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+        "line_start": {"type": "integer", "minimum": 1},
+        "line_end": {"type": "integer", "minimum": 1},
+        "definition_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "url": {"type": "string", "format": "uri"},
+        "checked_on": {"type": "string", "format": "date"},
+        "authority": {"type": "string"}
+      }
+    },
+    "abilities": {
+      "type": "object", "additionalProperties": false,
+      "required": ["normalization", "triggers", "operations", "legacy_types", "source_ref", "inherited_source_refs", "execution_order_preserved_in", "runtime_verified"],
+      "properties": {
+        "normalization": {"enum": ["REFERENCE_ONLY", "PARTIAL_SEMANTIC_IR", "VERIFIED_SEMANTIC_IR"]},
+        "triggers": {"$ref": "#/$defs/strings"},
+        "operations": {"$ref": "#/$defs/strings"},
+        "legacy_types": {"$ref": "#/$defs/strings"},
+        "source_ref": {"anyOf": [{"$ref": "#/$defs/sourceSpan"}, {"type": "null"}]},
+        "inherited_source_refs": {"type": "array", "items": {"$ref": "#/$defs/sourceSpan"}},
+        "execution_order_preserved_in": {"type": "string"},
+        "runtime_verified": {"type": "boolean"},
+        "verified_summary": {"type": ["string", "null"]},
+        "semantic_ir": {"type": ["object", "null"]}
+      }
+    },
+    "alternate_art": {
+      "type": "object", "additionalProperties": false,
+      "required": ["parent_source_key", "variant_keys"],
+      "properties": {"parent_source_key": {"type": ["string", "null"]}, "variant_keys": {"$ref": "#/$defs/strings"}}
+    },
+    "unresolved": {"$ref": "#/$defs/strings"}
+  },
+  "$defs": {
+    "strings": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "stringMap": {"type": "object", "additionalProperties": {"type": "string"}},
+    "booleanMap": {"type": "object", "additionalProperties": {"type": "boolean"}},
+    "costs": {"type": ["object", "null"], "additionalProperties": {"type": ["number", "null"]}},
+    "sourceSpan": {
+      "type": "object", "additionalProperties": false,
+      "required": ["line_start", "line_end", "sha256"],
+      "properties": {
+        "line_start": {"type": "integer", "minimum": 1},
+        "line_end": {"type": "integer", "minimum": 1},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    }
+  }
+}

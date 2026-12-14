@@ -1,0 +1,529 @@
+{
+  "schema_version": "1.0",
+  "checked_on": "2026-12-14",
+  "scope": "Secondary repositories named by PROJECT_PROMPT.md; I0MU/BloxCards is inventoried separately.",
+  "repositories": [
+    {
+      "id": "schrikvis--bloxcards",
+      "repository": "Schrikvis/bloxcards",
+      "url": "https://github.com/Schrikvis/bloxcards",
+      "access_status": "ACCESSIBLE",
+      "checked_on": "2026-12-14",
+      "default_branch": "master",
+      "commit": "e8d74d8c26f1ce79398b879b0043214d13533dc1",
+      "commit_url": "https://github.com/Schrikvis/bloxcards/commit/e8d74d8c26f1ce79398b879b0043214d13533dc1",
+      "commit_timestamp_utc": "2019-07-30T07:44:35Z",
+      "repository_pushed_at_utc": "2019-10-05T21:45:36Z",
+      "description": "The bloxcards card library.",
+      "file_count": 33,
+      "tree_truncated": false,
+      "license": {
+        "github_detected_license": null,
+        "license_files": [],
+        "redistribution_permission": "NOT_ESTABLISHED",
+        "incorporation_mode": "REFERENCES_AND_DERIVED_FACTS_ONLY"
+      },
+      "current_game_verification": "UNVERIFIED",
+      "source_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "aa861a25a0ec5e0a44b9f7fc17dbfb7f07ca743c",
+          "size_bytes": 801,
+          "url": "https://github.com/Schrikvis/bloxcards/blob/e8d74d8c26f1ce79398b879b0043214d13533dc1/README.md",
+          "content_inspected": true
+        },
+        {
+          "path": "carddocs.md",
+          "blob_sha": "b1b914fb2cc35e690940fda749cdf133941cdfb9",
+          "size_bytes": 9335,
+          "url": "https://github.com/Schrikvis/bloxcards/blob/e8d74d8c26f1ce79398b879b0043214d13533dc1/carddocs.md",
+          "content_inspected": true
+        },
+        {
+          "path": "carddocs.txt",
+          "blob_sha": "59bd760e5c9a67b59b388a5d2e9363802b75f879",
+          "size_bytes": 8640,
+          "url": "https://github.com/Schrikvis/bloxcards/blob/e8d74d8c26f1ce79398b879b0043214d13533dc1/carddocs.txt",
+          "content_inspected": false
+        },
+        {
+          "path": "cardlibrary/baselibrary.lua",
+          "blob_sha": "5eb6fe05d85d8cc41d8f65d3f773305036f0a3c6",
+          "size_bytes": 274719,
+          "url": "https://github.com/Schrikvis/bloxcards/blob/e8d74d8c26f1ce79398b879b0043214d13533dc1/cardlibrary/baselibrary.lua",
+          "content_inspected": true
+        },
+        {
+          "path": "packs.lua",
+          "blob_sha": "e1cf3828bbd4811eeb44550e5478f6281d8ac27d",
+          "size_bytes": 38331,
+          "url": "https://github.com/Schrikvis/bloxcards/blob/e8d74d8c26f1ce79398b879b0043214d13533dc1/packs.lua",
+          "content_inspected": true
+        },
+        {
+          "path": "offers&codes.lua",
+          "blob_sha": "1c56f719ce8db9bc6664e7e819fb79832603c7c3",
+          "size_bytes": 9942,
+          "url": "https://github.com/Schrikvis/bloxcards/blob/e8d74d8c26f1ce79398b879b0043214d13533dc1/offers%26codes.lua",
+          "content_inspected": true
+        }
+      ],
+      "role": "HISTORICAL_COMMUNITY_CARD_LIBRARY",
+      "source_declared_role": "README describes a community-maintained card library.",
+      "card_library_lua_file_count": 9,
+      "card_definition_candidate_paths": [
+        "cardlibrary/10.12.16.lua",
+        "cardlibrary/20.11.18.lua",
+        "cardlibrary/BotCards.lua",
+        "cardlibrary/ancientstirrings.lua",
+        "cardlibrary/ancientstirringstemp.lua",
+        "cardlibrary/baselibrary.lua",
+        "cardlibrary/brown.lua"
+      ],
+      "card_count": {
+        "unique_gameplay_cards": null,
+        "reason": "Multiple historical versions, alternate art, bot and test entries require identity reconciliation; file counts are not card counts."
+      },
+      "historical_pack_names": [
+        "Exine",
+        "Dominion",
+        "Vitality",
+        "Thought",
+        "Revel",
+        "Exotic",
+        "Ancient Stirrings",
+        "Tribal",
+        "Innovative",
+        "Teaism's Gifts",
+        "Tough Love",
+        "Summer Salt",
+        "Easter Feast"
+      ],
+      "historical_preconstructed_deck_titles": [
+        "STARTER DECK: Voidcutter",
+        "STARTER DECK: Immolation",
+        "STARTER DECK: Overgrowth",
+        "STARTER DECK: Limitless Speed",
+        "EVENT DECK: Out of Time",
+        "EVENT DECK: Grind to Dust",
+        "EVENT DECK: Vicious Vanillas"
+      ],
+      "npc_deck_modules": [
+        {
+          "path": "AI/Dragon/Dragon.lua",
+          "blob_sha": "df2d22aac3da057bec48c7b330da1015301ef97d",
+          "url": "https://github.com/Schrikvis/bloxcards/blob/e8d74d8c26f1ce79398b879b0043214d13533dc1/AI/Dragon/Dragon.lua",
+          "deck_table_observed": true,
+          "status": "HISTORICAL"
+        },
+        {
+          "path": "AI/Kasodus/Kasodus.lua",
+          "blob_sha": "c9a385a22e38501c66723994b217cff36af098e2",
+          "url": "https://github.com/Schrikvis/bloxcards/blob/e8d74d8c26f1ce79398b879b0043214d13533dc1/AI/Kasodus/Kasodus.lua",
+          "deck_table_observed": true,
+          "status": "HISTORICAL"
+        },
+        {
+          "path": "AI/MahBucket/MahBucket.lua",
+          "blob_sha": "64c8e5a421ab8c2f657d7c89bd7dc083a1e7eaad",
+          "url": "https://github.com/Schrikvis/bloxcards/blob/e8d74d8c26f1ce79398b879b0043214d13533dc1/AI/MahBucket/MahBucket.lua",
+          "deck_table_observed": true,
+          "status": "HISTORICAL"
+        },
+        {
+          "path": "AI/Matriarch/Matriarch.lua",
+          "blob_sha": "38e8377388e68606bfb567cf878f652d5a7dc30e",
+          "url": "https://github.com/Schrikvis/bloxcards/blob/e8d74d8c26f1ce79398b879b0043214d13533dc1/AI/Matriarch/Matriarch.lua",
+          "deck_table_observed": true,
+          "status": "HISTORICAL"
+        },
+        {
+          "path": "AI/Melee Disk/MeleeDisk.lua",
+          "blob_sha": "4666476a59cb9b0c3bb419980f25e7c98b5d9aae",
+          "url": "https://github.com/Schrikvis/bloxcards/blob/e8d74d8c26f1ce79398b879b0043214d13533dc1/AI/Melee%20Disk/MeleeDisk.lua",
+          "deck_table_observed": true,
+          "status": "HISTORICAL"
+        },
+        {
+          "path": "AI/Merchant/Merchant.lua",
+          "blob_sha": "3b01e0dda99415075cb79563cf918a3672ca0810",
+          "url": "https://github.com/Schrikvis/bloxcards/blob/e8d74d8c26f1ce79398b879b0043214d13533dc1/AI/Merchant/Merchant.lua",
+          "deck_table_observed": true,
+          "status": "HISTORICAL"
+        },
+        {
+          "path": "AI/Monkey Master/Monkey Master.lua",
+          "blob_sha": "25fb49aef6fa8d2586d85effdc70e475a3d5b043",
+          "url": "https://github.com/Schrikvis/bloxcards/blob/e8d74d8c26f1ce79398b879b0043214d13533dc1/AI/Monkey%20Master/Monkey%20Master.lua",
+          "deck_table_observed": true,
+          "status": "HISTORICAL"
+        },
+        {
+          "path": "AI/RastaMyPasta/Rasta.lua",
+          "blob_sha": "2a452c60d3a4049fee094fc28898fc8840c9f7be",
+          "url": "https://github.com/Schrikvis/bloxcards/blob/e8d74d8c26f1ce79398b879b0043214d13533dc1/AI/RastaMyPasta/Rasta.lua",
+          "deck_table_observed": true,
+          "status": "HISTORICAL"
+        },
+        {
+          "path": "AI/Scholar/Scholar.lua",
+          "blob_sha": "09a03ab88d977bdf293ad51f2836e25cfa51287c",
+          "url": "https://github.com/Schrikvis/bloxcards/blob/e8d74d8c26f1ce79398b879b0043214d13533dc1/AI/Scholar/Scholar.lua",
+          "deck_table_observed": true,
+          "status": "HISTORICAL"
+        }
+      ],
+      "limitations": [
+        "The default-branch HEAD is from July 2019, even though repository pushed_at is October 2019.",
+        "Pack names and historic prices do not establish current expansion membership, availability, or costs.",
+        "The historic effect documentation is useful for decoding this snapshot; it is not a current rules authority."
+      ]
+    },
+    {
+      "id": "bartholomewtwinklenuts--blox-cards-bot",
+      "repository": "BartholomewTwinklenuts/blox-cards-bot",
+      "url": "https://github.com/BartholomewTwinklenuts/blox-cards-bot",
+      "access_status": "ACCESSIBLE",
+      "checked_on": "2026-12-14",
+      "default_branch": "main",
+      "commit": "880f245776e64e8b0ff5376194886b198ceeb170",
+      "commit_url": "https://github.com/BartholomewTwinklenuts/blox-cards-bot/commit/880f245776e64e8b0ff5376194886b198ceeb170",
+      "commit_timestamp_utc": "2026-11-10T16:48:54Z",
+      "repository_pushed_at_utc": "2026-11-10T16:49:46Z",
+      "description": null,
+      "file_count": 1921,
+      "tree_truncated": false,
+      "license": {
+        "github_detected_license": null,
+        "license_files": [],
+        "redistribution_permission": "NOT_ESTABLISHED",
+        "incorporation_mode": "REFERENCES_AND_DERIVED_FACTS_ONLY"
+      },
+      "current_game_verification": "UNVERIFIED",
+      "source_files": [
+        {
+          "path": "README.md",
+          "blob_sha": "3d73d01d8c70dc8888ee55f874dcad341cde6857",
+          "size_bytes": 16,
+          "url": "https://github.com/BartholomewTwinklenuts/blox-cards-bot/blob/880f245776e64e8b0ff5376194886b198ceeb170/README.md",
+          "content_inspected": true
+        },
+        {
+          "path": "build.py",
+          "blob_sha": "c34218daa4670ce8275cf2609bdcb04ea03d5327",
+          "size_bytes": 6510,
+          "url": "https://github.com/BartholomewTwinklenuts/blox-cards-bot/blob/880f245776e64e8b0ff5376194886b198ceeb170/build.py",
+          "content_inspected": true
+        },
+        {
+          "path": "Character.txt",
+          "blob_sha": "ccd861101f1a692103abfdf250562e3a0e3a9b94",
+          "size_bytes": 235210,
+          "url": "https://github.com/BartholomewTwinklenuts/blox-cards-bot/blob/880f245776e64e8b0ff5376194886b198ceeb170/Character.txt",
+          "content_inspected": true
+        },
+        {
+          "path": "merged.txt",
+          "blob_sha": "0341dc1cd3d1ea2fa495bc91aa2ca68586ca4c47",
+          "size_bytes": 481,
+          "url": "https://github.com/BartholomewTwinklenuts/blox-cards-bot/blob/880f245776e64e8b0ff5376194886b198ceeb170/merged.txt",
+          "content_inspected": true
+        },
+        {
+          "path": "missing.txt",
+          "blob_sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+          "size_bytes": 1,
+          "url": "https://github.com/BartholomewTwinklenuts/blox-cards-bot/blob/880f245776e64e8b0ff5376194886b198ceeb170/missing.txt",
+          "content_inspected": true
+        }
+      ],
+      "role": "PARTIAL_CARD_IMAGE_MIRROR",
+      "image_file_count": 1915,
+      "character_list_nonempty_lines": 1916,
+      "generator_pages": [
+        "Red_Cards",
+        "Blue_Cards",
+        "Green_Cards",
+        "Yellow_Cards"
+      ],
+      "generator_section_exclusions": [
+        "token",
+        "legacy",
+        "unused",
+        "action",
+        "terrain",
+        "gear"
+      ],
+      "merged_name_log_lines": 31,
+      "missing_log_nonempty_lines": 0,
+      "limitations": [
+        "The generator intentionally targets fighter headings on four color pages; it is not a complete card catalogue.",
+        "Character.txt contains names and image URLs, not structured costs, abilities, rules, or decks.",
+        "The generator strips some parenthetical suffixes and merges case-insensitive names; aliases require separate validation.",
+        "No missing-image log entries does not establish complete game coverage or current card text.",
+        "Card images and third-party code are not copied into BloxCardsMemory."
+      ],
+      "hardcoded_extra_lines": 1
+    },
+    {
+      "id": "aliteralshovelshovel--bloxcardsmeta",
+      "repository": "aliteralshovelshovel/bloxcardsmeta",
+      "url": "https://github.com/aliteralshovelshovel/bloxcardsmeta",
+      "access_status": "ACCESSIBLE",
+      "checked_on": "2026-12-14",
+      "default_branch": "main",
+      "commit": "b9aa4fb269df0e8b7260601bf7d2430cbe5a572a",
+      "commit_url": "https://github.com/aliteralshovelshovel/bloxcardsmeta/commit/b9aa4fb269df0e8b7260601bf7d2430cbe5a572a",
+      "commit_timestamp_utc": "2026-03-11T20:48:16Z",
+      "repository_pushed_at_utc": "2026-04-16T00:59:48Z",
+      "description": null,
+      "file_count": 1,
+      "tree_truncated": false,
+      "license": {
+        "github_detected_license": null,
+        "license_files": [],
+        "redistribution_permission": "NOT_ESTABLISHED",
+        "incorporation_mode": "REFERENCES_AND_DERIVED_FACTS_ONLY"
+      },
+      "current_game_verification": "UNVERIFIED",
+      "source_files": [],
+      "role": "HISTORICAL_COMMUNITY_STRATEGY_WEBSITE",
+      "archive": {
+        "path": "bloxcardsmeta.zip",
+        "blob_sha": "b7769175084d2c5d00915abbaa51b6aa37599df1",
+        "size_bytes": 10913373,
+        "url": "https://github.com/aliteralshovelshovel/bloxcardsmeta/blob/b9aa4fb269df0e8b7260601bf7d2430cbe5a572a/bloxcardsmeta.zip",
+        "raw_url": "https://raw.githubusercontent.com/aliteralshovelshovel/bloxcardsmeta/b9aa4fb269df0e8b7260601bf7d2430cbe5a572a/bloxcardsmeta.zip",
+        "acquisition_method": "Pinned raw download; verified Git blob SHA before bounded ZIP inspection. Archive scripts were not executed.",
+        "zip_members": 87,
+        "archive_file_count": 84,
+        "deck_page_count": 17,
+        "html_file_count": 20,
+        "image_file_count": 59,
+        "archive_sha256": "570fca3d7fc6d03cdb62685354b6084824cc03e13d1dabcdc1febcf057961c88",
+        "license_files": [],
+        "deck_pages": [
+          {
+            "member_path": "bloxcardsmeta/tierlist/apocs.html",
+            "title": "Apocryspectres",
+            "sha256": "9a3661aff2e62f97968991043ddb8104091658e5fb2f4d6ab027970162e3c50f",
+            "screenshot_paths": [
+              "/images/apocs.png"
+            ],
+            "credit": "Deck by ADeadBody14, explanation by ManixDash",
+            "decklist_format": "image",
+            "status": "HISTORICAL"
+          },
+          {
+            "member_path": "bloxcardsmeta/tierlist/bgigants.html",
+            "title": "Blue Gigants",
+            "sha256": "60c3c7e59dc81c5f1d12f26456dda7592197c59855c45eea5acae24ddf0d3851",
+            "screenshot_paths": [
+              "/images/bgigants.png"
+            ],
+            "credit": "Deck and explanation by hickteck",
+            "decklist_format": "image",
+            "status": "HISTORICAL"
+          },
+          {
+            "member_path": "bloxcardsmeta/tierlist/bioblades.html",
+            "title": "Bioblades",
+            "sha256": "5f124d14e2281295b854f7fc54796423a1fe766f25f3904caa78e1eb7ca5597a",
+            "screenshot_paths": [
+              "/images/bioblades.png"
+            ],
+            "credit": "Deck and video by Duelist828",
+            "decklist_format": "image",
+            "status": "HISTORICAL"
+          },
+          {
+            "member_path": "bloxcardsmeta/tierlist/bowlunar.html",
+            "title": "Rainbow Lunar",
+            "sha256": "1b2acf128d60518f303b6857ae675c7c2abe3e4c4348b0a91cc19135221adbe8",
+            "screenshot_paths": [
+              "/images/bowlunar1.png",
+              "/images/bowlunar2.png"
+            ],
+            "credit": "Deck and explanation by Coreyh1112",
+            "decklist_format": "image",
+            "status": "HISTORICAL"
+          },
+          {
+            "member_path": "bloxcardsmeta/tierlist/bowmid.html",
+            "title": "Rainbow Midrange",
+            "sha256": "aec44323eebeedb3769026e85909ffc0f91da13cbadce1f07551061b358a5372",
+            "screenshot_paths": [
+              "/images/bowmid.png",
+              "/images/bowmid2.png"
+            ],
+            "credit": "Deck and explanation by NixxenDox",
+            "decklist_format": "image",
+            "status": "HISTORICAL"
+          },
+          {
+            "member_path": "bloxcardsmeta/tierlist/doges.html",
+            "title": "Doges",
+            "sha256": "ff5c2f750710357d838ce7b71afa383ceeee3d5a6e42eb318cb4aa05c10f4658",
+            "screenshot_paths": [
+              "/images/doges.png"
+            ],
+            "credit": "Deck and explanation by hickteck",
+            "decklist_format": "image",
+            "status": "HISTORICAL"
+          },
+          {
+            "member_path": "bloxcardsmeta/tierlist/gbless.html",
+            "title": "Green Blessings",
+            "sha256": "16c560970b0199312eaa79347b60ac467531a6f47a8dec5a0d7ba25c3179ba8a",
+            "screenshot_paths": [
+              "/images/gbless.png"
+            ],
+            "credit": "Deck and explanation by ManixDash",
+            "decklist_format": "image",
+            "status": "HISTORICAL"
+          },
+          {
+            "member_path": "bloxcardsmeta/tierlist/gheroes.html",
+            "title": "Green Heroes",
+            "sha256": "126bedf2f5c8332b6b22bf1b3ab2a8702627f6573d27861472fd06722f5042bd",
+            "screenshot_paths": [
+              "/images/gheroes.png"
+            ],
+            "credit": "Deck and explanation by ManixDash",
+            "decklist_format": "image",
+            "status": "HISTORICAL"
+          },
+          {
+            "member_path": "bloxcardsmeta/tierlist/gyro.html",
+            "title": "Gyro",
+            "sha256": "be9ff6a19eb95fb5b731122e505ec2653b8ba3b19a80c2fead6bdecbdc858b04",
+            "screenshot_paths": [
+              "/images/gyro.png"
+            ],
+            "credit": "Deck and explanation by krxef",
+            "decklist_format": "image",
+            "status": "HISTORICAL"
+          },
+          {
+            "member_path": "bloxcardsmeta/tierlist/lycans.html",
+            "title": "Lycanthropes",
+            "sha256": "60b0115d2453dcfb6379d32dfe4780791e758e7935e8a2453a6175438feb3b43",
+            "screenshot_paths": [
+              "/images/lycans.png"
+            ],
+            "credit": "Deck and explanation by jedichriscoscar",
+            "decklist_format": "image",
+            "status": "HISTORICAL"
+          },
+          {
+            "member_path": "bloxcardsmeta/tierlist/noobs.html",
+            "title": "Noobs",
+            "sha256": "c76e002d62e9d92080f2369eeeec19b2e2871c8c79ba29e2e8c0f599ba6dcd36",
+            "screenshot_paths": [
+              "/images/noobs.png"
+            ],
+            "credit": "Deck and explanation by hickteck",
+            "decklist_format": "image",
+            "status": "HISTORICAL"
+          },
+          {
+            "member_path": "bloxcardsmeta/tierlist/plurral.html",
+            "title": "Plurral",
+            "sha256": "a3a6552b8e5e07969bbd6a0a78f5817d7ddc7ef7cdef967ff620687786bc6d2c",
+            "screenshot_paths": [
+              "/images/plurral.png"
+            ],
+            "credit": "Deck and explanation by ellenacell",
+            "decklist_format": "image",
+            "status": "HISTORICAL"
+          },
+          {
+            "member_path": "bloxcardsmeta/tierlist/redel.html",
+            "title": "Red E/L",
+            "sha256": "dca873b5796da5ad77751c8c26dd96de0de366f87df175de122165d42bd3270d",
+            "screenshot_paths": [
+              "/images/redel1.png",
+              "/images/redel2.png"
+            ],
+            "credit": "Deck and explanation by hickteck",
+            "decklist_format": "image",
+            "status": "HISTORICAL"
+          },
+          {
+            "member_path": "bloxcardsmeta/tierlist/rglib.html",
+            "title": "RG Liberate",
+            "sha256": "988a84999e1d8c8954fffd2ecae3c9ef8db96809689d783cfcfafeff73a2a559",
+            "screenshot_paths": [
+              "/images/rglib.png"
+            ],
+            "credit": "Deck and explanation by reeturtle342",
+            "decklist_format": "image",
+            "status": "HISTORICAL"
+          },
+          {
+            "member_path": "bloxcardsmeta/tierlist/rgyzoo.html",
+            "title": "RGY Zoo",
+            "sha256": "0e9043251a5ca0eac272684c587c85a500e80dd9051dad36b5aa12efd1f3d5dc",
+            "screenshot_paths": [
+              "/images/rgyzoo.png"
+            ],
+            "credit": "Deck and explanation by lidusha66",
+            "decklist_format": "image",
+            "status": "HISTORICAL"
+          },
+          {
+            "member_path": "bloxcardsmeta/tierlist/rygears.html",
+            "title": "RY Gears",
+            "sha256": "8009b799a21ac4aa2ab2ffb2417f6a51ff8af7bd9619ce35ac6ef90b52e2e459",
+            "screenshot_paths": [
+              "/images/rygears.png"
+            ],
+            "credit": "Deck by TheModernBrometheus, explanation by hickteck",
+            "decklist_format": "image",
+            "status": "HISTORICAL"
+          },
+          {
+            "member_path": "bloxcardsmeta/tierlist/rymid.html",
+            "title": "RY Midrange",
+            "sha256": "466c506c8bfff43000bb7f756c94372431992f970701213c0e603455304a469d",
+            "screenshot_paths": [
+              "/images/rymid.png"
+            ],
+            "credit": "Deck and explanation by hickteck",
+            "decklist_format": "image",
+            "status": "HISTORICAL"
+          }
+        ],
+        "doges_noobs_strategy_paragraph_identical": true,
+        "tierlist_last_updated_text": "3/8/2026"
+      },
+      "limitations": [
+        "The ZIP's HEAD commit is March 11, 2026; pushed_at in April does not prove its contents were updated then.",
+        "The tier list is subjective historical community analysis, not evidence for the December event metagame.",
+        "The 17 deck pages present lists as images; no text deck-export strings were found in their HTML.",
+        "The Doges page's strategy paragraph is identical to the Noobs page's paragraph and discusses Noobs; do not ingest it as Doge strategy.",
+        "No source code, full strategy prose, or images from the archive are rehosted in BloxCardsMemory."
+      ]
+    }
+  ],
+  "official_release_observation": {
+    "id": "roblox-medieval-clash-2026-12-14",
+    "source_url": "https://www.roblox.com/games/270748344/Blox-Cards-TCG",
+    "checked_on": "2026-12-14",
+    "publisher": "Chaos Organization via the official Roblox experience description",
+    "direct_page_read": true,
+    "observed_title": "[😈DWA2] Blox Cards TCG 🃏",
+    "finding": "The official description advertises Medieval Clash as the second of four Demon Wars sets.",
+    "scope": "SET_LEVEL_ADVERTISEMENT",
+    "exact_release_time_verified": false,
+    "individual_card_definitions_verified": false,
+    "upcoming_patch_eta_verified": false,
+    "policy": "Keep the imported DWFuture snapshot definitions UNRELEASED_PLAYTEST until card-level release and current behavior evidence is attached; this observation alone does not promote them."
+  },
+  "unresolved": [
+    "Establish redistribution permissions for each upstream source and its assets before copying third-party source or images.",
+    "Reconcile historical names, alternate art, and gameplay identities before counting unique playable cards.",
+    "Verify current card text and release status independently for every playtest definition used in current advice.",
+    "Obtain current event deck exports and dated in-game evidence; none of these three secondary repositories establishes the December event lists or matchup results."
+  ]
+}
