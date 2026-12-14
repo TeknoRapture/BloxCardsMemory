@@ -10,6 +10,8 @@ from urllib.parse import unquote
 
 from catalogue import ROOT, is_variant, load_cards
 from cards import validate_inventory
+from evidence import load_evidence, validate_evidence
+from acquisition import validate_acquisition
 
 
 def main():
@@ -67,9 +69,28 @@ def main():
         errors.append("Import-report total does not match card records")
     for file in sorted((ROOT / "collections").rglob("inventory.json")):
         try:
-            validate_inventory(json.loads(file.read_text(encoding="utf-8")))
+            validate_inventory(json.loads(file.read_text(encoding="utf-8")), records)
         except ValueError as exc:
             errors.append(str(file.relative_to(ROOT)) + ": " + str(exc))
+    evidence = load_evidence()
+    errors.extend(validate_evidence(evidence, records))
+    errors.extend(validate_acquisition(root=ROOT, card_records=records))
+    evidence_by_id = {item["id"]: item for item in evidence}
+    web_manifest = json.loads((ROOT / "sources/manifests/current-web-evidence-2026-12-14.json").read_text(encoding="utf-8"))
+    web_records = web_manifest["records"]
+    if web_manifest["text_revision_count"] != len(web_records) or len({item["revision_id"] for item in web_records}) != len(web_records):
+        errors.append("Wiki research manifest count or unique revision IDs disagree")
+    for reference in web_records:
+        item = evidence_by_id.get(reference["evidence_id"])
+        expected_path = "database/evidence/records/" + reference["evidence_id"] + ".json"
+        if reference["evidence_path"] != expected_path or not (ROOT / expected_path).is_file() or item is None:
+            errors.append("Wiki manifest evidence reference is unresolved: " + reference["title"])
+            continue
+        source = item["source"]
+        expected = (str(reference["revision_id"]), reference["revision_timestamp"], reference["revision_url"], reference["wikitext_sha256"])
+        actual = (source["revision"], source["updated_at"], source["url"], source["content_sha256"])
+        if actual != expected or source["authority"] != "COMMUNITY_WIKI" or item["subject"]["name"] != reference["title"]:
+            errors.append("Wiki manifest provenance disagrees with evidence: " + reference["title"])
     graph_path = ROOT / "relationships/graph/debt-seed.json"
     graph = json.loads(graph_path.read_text(encoding="utf-8"))
     node_ids = [node["id"] for node in graph["nodes"]]
@@ -112,6 +133,8 @@ def main():
         build = json.loads(build_path.read_text(encoding="utf-8"))
         if build["card_pages"] != len({r["id"] for r in records if not is_variant(r)}):
             errors.append("Wiki card-page count disagrees with catalogue")
+        if build.get("evidence_pages", 0) != len(evidence):
+            errors.append("Wiki evidence-page count disagrees with ledger")
         for relative in build["paths"]:
             if not (ROOT / relative).is_file():
                 errors.append("Missing generated page: " + relative)
@@ -119,6 +142,8 @@ def main():
         errors.append("Wiki generation manifest missing")
     output = {"valid": not errors, "card_records": len(records), "top_level_records": sum(not is_variant(r) for r in records),
               "relative_links_checked": link_count, "graph_nodes": len(graph["nodes"]), "graph_edges": len(graph["edges"]),
+              "evidence_records": len(evidence),
+              "acquisition_records": len(json.loads((ROOT / "database/acquisition/i0mu-66ae8cd-quests.json").read_text(encoding="utf-8"))["records"]),
               "errors": errors[:100], "error_count": len(errors)}
     print(json.dumps(output, ensure_ascii=False, indent=2))
     return 1 if errors else 0

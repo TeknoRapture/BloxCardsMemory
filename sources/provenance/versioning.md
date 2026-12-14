@@ -25,3 +25,7 @@ The primary source is [I0MU/BloxCards](https://github.com/I0MU/BloxCards), descr
 The [DWFuture settings](https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture/Settings.lua) identify that library as playtesting. Preserve this provenance even when a card with the same name is observed in a released event.
 
 Every current-game conclusion must identify its evidence. Player observations, card descriptions, source behavior, and runtime experiments may disagree; retain the disagreement for resolution.
+
+## Implemented continuation evidence layer
+
+The [dated ledger](../../database/evidence/README.md) and [generated evidence index](../../wiki/evidence.md) now preserve later documentation and user exports without modifying the initial card records. Community wiki claims have exact revision IDs, edit dates, content hashes and candidate identity links. They are not a current-rules overlay. No source definition is promoted automatically. The original JSONL card pipeline still needs explicit multi-version selection and per-snapshot report support before adding a second imported version.

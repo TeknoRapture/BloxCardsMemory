@@ -1,0 +1,938 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_id": "quests-i0mu-66ae8cd",
+  "repository": "I0MU/BloxCards",
+  "commit": "66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+  "checked_on": "2026-12-14",
+  "coverage": {
+    "kind": "REVIEWED_SELECTION",
+    "quest_count": 16,
+    "complete_quest_catalogue": false,
+    "verified_current_quests": 0
+  },
+  "records": [
+    {
+      "id": "quest-ef0800e475ade5cb",
+      "definition_id": "quest-ef0800e475ade5cb@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "source_key": "PurchaseCardPack",
+      "category": "Special",
+      "topic": "BEGINNER_TASKS",
+      "name": null,
+      "objective": {
+        "stat": "CardPacksOpened",
+        "amount": 1,
+        "source_type": null,
+        "is_addition": null
+      },
+      "prerequisite": {
+        "source_key": null,
+        "quest_id": null,
+        "declaration": "ABSENT"
+      },
+      "flags": {
+        "starter_quest": true,
+        "cant_redeem": null
+      },
+      "rewards": {
+        "BloxBux": 100,
+        "Cards": {},
+        "Packs": {
+          "Strife's Arsenal": 1
+        },
+        "Sleeves": {},
+        "Ranks": {}
+      },
+      "reward_card_refs": [],
+      "status": {
+        "release": "UNKNOWN",
+        "verification": "SOURCE_SNAPSHOT_ONLY",
+        "current_availability": "UNKNOWN"
+      },
+      "source": {
+        "repository": "I0MU/BloxCards",
+        "commit": "66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+        "path": "ReplicatedStorage/Quest/AllSpecialQuests.lua",
+        "blob_sha": "a24cb0e926d3183abfa308d8bc59801c2033b65e",
+        "size_bytes": 2261,
+        "checked_on": "2026-12-14",
+        "authority": "UNOFFICIAL_PLAYTEST_REMAKE_SNAPSHOT",
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Quest/AllSpecialQuests.lua#L6-L17",
+        "line_start": 6,
+        "line_end": 17,
+        "definition_sha256": "d6d7ce8588aeab10d62b630b24df5144c4b880b06b3841b1a1e462322e297d00"
+      },
+      "unresolved": [
+        "CURRENT_REWARDS_AND_AVAILABILITY_UNVERIFIED",
+        "QUEST_PREREQUISITE_IS_NOT_PROOF_OF_NPC_BATTLE_UNLOCK"
+      ]
+    },
+    {
+      "id": "quest-7d6a729b8d74b799",
+      "definition_id": "quest-7d6a729b8d74b799@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "source_key": "EditDeck",
+      "category": "Special",
+      "topic": "BEGINNER_TASKS",
+      "name": null,
+      "objective": {
+        "stat": "EditedDeck",
+        "amount": 1,
+        "source_type": null,
+        "is_addition": null
+      },
+      "prerequisite": {
+        "source_key": null,
+        "quest_id": null,
+        "declaration": "ABSENT"
+      },
+      "flags": {
+        "starter_quest": true,
+        "cant_redeem": null
+      },
+      "rewards": {
+        "BloxBux": 100,
+        "Cards": {},
+        "Packs": {
+          "Strife's Arsenal": 1
+        },
+        "Sleeves": {},
+        "Ranks": {}
+      },
+      "reward_card_refs": [],
+      "status": {
+        "release": "UNKNOWN",
+        "verification": "SOURCE_SNAPSHOT_ONLY",
+        "current_availability": "UNKNOWN"
+      },
+      "source": {
+        "repository": "I0MU/BloxCards",
+        "commit": "66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+        "path": "ReplicatedStorage/Quest/AllSpecialQuests.lua",
+        "blob_sha": "a24cb0e926d3183abfa308d8bc59801c2033b65e",
+        "size_bytes": 2261,
+        "checked_on": "2026-12-14",
+        "authority": "UNOFFICIAL_PLAYTEST_REMAKE_SNAPSHOT",
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Quest/AllSpecialQuests.lua#L18-L29",
+        "line_start": 18,
+        "line_end": 29,
+        "definition_sha256": "9ba165cec9dded27e1b938527d2fdbf3d29c0b2025761c3381513c2bc2e16d86"
+      },
+      "unresolved": [
+        "CURRENT_REWARDS_AND_AVAILABILITY_UNVERIFIED",
+        "QUEST_PREREQUISITE_IS_NOT_PROOF_OF_NPC_BATTLE_UNLOCK"
+      ]
+    },
+    {
+      "id": "quest-93ab74d53f8cdb01",
+      "definition_id": "quest-93ab74d53f8cdb01@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "source_key": "CheckQuests",
+      "category": "Special",
+      "topic": "BEGINNER_TASKS",
+      "name": null,
+      "objective": {
+        "stat": "CompletedQuest",
+        "amount": 1,
+        "source_type": null,
+        "is_addition": null
+      },
+      "prerequisite": {
+        "source_key": null,
+        "quest_id": null,
+        "declaration": "ABSENT"
+      },
+      "flags": {
+        "starter_quest": true,
+        "cant_redeem": null
+      },
+      "rewards": {
+        "BloxBux": 100,
+        "Cards": {},
+        "Packs": {
+          "Strife's Arsenal": 1
+        },
+        "Sleeves": {},
+        "Ranks": {}
+      },
+      "reward_card_refs": [],
+      "status": {
+        "release": "UNKNOWN",
+        "verification": "SOURCE_SNAPSHOT_ONLY",
+        "current_availability": "UNKNOWN"
+      },
+      "source": {
+        "repository": "I0MU/BloxCards",
+        "commit": "66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+        "path": "ReplicatedStorage/Quest/AllSpecialQuests.lua",
+        "blob_sha": "a24cb0e926d3183abfa308d8bc59801c2033b65e",
+        "size_bytes": 2261,
+        "checked_on": "2026-12-14",
+        "authority": "UNOFFICIAL_PLAYTEST_REMAKE_SNAPSHOT",
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Quest/AllSpecialQuests.lua#L30-L41",
+        "line_start": 30,
+        "line_end": 41,
+        "definition_sha256": "25027a10848073abf21feb7317e28393a935c5ed3f2cfdb6773e15f59ecc0862"
+      },
+      "unresolved": [
+        "CURRENT_REWARDS_AND_AVAILABILITY_UNVERIFIED",
+        "QUEST_PREREQUISITE_IS_NOT_PROOF_OF_NPC_BATTLE_UNLOCK"
+      ]
+    },
+    {
+      "id": "quest-c9aca11a239503dc",
+      "definition_id": "quest-c9aca11a239503dc@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "source_key": "BeatAnAI",
+      "category": "Special",
+      "topic": "BEGINNER_TASKS",
+      "name": null,
+      "objective": {
+        "stat": "BotGamesWon",
+        "amount": 2,
+        "source_type": null,
+        "is_addition": null
+      },
+      "prerequisite": {
+        "source_key": null,
+        "quest_id": null,
+        "declaration": "ABSENT"
+      },
+      "flags": {
+        "starter_quest": true,
+        "cant_redeem": null
+      },
+      "rewards": {
+        "BloxBux": 100,
+        "Cards": {},
+        "Packs": {
+          "Strife's Arsenal": 1
+        },
+        "Sleeves": {},
+        "Ranks": {}
+      },
+      "reward_card_refs": [],
+      "status": {
+        "release": "UNKNOWN",
+        "verification": "SOURCE_SNAPSHOT_ONLY",
+        "current_availability": "UNKNOWN"
+      },
+      "source": {
+        "repository": "I0MU/BloxCards",
+        "commit": "66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+        "path": "ReplicatedStorage/Quest/AllSpecialQuests.lua",
+        "blob_sha": "a24cb0e926d3183abfa308d8bc59801c2033b65e",
+        "size_bytes": 2261,
+        "checked_on": "2026-12-14",
+        "authority": "UNOFFICIAL_PLAYTEST_REMAKE_SNAPSHOT",
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Quest/AllSpecialQuests.lua#L42-L53",
+        "line_start": 42,
+        "line_end": 53,
+        "definition_sha256": "5782c1c8245049348ea492003448dc79b10183c92515e884b712184fef3c810a"
+      },
+      "unresolved": [
+        "CURRENT_REWARDS_AND_AVAILABILITY_UNVERIFIED",
+        "QUEST_PREREQUISITE_IS_NOT_PROOF_OF_NPC_BATTLE_UNLOCK"
+      ]
+    },
+    {
+      "id": "quest-ba339a7a646021ef",
+      "definition_id": "quest-ba339a7a646021ef@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "source_key": "PlayBattle",
+      "category": "Special",
+      "topic": "BEGINNER_TASKS",
+      "name": null,
+      "objective": {
+        "stat": "PlayBattle",
+        "amount": 1,
+        "source_type": null,
+        "is_addition": null
+      },
+      "prerequisite": {
+        "source_key": null,
+        "quest_id": null,
+        "declaration": "ABSENT"
+      },
+      "flags": {
+        "starter_quest": true,
+        "cant_redeem": null
+      },
+      "rewards": {
+        "BloxBux": 100,
+        "Cards": {},
+        "Packs": {
+          "Strife's Arsenal": 1
+        },
+        "Sleeves": {},
+        "Ranks": {}
+      },
+      "reward_card_refs": [],
+      "status": {
+        "release": "UNKNOWN",
+        "verification": "SOURCE_SNAPSHOT_ONLY",
+        "current_availability": "UNKNOWN"
+      },
+      "source": {
+        "repository": "I0MU/BloxCards",
+        "commit": "66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+        "path": "ReplicatedStorage/Quest/AllSpecialQuests.lua",
+        "blob_sha": "a24cb0e926d3183abfa308d8bc59801c2033b65e",
+        "size_bytes": 2261,
+        "checked_on": "2026-12-14",
+        "authority": "UNOFFICIAL_PLAYTEST_REMAKE_SNAPSHOT",
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Quest/AllSpecialQuests.lua#L54-L65",
+        "line_start": 54,
+        "line_end": 65,
+        "definition_sha256": "5e6f316fa3369d1580d9096eee976d216b68b2f6d3f140da7c7f3edb1e88c3f8"
+      },
+      "unresolved": [
+        "CURRENT_REWARDS_AND_AVAILABILITY_UNVERIFIED",
+        "QUEST_PREREQUISITE_IS_NOT_PROOF_OF_NPC_BATTLE_UNLOCK"
+      ]
+    },
+    {
+      "id": "quest-307176c0a21e46a1",
+      "definition_id": "quest-307176c0a21e46a1@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "source_key": "ReachLevel3",
+      "category": "Special",
+      "topic": "BEGINNER_TASKS",
+      "name": null,
+      "objective": {
+        "stat": "Level",
+        "amount": 3,
+        "source_type": null,
+        "is_addition": null
+      },
+      "prerequisite": {
+        "source_key": null,
+        "quest_id": null,
+        "declaration": "ABSENT"
+      },
+      "flags": {
+        "starter_quest": true,
+        "cant_redeem": null
+      },
+      "rewards": {
+        "BloxBux": 100,
+        "Cards": {},
+        "Packs": {
+          "Strife's Arsenal": 1
+        },
+        "Sleeves": {},
+        "Ranks": {}
+      },
+      "reward_card_refs": [],
+      "status": {
+        "release": "UNKNOWN",
+        "verification": "SOURCE_SNAPSHOT_ONLY",
+        "current_availability": "UNKNOWN"
+      },
+      "source": {
+        "repository": "I0MU/BloxCards",
+        "commit": "66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+        "path": "ReplicatedStorage/Quest/AllSpecialQuests.lua",
+        "blob_sha": "a24cb0e926d3183abfa308d8bc59801c2033b65e",
+        "size_bytes": 2261,
+        "checked_on": "2026-12-14",
+        "authority": "UNOFFICIAL_PLAYTEST_REMAKE_SNAPSHOT",
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Quest/AllSpecialQuests.lua#L66-L77",
+        "line_start": 66,
+        "line_end": 77,
+        "definition_sha256": "cdf45b8b7d303a9253c0afce5abf1fe65c9584a694d910a834b169f441dc65bd"
+      },
+      "unresolved": [
+        "CURRENT_REWARDS_AND_AVAILABILITY_UNVERIFIED",
+        "QUEST_PREREQUISITE_IS_NOT_PROOF_OF_NPC_BATTLE_UNLOCK"
+      ]
+    },
+    {
+      "id": "quest-0c86800646434a20",
+      "definition_id": "quest-0c86800646434a20@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "source_key": "CompleteStarterQuests",
+      "category": "Special",
+      "topic": "BEGINNER_TASKS",
+      "name": null,
+      "objective": {
+        "stat": "CompleteStarterQuests",
+        "amount": 6,
+        "source_type": null,
+        "is_addition": null
+      },
+      "prerequisite": {
+        "source_key": null,
+        "quest_id": null,
+        "declaration": "ABSENT"
+      },
+      "flags": {
+        "starter_quest": null,
+        "cant_redeem": null
+      },
+      "rewards": {
+        "BloxBux": 0,
+        "Cards": {
+          "Travelling Student": 1
+        },
+        "Packs": {
+          "Strife's Arsenal": 10
+        },
+        "Sleeves": {},
+        "Ranks": [
+          "Fast Learner"
+        ]
+      },
+      "reward_card_refs": [
+        {
+          "source_key": "Travelling Student",
+          "quantity": 1,
+          "resolution": "EXACT_SOURCE_KEY",
+          "card_id": "card-ff4ebc87f9c13132",
+          "definition_id": "card-ff4ebc87f9c13132@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+          "variant_of": "card-29c4413bb87d2c5f",
+          "wiki_card_id": "card-29c4413bb87d2c5f"
+        }
+      ],
+      "status": {
+        "release": "UNKNOWN",
+        "verification": "SOURCE_SNAPSHOT_ONLY",
+        "current_availability": "UNKNOWN"
+      },
+      "source": {
+        "repository": "I0MU/BloxCards",
+        "commit": "66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+        "path": "ReplicatedStorage/Quest/AllSpecialQuests.lua",
+        "blob_sha": "a24cb0e926d3183abfa308d8bc59801c2033b65e",
+        "size_bytes": 2261,
+        "checked_on": "2026-12-14",
+        "authority": "UNOFFICIAL_PLAYTEST_REMAKE_SNAPSHOT",
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Quest/AllSpecialQuests.lua#L78-L88",
+        "line_start": 78,
+        "line_end": 88,
+        "definition_sha256": "829607ab3b0c2df6e215474b2b1fe2226f4d3d5469e567a0b0c74410f79e0587"
+      },
+      "unresolved": [
+        "CURRENT_REWARDS_AND_AVAILABILITY_UNVERIFIED",
+        "QUEST_PREREQUISITE_IS_NOT_PROOF_OF_NPC_BATTLE_UNLOCK"
+      ]
+    },
+    {
+      "id": "quest-1d1fe39d25aa5760",
+      "definition_id": "quest-1d1fe39d25aa5760@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "source_key": "BotDuelists1",
+      "category": "Story",
+      "topic": "DUELIST_DEVIL",
+      "name": "Duelist Devil",
+      "objective": {
+        "stat": "NPCQuestDuelistDevil",
+        "amount": 1,
+        "source_type": "Objective",
+        "is_addition": false
+      },
+      "prerequisite": {
+        "source_key": null,
+        "quest_id": null,
+        "declaration": "EXPLICIT_NIL"
+      },
+      "flags": {
+        "starter_quest": null,
+        "cant_redeem": null
+      },
+      "rewards": {
+        "Ranks": [
+          "It's time to D-D-D-D-Duel!"
+        ]
+      },
+      "reward_card_refs": [],
+      "status": {
+        "release": "UNKNOWN",
+        "verification": "SOURCE_SNAPSHOT_ONLY",
+        "current_availability": "UNKNOWN"
+      },
+      "source": {
+        "repository": "I0MU/BloxCards",
+        "commit": "66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+        "path": "ReplicatedStorage/Quest/AllQuests.lua",
+        "blob_sha": "31b2eb32aaad0e543fea869bd4b209122f9fb689",
+        "size_bytes": 192041,
+        "checked_on": "2026-12-14",
+        "authority": "UNOFFICIAL_PLAYTEST_REMAKE_SNAPSHOT",
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Quest/AllQuests.lua#L4751-L4764",
+        "line_start": 4751,
+        "line_end": 4764,
+        "definition_sha256": "76d7faa550dec0956e78d31ddf4a51e7e3c8c40deb75e29ff53ddbf533922eb7"
+      },
+      "unresolved": [
+        "CURRENT_REWARDS_AND_AVAILABILITY_UNVERIFIED",
+        "QUEST_PREREQUISITE_IS_NOT_PROOF_OF_NPC_BATTLE_UNLOCK"
+      ]
+    },
+    {
+      "id": "quest-c9d81d951bd846da",
+      "definition_id": "quest-c9d81d951bd846da@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "source_key": "BotDuelists2",
+      "category": "Story",
+      "topic": "DUELIST_DEVIL",
+      "name": "Mysterious Opponents",
+      "objective": {
+        "stat": {
+          "BOT_WINS_QueueBotAC": 1,
+          "BOT_WINS_QueueBotB": 1,
+          "BOT_WINS_QueueBotBG": 1,
+          "BOT_WINS_QueueBotG": 1,
+          "BOT_WINS_QueueBotR": 1,
+          "BOT_WINS_QueueBotR2": 1,
+          "BOT_WINS_QueueBotRY": 1,
+          "BOT_WINS_QueueBotY1": 1,
+          "BOT_WINS_QueueBotY2": 1
+        },
+        "amount": 1,
+        "source_type": "Objective",
+        "is_addition": false
+      },
+      "prerequisite": {
+        "source_key": "BotDuelists1",
+        "quest_id": "quest-1d1fe39d25aa5760",
+        "declaration": "EXPLICIT_VALUE"
+      },
+      "flags": {
+        "starter_quest": null,
+        "cant_redeem": null
+      },
+      "rewards": {
+        "BloxBux": 1000,
+        "Ranks": [
+          "Thrall to a Higher Will",
+          "Slow and Steady",
+          "Friendly",
+          "Hail Redcliff!",
+          "The Razor",
+          "Burning",
+          "Yellow Duelist Supreme",
+          "All In",
+          "Scrub Killer"
+        ]
+      },
+      "reward_card_refs": [],
+      "status": {
+        "release": "UNKNOWN",
+        "verification": "SOURCE_SNAPSHOT_ONLY",
+        "current_availability": "UNKNOWN"
+      },
+      "source": {
+        "repository": "I0MU/BloxCards",
+        "commit": "66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+        "path": "ReplicatedStorage/Quest/AllQuests.lua",
+        "blob_sha": "31b2eb32aaad0e543fea869bd4b209122f9fb689",
+        "size_bytes": 192041,
+        "checked_on": "2026-12-14",
+        "authority": "UNOFFICIAL_PLAYTEST_REMAKE_SNAPSHOT",
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Quest/AllQuests.lua#L4765-L4799",
+        "line_start": 4765,
+        "line_end": 4799,
+        "definition_sha256": "5134d05838e7ea7ad84906a5f0a45b8a6211129c1d78e2943be4350b838a5759"
+      },
+      "unresolved": [
+        "CURRENT_REWARDS_AND_AVAILABILITY_UNVERIFIED",
+        "QUEST_PREREQUISITE_IS_NOT_PROOF_OF_NPC_BATTLE_UNLOCK"
+      ]
+    },
+    {
+      "id": "quest-a186d1125936ed6f",
+      "definition_id": "quest-a186d1125936ed6f@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "source_key": "BotDuelists3",
+      "category": "Story",
+      "topic": "DUELIST_DEVIL",
+      "name": "Throwdown Showdown",
+      "objective": {
+        "stat": {
+          "BOT_WINS_EdgeTheTimelord": 1,
+          "BOT_WINS_weepiewoop": 1,
+          "BOT_WINS_Spicy316": 1,
+          "BOT_WINS_BuffGains": 1,
+          "BOT_WINS_RichardTheKing": 1,
+          "BOT_WINS_Xeal": 1,
+          "BOT_WINS_Stars321": 1,
+          "BOT_WINS_JimmyTheGamer": 1,
+          "BOT_WINS_Cultist": 1
+        },
+        "amount": 1,
+        "source_type": "Objective",
+        "is_addition": false
+      },
+      "prerequisite": {
+        "source_key": "BotDuelists2",
+        "quest_id": "quest-c9d81d951bd846da",
+        "declaration": "EXPLICIT_VALUE"
+      },
+      "flags": {
+        "starter_quest": null,
+        "cant_redeem": null
+      },
+      "rewards": {
+        "BloxBux": 1500,
+        "Ranks": [
+          "Thine True Razor",
+          "that meebly beebly",
+          "Chill like Chili",
+          "OH YEAAAHHHHHH",
+          "Truth of Legend",
+          "I am better than you in every possible facet.",
+          "fermented wheat bun",
+          "the One true bacon",
+          "Exalted"
+        ],
+        "Stat": {
+          "NPCQuestQueueBot": 1
+        }
+      },
+      "reward_card_refs": [],
+      "status": {
+        "release": "UNKNOWN",
+        "verification": "SOURCE_SNAPSHOT_ONLY",
+        "current_availability": "UNKNOWN"
+      },
+      "source": {
+        "repository": "I0MU/BloxCards",
+        "commit": "66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+        "path": "ReplicatedStorage/Quest/AllQuests.lua",
+        "blob_sha": "31b2eb32aaad0e543fea869bd4b209122f9fb689",
+        "size_bytes": 192041,
+        "checked_on": "2026-12-14",
+        "authority": "UNOFFICIAL_PLAYTEST_REMAKE_SNAPSHOT",
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Quest/AllQuests.lua#L4800-L4835",
+        "line_start": 4800,
+        "line_end": 4835,
+        "definition_sha256": "758dbab133325bb9073a7efd4d51f2075dc8dd9800d283597aba5d6ec09e7a5c"
+      },
+      "unresolved": [
+        "CURRENT_REWARDS_AND_AVAILABILITY_UNVERIFIED",
+        "QUEST_PREREQUISITE_IS_NOT_PROOF_OF_NPC_BATTLE_UNLOCK"
+      ]
+    },
+    {
+      "id": "quest-64548c377dd024e0",
+      "definition_id": "quest-64548c377dd024e0@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "source_key": "JoinDWFaction",
+      "category": "Seasonals",
+      "topic": "DEMON_WARS_FACTION_REWARDS",
+      "name": "Drafted",
+      "objective": {
+        "stat": "JoinedDWFaction",
+        "amount": 1,
+        "source_type": "Scalar",
+        "is_addition": true
+      },
+      "prerequisite": {
+        "source_key": null,
+        "quest_id": null,
+        "declaration": "EXPLICIT_NIL"
+      },
+      "flags": {
+        "starter_quest": null,
+        "cant_redeem": null
+      },
+      "rewards": {
+        "BloxBux": 200,
+        "Cards": {},
+        "Packs": {},
+        "Sleeves": {},
+        "Ranks": {}
+      },
+      "reward_card_refs": [],
+      "status": {
+        "release": "UNKNOWN",
+        "verification": "SOURCE_SNAPSHOT_ONLY",
+        "current_availability": "UNKNOWN"
+      },
+      "source": {
+        "repository": "I0MU/BloxCards",
+        "commit": "66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+        "path": "ReplicatedStorage/Quest/AllQuests.lua",
+        "blob_sha": "31b2eb32aaad0e543fea869bd4b209122f9fb689",
+        "size_bytes": 192041,
+        "checked_on": "2026-12-14",
+        "authority": "UNOFFICIAL_PLAYTEST_REMAKE_SNAPSHOT",
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Quest/AllQuests.lua#L5037-L5054",
+        "line_start": 5037,
+        "line_end": 5054,
+        "definition_sha256": "bdcc202be0982fc92ef3cb5dbca4726999b5d83f0cf310dc1175f7db5299902c"
+      },
+      "unresolved": [
+        "CURRENT_REWARDS_AND_AVAILABILITY_UNVERIFIED",
+        "QUEST_PREREQUISITE_IS_NOT_PROOF_OF_NPC_BATTLE_UNLOCK"
+      ]
+    },
+    {
+      "id": "quest-d010f1ec42619ecc",
+      "definition_id": "quest-d010f1ec42619ecc@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "source_key": "EarnDWCurrency1",
+      "category": "Seasonals",
+      "topic": "DEMON_WARS_FACTION_REWARDS",
+      "name": "Footsoldier",
+      "objective": {
+        "stat": "DWCurrencyEarned",
+        "amount": 25,
+        "source_type": "Scalar",
+        "is_addition": true
+      },
+      "prerequisite": {
+        "source_key": "JoinDWFaction",
+        "quest_id": "quest-64548c377dd024e0",
+        "declaration": "EXPLICIT_VALUE"
+      },
+      "flags": {
+        "starter_quest": null,
+        "cant_redeem": null
+      },
+      "rewards": {
+        "BloxBux": 0,
+        "Cards": {},
+        "Packs": {
+          "Demon Wars": 1
+        },
+        "Sleeves": {},
+        "Ranks": {}
+      },
+      "reward_card_refs": [],
+      "status": {
+        "release": "UNKNOWN",
+        "verification": "SOURCE_SNAPSHOT_ONLY",
+        "current_availability": "UNKNOWN"
+      },
+      "source": {
+        "repository": "I0MU/BloxCards",
+        "commit": "66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+        "path": "ReplicatedStorage/Quest/AllQuests.lua",
+        "blob_sha": "31b2eb32aaad0e543fea869bd4b209122f9fb689",
+        "size_bytes": 192041,
+        "checked_on": "2026-12-14",
+        "authority": "UNOFFICIAL_PLAYTEST_REMAKE_SNAPSHOT",
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Quest/AllQuests.lua#L5055-L5072",
+        "line_start": 5055,
+        "line_end": 5072,
+        "definition_sha256": "8d470292160a47bf8251d1c5355bfb27442bbd48ce5fb3a3a0340a423b74c391"
+      },
+      "unresolved": [
+        "CURRENT_REWARDS_AND_AVAILABILITY_UNVERIFIED",
+        "QUEST_PREREQUISITE_IS_NOT_PROOF_OF_NPC_BATTLE_UNLOCK"
+      ]
+    },
+    {
+      "id": "quest-6ea23911a340a996",
+      "definition_id": "quest-6ea23911a340a996@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "source_key": "EarnDWCurrency2",
+      "category": "Seasonals",
+      "topic": "DEMON_WARS_FACTION_REWARDS",
+      "name": "Dependable Squire",
+      "objective": {
+        "stat": "DWCurrencyEarned",
+        "amount": 100,
+        "source_type": "Scalar",
+        "is_addition": true
+      },
+      "prerequisite": {
+        "source_key": "EarnDWCurrency1",
+        "quest_id": "quest-d010f1ec42619ecc",
+        "declaration": "EXPLICIT_VALUE"
+      },
+      "flags": {
+        "starter_quest": null,
+        "cant_redeem": null
+      },
+      "rewards": {
+        "BloxBux": 0,
+        "Cards": {},
+        "Packs": {
+          "Demon Wars": 2
+        },
+        "Sleeves": {},
+        "Ranks": {}
+      },
+      "reward_card_refs": [],
+      "status": {
+        "release": "UNKNOWN",
+        "verification": "SOURCE_SNAPSHOT_ONLY",
+        "current_availability": "UNKNOWN"
+      },
+      "source": {
+        "repository": "I0MU/BloxCards",
+        "commit": "66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+        "path": "ReplicatedStorage/Quest/AllQuests.lua",
+        "blob_sha": "31b2eb32aaad0e543fea869bd4b209122f9fb689",
+        "size_bytes": 192041,
+        "checked_on": "2026-12-14",
+        "authority": "UNOFFICIAL_PLAYTEST_REMAKE_SNAPSHOT",
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Quest/AllQuests.lua#L5073-L5090",
+        "line_start": 5073,
+        "line_end": 5090,
+        "definition_sha256": "b52006c6527171bfee1564c36841b357ae40d9a12e0a08bff62021e4daaad4a2"
+      },
+      "unresolved": [
+        "CURRENT_REWARDS_AND_AVAILABILITY_UNVERIFIED",
+        "QUEST_PREREQUISITE_IS_NOT_PROOF_OF_NPC_BATTLE_UNLOCK"
+      ]
+    },
+    {
+      "id": "quest-bbe973d40b41861b",
+      "definition_id": "quest-bbe973d40b41861b@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "source_key": "EarnDWCurrency3",
+      "category": "Seasonals",
+      "topic": "DEMON_WARS_FACTION_REWARDS",
+      "name": "Earl of Demons",
+      "objective": {
+        "stat": "DWCurrencyEarned",
+        "amount": 1000,
+        "source_type": "Scalar",
+        "is_addition": true
+      },
+      "prerequisite": {
+        "source_key": "EarnDWCurrency2",
+        "quest_id": "quest-6ea23911a340a996",
+        "declaration": "EXPLICIT_VALUE"
+      },
+      "flags": {
+        "starter_quest": null,
+        "cant_redeem": null
+      },
+      "rewards": {
+        "BloxBux": 0,
+        "Cards": {},
+        "Packs": {
+          "Demon Wars": 5
+        },
+        "Sleeves": {},
+        "Ranks": {}
+      },
+      "reward_card_refs": [],
+      "status": {
+        "release": "UNKNOWN",
+        "verification": "SOURCE_SNAPSHOT_ONLY",
+        "current_availability": "UNKNOWN"
+      },
+      "source": {
+        "repository": "I0MU/BloxCards",
+        "commit": "66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+        "path": "ReplicatedStorage/Quest/AllQuests.lua",
+        "blob_sha": "31b2eb32aaad0e543fea869bd4b209122f9fb689",
+        "size_bytes": 192041,
+        "checked_on": "2026-12-14",
+        "authority": "UNOFFICIAL_PLAYTEST_REMAKE_SNAPSHOT",
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Quest/AllQuests.lua#L5091-L5108",
+        "line_start": 5091,
+        "line_end": 5108,
+        "definition_sha256": "ce21d063b29e29308a7b06bfc30fd48c8d6d0ab935e71467a9dd68904a0e0b97"
+      },
+      "unresolved": [
+        "CURRENT_REWARDS_AND_AVAILABILITY_UNVERIFIED",
+        "QUEST_PREREQUISITE_IS_NOT_PROOF_OF_NPC_BATTLE_UNLOCK"
+      ]
+    },
+    {
+      "id": "quest-cb762c12eca543bc",
+      "definition_id": "quest-cb762c12eca543bc@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "source_key": "EarnDWCurrency4",
+      "category": "Seasonals",
+      "topic": "DEMON_WARS_FACTION_REWARDS",
+      "name": "Warmonger",
+      "objective": {
+        "stat": "DWCurrencyEarned",
+        "amount": 5000,
+        "source_type": "Scalar",
+        "is_addition": true
+      },
+      "prerequisite": {
+        "source_key": "EarnDWCurrency3",
+        "quest_id": "quest-bbe973d40b41861b",
+        "declaration": "EXPLICIT_VALUE"
+      },
+      "flags": {
+        "starter_quest": null,
+        "cant_redeem": null
+      },
+      "rewards": {
+        "BloxBux": 0,
+        "Cards": {},
+        "Packs": {
+          "Demon Wars-Foil": 1
+        },
+        "Sleeves": {},
+        "Ranks": {}
+      },
+      "reward_card_refs": [],
+      "status": {
+        "release": "UNKNOWN",
+        "verification": "SOURCE_SNAPSHOT_ONLY",
+        "current_availability": "UNKNOWN"
+      },
+      "source": {
+        "repository": "I0MU/BloxCards",
+        "commit": "66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+        "path": "ReplicatedStorage/Quest/AllQuests.lua",
+        "blob_sha": "31b2eb32aaad0e543fea869bd4b209122f9fb689",
+        "size_bytes": 192041,
+        "checked_on": "2026-12-14",
+        "authority": "UNOFFICIAL_PLAYTEST_REMAKE_SNAPSHOT",
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Quest/AllQuests.lua#L5109-L5126",
+        "line_start": 5109,
+        "line_end": 5126,
+        "definition_sha256": "44c95807e42843365ff2f701ff18d32c03c1e3bdf03aca12338dd7c95d4145ca"
+      },
+      "unresolved": [
+        "CURRENT_REWARDS_AND_AVAILABILITY_UNVERIFIED",
+        "QUEST_PREREQUISITE_IS_NOT_PROOF_OF_NPC_BATTLE_UNLOCK"
+      ]
+    },
+    {
+      "id": "quest-e624f263b3b523d6",
+      "definition_id": "quest-e624f263b3b523d6@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "source_key": "EarnDWCurrency5",
+      "category": "Seasonals",
+      "topic": "DEMON_WARS_FACTION_REWARDS",
+      "name": "Elder Demon",
+      "objective": {
+        "stat": "DWCurrencyEarned",
+        "amount": 10000,
+        "source_type": "Scalar",
+        "is_addition": true
+      },
+      "prerequisite": {
+        "source_key": null,
+        "quest_id": null,
+        "declaration": "ABSENT"
+      },
+      "flags": {
+        "starter_quest": null,
+        "cant_redeem": null
+      },
+      "rewards": {
+        "BloxBux": 0,
+        "Cards": {},
+        "Packs": {
+          "Demon Wars-Foil": 5
+        },
+        "Sleeves": {},
+        "Ranks": [
+          "<font color=\"#022058\">Elder Demon</font>"
+        ]
+      },
+      "reward_card_refs": [],
+      "status": {
+        "release": "UNKNOWN",
+        "verification": "SOURCE_SNAPSHOT_ONLY",
+        "current_availability": "UNKNOWN"
+      },
+      "source": {
+        "repository": "I0MU/BloxCards",
+        "commit": "66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+        "path": "ReplicatedStorage/Quest/AllQuests.lua",
+        "blob_sha": "31b2eb32aaad0e543fea869bd4b209122f9fb689",
+        "size_bytes": 192041,
+        "checked_on": "2026-12-14",
+        "authority": "UNOFFICIAL_PLAYTEST_REMAKE_SNAPSHOT",
+        "url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/Quest/AllQuests.lua#L5127-L5143",
+        "line_start": 5127,
+        "line_end": 5143,
+        "definition_sha256": "eb7b7ea444c6e93a3e7241e816d308bac72d93a93d728285bda9a6064d9f48ca"
+      },
+      "unresolved": [
+        "CURRENT_REWARDS_AND_AVAILABILITY_UNVERIFIED",
+        "QUEST_PREREQUISITE_IS_NOT_PROOF_OF_NPC_BATTLE_UNLOCK"
+      ]
+    }
+  ]
+}

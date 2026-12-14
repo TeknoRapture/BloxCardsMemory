@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0.0",
+  "id": "evidence-wiki-pathetic-oddsmaker-r125633",
+  "subject": {
+    "kind": "card",
+    "name": "Pathetic Oddsmaker"
+  },
+  "source": {
+    "authority": "COMMUNITY_WIKI",
+    "title": "Pathetic Oddsmaker — Blox Cards Wiki",
+    "url": "https://blox-cards.fandom.com/wiki/Pathetic_Oddsmaker?oldid=125633",
+    "revision": "125633",
+    "updated_at": "2026-04-26T07:50:04Z",
+    "observed_at": null,
+    "checked_on": "2026-12-14",
+    "locator": "Main card table, page 26683; pinned revision read through the MediaWiki API.",
+    "content_sha256": "ac918bf2c30df2693f81cd08bacb926f4b831b6a54e157f48f3ec1b805c08c6d"
+  },
+  "game_version": null,
+  "verification": "DOCUMENTED_NOT_LIVE_VERIFIED",
+  "claims": [
+    {
+      "field": "costs_raw",
+      "value": "4C",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "color",
+      "value": "Colourless",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rarity",
+      "value": "Common",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.health",
+      "value": 300,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.power",
+      "value": 300,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rules.summary",
+      "value": "On cast, provides Green, Blue and Yellow Crystal choices, with one eligible for placement into the baseplate.",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "source.categories",
+      "value": [
+        "Pits of the Umberlords (Pack)",
+        "Art Errors",
+        "Oddsmaker",
+        "Summer Salt"
+      ],
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    }
+  ],
+  "card_links": [
+    {
+      "card_id": "card-19e0b9215cc9f595",
+      "definition_id": "card-19e0b9215cc9f595@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    },
+    {
+      "card_id": "card-6f1a5916c96d667b",
+      "definition_id": "card-6f1a5916c96d667b@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    }
+  ],
+  "artifacts": [],
+  "supersedes": [],
+  "limitations": [
+    "Community documentation is not an official ruling or observed execution.",
+    "The revision timestamp dates the wiki edit, not a game patch or release. A latest page may preserve prerelease or outdated information.",
+    "Source identity links are candidates; no source snapshot, card status, ownership or legality is changed.",
+    "The page explicitly warns that original artwork has an incorrect cost. The literal wiki cost is 4C; artwork cannot be substituted without checking version."
+  ]
+}

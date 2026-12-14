@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "id": "evidence-tekno-rainbow-export-20261213",
+  "subject": {
+    "kind": "deck",
+    "name": "Tekno rainbow faction export — 2026-12-13"
+  },
+  "source": {
+    "authority": "USER_REPORT",
+    "title": "Find Lycanthrope Precon — Tekno supplied rainbow faction deck export",
+    "url": null,
+    "revision": null,
+    "updated_at": null,
+    "observed_at": "2026-12-13T21:09:25Z",
+    "checked_on": "2026-12-14",
+    "locator": "Original user message at 2026-12-13T21:09:25Z; exact export recovered from conversation context in the continuation thread. Tekno selected the rainbow faction at 2026-12-13T20:58:52Z.",
+    "content_sha256": "109b322361de23bc22c5c69f0d2c475742d2d823162bd85ca8ecbce57b9e4cfe"
+  },
+  "game_version": null,
+  "verification": "USER_REPORTED",
+  "claims": [
+    {
+      "field": "deck.total_cards",
+      "value": 40,
+      "basis": "DERIVED_COUNT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "deck.distinct_names",
+      "value": 15,
+      "basis": "DERIVED_COUNT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "deck.contents",
+      "value": [
+        {
+          "name": "Aenigma Scholar",
+          "copies": 3
+        },
+        {
+          "name": "Akitopharan Mortomigrant",
+          "copies": 2
+        },
+        {
+          "name": "Civilised Brute",
+          "copies": 3
+        },
+        {
+          "name": "Defiled Dogsbody",
+          "copies": 3
+        },
+        {
+          "name": "Frinigus",
+          "copies": 4
+        },
+        {
+          "name": "Glaecium",
+          "copies": 3
+        },
+        {
+          "name": "Herald of Court Susminstre",
+          "copies": 3
+        },
+        {
+          "name": "Imperial Usurer",
+          "copies": 3
+        },
+        {
+          "name": "Pathetic Oddsmaker",
+          "copies": 4
+        },
+        {
+          "name": "Pumpkindread Knight",
+          "copies": 3
+        },
+        {
+          "name": "Robert Haxbury",
+          "copies": 1
+        },
+        {
+          "name": "Shimmering Stems Sanctify Schisms",
+          "copies": 2
+        },
+        {
+          "name": "Studbomb",
+          "copies": 2
+        },
+        {
+          "name": "Urbis, the Holy Isles",
+          "copies": 2
+        },
+        {
+          "name": "Witch Inquisitor",
+          "copies": 2
+        }
+      ],
+      "basis": "USER_REPORT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "deck.export_path",
+      "value": "decks/event/tekno-rainbow-2026-12-13.txt",
+      "basis": "USER_REPORT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "deck.context",
+      "value": "User selected rainbow faction and supplied this export. It is not independently established as the official unmodified preconstructed deck.",
+      "basis": "USER_REPORT",
+      "confidence": "HIGH"
+    }
+  ],
+  "card_links": [
+    {
+      "card_id": "card-0e9eac60165c2c8b",
+      "definition_id": "card-0e9eac60165c2c8b@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    },
+    {
+      "card_id": "card-19e0b9215cc9f595",
+      "definition_id": "card-19e0b9215cc9f595@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    },
+    {
+      "card_id": "card-40830aed372f9b58",
+      "definition_id": "card-40830aed372f9b58@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    },
+    {
+      "card_id": "card-6f1a5916c96d667b",
+      "definition_id": "card-6f1a5916c96d667b@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    },
+    {
+      "card_id": "card-77fb915f96c89f21",
+      "definition_id": "card-77fb915f96c89f21@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    },
+    {
+      "card_id": "card-a2ccf5234e4f95fc",
+      "definition_id": "card-a2ccf5234e4f95fc@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    },
+    {
+      "card_id": "card-c2849457c9f9e900",
+      "definition_id": "card-c2849457c9f9e900@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    },
+    {
+      "card_id": "card-d40c4a17a47193f3",
+      "definition_id": "card-d40c4a17a47193f3@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "decks/event/tekno-rainbow-2026-12-13.txt",
+      "sha256": "a7237d9f01d77a8c33c4d8703343eaf22a81410e960bed7edcc7fb7c9dc97fd1"
+    }
+  ],
+  "supersedes": [],
+  "limitations": [
+    "The supplied text is complete as recovered; export contents do not establish ownership, current card rules, event legality or the official starter composition.",
+    "No mono-red faction export was present in the retrieved context.",
+    "An exact display-name match to the November source remains a candidate identity link. Ambiguous variants and absent names are unresolved.",
+    "Game patch identifier was not recorded."
+  ]
+}

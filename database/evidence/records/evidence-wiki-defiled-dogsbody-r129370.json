@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0.0",
+  "id": "evidence-wiki-defiled-dogsbody-r129370",
+  "subject": {
+    "kind": "card",
+    "name": "Defiled Dogsbody"
+  },
+  "source": {
+    "authority": "COMMUNITY_WIKI",
+    "title": "Defiled Dogsbody — Blox Cards Wiki",
+    "url": "https://blox-cards.fandom.com/wiki/Defiled_Dogsbody?oldid=129370",
+    "revision": "129370",
+    "updated_at": "2026-12-09T20:47:43Z",
+    "observed_at": null,
+    "checked_on": "2026-12-14",
+    "locator": "Main card table, page 39114; pinned revision read through the MediaWiki API.",
+    "content_sha256": "080b0d3bbbc0b5f3e072feaa943a31f23d964c14a31723cd8b1ce69afe722945"
+  },
+  "game_version": null,
+  "verification": "DOCUMENTED_NOT_LIVE_VERIFIED",
+  "claims": [
+    {
+      "field": "costs_raw",
+      "value": "1G 1B 2Y",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "color",
+      "value": "Yellow",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rarity",
+      "value": "Common",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.health",
+      "value": 500,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.power",
+      "value": 500,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rules.summary",
+      "value": "During its controller's turn, an enemy fighter death can produce a 100/100 copy, followed by splitting a selected fighter into two smaller versions. The trigger is limited to once during that turn.",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "source.categories",
+      "value": [
+        "Demon Wars",
+        "Demon Wars Act 2: Mediaeval Clash"
+      ],
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    }
+  ],
+  "card_links": [],
+  "artifacts": [],
+  "supersedes": [],
+  "limitations": [
+    "Community documentation is not an official ruling or observed execution.",
+    "The revision timestamp dates the wiki edit, not a game patch or release. A latest page may preserve prerelease or outdated information.",
+    "Source identity links are candidates; no source snapshot, card status, ownership or legality is changed."
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0.0",
+  "id": "evidence-wiki-frinigus-r125605",
+  "subject": {
+    "kind": "card",
+    "name": "Frinigus"
+  },
+  "source": {
+    "authority": "COMMUNITY_WIKI",
+    "title": "Frinigus — Blox Cards Wiki",
+    "url": "https://blox-cards.fandom.com/wiki/Frinigus?oldid=125605",
+    "revision": "125605",
+    "updated_at": "2026-04-25T17:14:16Z",
+    "observed_at": null,
+    "checked_on": "2026-12-14",
+    "locator": "Main card table, page 25232; pinned revision read through the MediaWiki API.",
+    "content_sha256": "6682885756ecbc4639587be6f1c78c64b51ca0723db2016d8c1b8da2735afdfa"
+  },
+  "game_version": null,
+  "verification": "DOCUMENTED_NOT_LIVE_VERIFIED",
+  "claims": [
+    {
+      "field": "costs_raw",
+      "value": "3C",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "color",
+      "value": "Blue",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rarity",
+      "value": "Common",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.health",
+      "value": 500,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.power",
+      "value": 300,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rules.summary",
+      "value": "Its cast effect gives its controller a randomly chosen Green or Yellow action.",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "source.categories",
+      "value": [
+        "Beckoned Masters",
+        "Summer Salt"
+      ],
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    }
+  ],
+  "card_links": [
+    {
+      "card_id": "card-77fb915f96c89f21",
+      "definition_id": "card-77fb915f96c89f21@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    },
+    {
+      "card_id": "card-a2ccf5234e4f95fc",
+      "definition_id": "card-a2ccf5234e4f95fc@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    }
+  ],
+  "artifacts": [],
+  "supersedes": [],
+  "limitations": [
+    "Community documentation is not an official ruling or observed execution.",
+    "The revision timestamp dates the wiki edit, not a game patch or release. A latest page may preserve prerelease or outdated information.",
+    "Source identity links are candidates; no source snapshot, card status, ownership or legality is changed."
+  ]
+}

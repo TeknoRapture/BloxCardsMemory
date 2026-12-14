@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0.0",
+  "id": "evidence-wiki-herald-of-court-susminstre-r129211",
+  "subject": {
+    "kind": "card",
+    "name": "Herald of Court Susminstre"
+  },
+  "source": {
+    "authority": "COMMUNITY_WIKI",
+    "title": "Herald of Court Susminstre — Blox Cards Wiki",
+    "url": "https://blox-cards.fandom.com/wiki/Herald_of_Court_Susminstre?oldid=129211",
+    "revision": "129211",
+    "updated_at": "2026-11-30T00:53:59Z",
+    "observed_at": null,
+    "checked_on": "2026-12-14",
+    "locator": "Main card table, page 39064; pinned revision read through the MediaWiki API.",
+    "content_sha256": "1cbdb6c2edeb4706da70968d4e7ca176f0f28017a8e22afc24e1f14214c5076a"
+  },
+  "game_version": null,
+  "verification": "DOCUMENTED_NOT_LIVE_VERIFIED",
+  "claims": [
+    {
+      "field": "costs_raw",
+      "value": "1G",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "color",
+      "value": "Green",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rarity",
+      "value": "Common",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.health",
+      "value": 800,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.power",
+      "value": 100,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rules.summary",
+      "value": "Casting it or moving it into the baseplate lets its controller choose Green, Blue or Yellow as its new color.",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "source.categories",
+      "value": [
+        "Demon Wars",
+        "Demon Wars Act 2: Mediaeval Clash"
+      ],
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    }
+  ],
+  "card_links": [
+    {
+      "card_id": "card-c2849457c9f9e900",
+      "definition_id": "card-c2849457c9f9e900@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    }
+  ],
+  "artifacts": [],
+  "supersedes": [],
+  "limitations": [
+    "Community documentation is not an official ruling or observed execution.",
+    "The revision timestamp dates the wiki edit, not a game patch or release. A latest page may preserve prerelease or outdated information.",
+    "Source identity links are candidates; no source snapshot, card status, ownership or legality is changed."
+  ],
+  "comparison_note": "The November source records two Green cost and 800/200 stats; this wiki revision lists 1G and 800/100. The current text still needs live confirmation."
+}

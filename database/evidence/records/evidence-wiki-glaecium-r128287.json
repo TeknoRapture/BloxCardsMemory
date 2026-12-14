@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0.0",
+  "id": "evidence-wiki-glaecium-r128287",
+  "subject": {
+    "kind": "card",
+    "name": "Glaecium"
+  },
+  "source": {
+    "authority": "COMMUNITY_WIKI",
+    "title": "Glaecium — Blox Cards Wiki",
+    "url": "https://blox-cards.fandom.com/wiki/Glaecium?oldid=128287",
+    "revision": "128287",
+    "updated_at": "2026-09-21T02:10:01Z",
+    "observed_at": null,
+    "checked_on": "2026-12-14",
+    "locator": "Main card table, page 1903; pinned revision read through the MediaWiki API.",
+    "content_sha256": "abd4c6f8dcc716bec7ccbf6e152ac8f70661181cb8a3362991daab76ffaf467f"
+  },
+  "game_version": null,
+  "verification": "DOCUMENTED_NOT_LIVE_VERIFIED",
+  "claims": [
+    {
+      "field": "costs_raw",
+      "value": "1C 2G",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "color",
+      "value": "Green",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rarity",
+      "value": "Common",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.health",
+      "value": 700,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.power",
+      "value": 0,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rules.summary",
+      "value": "On cast, if its controller has a non-Green fighter, this card damages itself and a selected fighter for 300 each, then both gain 300 Power.",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "source.categories",
+      "value": [
+        "Solar Conquest",
+        "Cards that Gain Power",
+        "Hallow's Tales"
+      ],
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    }
+  ],
+  "card_links": [
+    {
+      "card_id": "card-d40c4a17a47193f3",
+      "definition_id": "card-d40c4a17a47193f3@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    },
+    {
+      "card_id": "card-0e9eac60165c2c8b",
+      "definition_id": "card-0e9eac60165c2c8b@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    },
+    {
+      "card_id": "card-40830aed372f9b58",
+      "definition_id": "card-40830aed372f9b58@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    }
+  ],
+  "artifacts": [],
+  "supersedes": [],
+  "limitations": [
+    "Community documentation is not an official ruling or observed execution.",
+    "The revision timestamp dates the wiki edit, not a game patch or release. A latest page may preserve prerelease or outdated information.",
+    "Source identity links are candidates; no source snapshot, card status, ownership or legality is changed.",
+    "The page also prints a conditional post-effect 400/300 line. The recorded base stats remain 700/0; the conditional line must not replace base Health and Power.",
+    "The condition is explicitly non-Green, even if Glaecium itself has had its color changed."
+  ]
+}

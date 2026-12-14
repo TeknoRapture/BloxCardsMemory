@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/TeknoRapture/BloxCardsMemory/database/schemas/evidence.schema.json",
+  "title": "Dated evidence separate from immutable card definitions",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "id", "subject", "source", "game_version", "verification", "claims", "card_links", "artifacts", "supersedes", "limitations"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "id": {"type": "string", "pattern": "^evidence-[a-z0-9][a-z0-9-]*$"},
+    "subject": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "name"],
+      "properties": {
+        "kind": {"enum": ["card", "deck", "mechanic", "set", "quest", "npc"]},
+        "name": {"type": "string", "minLength": 1}
+      }
+    },
+    "source": {
+      "type": "object", "additionalProperties": false,
+      "required": ["authority", "title", "url", "revision", "updated_at", "observed_at", "checked_on", "locator", "content_sha256"],
+      "properties": {
+        "authority": {"enum": ["OFFICIAL_ANNOUNCEMENT", "COMMUNITY_WIKI", "COMMUNITY_CATALOGUE", "USER_REPORT", "PINNED_SOURCE_SNAPSHOT", "RECORDED_GAMEPLAY"]},
+        "title": {"type": "string", "minLength": 1},
+        "url": {"type": ["string", "null"], "format": "uri"},
+        "revision": {"type": ["string", "null"]},
+        "updated_at": {"type": ["string", "null"], "format": "date-time"},
+        "observed_at": {"type": ["string", "null"], "format": "date-time"},
+        "checked_on": {"type": "string", "format": "date"},
+        "locator": {"type": "string", "minLength": 1},
+        "content_sha256": {"type": ["string", "null"], "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "game_version": {"type": ["string", "null"]},
+    "verification": {"enum": ["DOCUMENTED_NOT_LIVE_VERIFIED", "USER_REPORTED", "SOURCE_SNAPSHOT_ONLY", "OBSERVED_SINGLE_GAME", "REPRODUCED_OBSERVATION"]},
+    "claims": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["field", "value", "basis", "confidence"],
+        "properties": {
+          "field": {"type": "string", "minLength": 1},
+          "value": {},
+          "basis": {"enum": ["DOCUMENT_TEXT", "USER_REPORT", "SOURCE_DATA", "OBSERVED_EXECUTION", "DERIVED_COUNT"]},
+          "confidence": {"enum": ["HIGH", "MEDIUM", "LOW"]}
+        },
+        "allOf": [
+          {
+            "if": {"properties": {"field": {"enum": ["stats.health", "stats.power"]}}},
+            "then": {"properties": {"value": {"type": ["number", "null"]}}}
+          },
+          {
+            "if": {"properties": {"field": {"enum": ["color", "rarity", "card_type"]}}},
+            "then": {"properties": {"value": {"type": ["string", "null"], "pattern": "\\S"}}}
+          },
+          {
+            "if": {"properties": {"field": {"const": "costs"}}},
+            "then": {"properties": {"value": {
+              "type": ["object", "null"],
+              "propertyNames": {"pattern": "\\S"},
+              "additionalProperties": {"type": ["number", "null"]}
+            }}}
+          },
+          {
+            "if": {"properties": {"field": {"enum": ["deck.total_cards", "deck.distinct_names"]}}},
+            "then": {"properties": {"value": {"type": "integer", "minimum": 0}}}
+          },
+          {
+            "if": {"properties": {"field": {"const": "deck.contents"}}},
+            "then": {"properties": {"value": {
+              "type": "array",
+              "items": {
+                "type": "object", "additionalProperties": false,
+                "required": ["name", "copies"],
+                "properties": {
+                  "name": {"type": "string", "pattern": "\\S"},
+                  "copies": {"type": "integer", "minimum": 1}
+                }
+              }
+            }}}
+          },
+          {
+            "if": {"properties": {"field": {"const": "deck.export_path"}}},
+            "then": {"properties": {"value": {"type": "string", "pattern": "\\S"}}}
+          }
+        ]
+      }
+    },
+    "card_links": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["card_id", "definition_id", "identity_match"],
+        "properties": {
+          "card_id": {"type": "string", "pattern": "^card-[0-9a-f]{16}$"},
+          "definition_id": {"type": "string", "pattern": "^card-[0-9a-f]{16}@[0-9a-f]{40}$"},
+          "identity_match": {"enum": ["EXACT_SOURCE_REFERENCE", "DISPLAY_NAME_CANDIDATE", "ALIAS_CANDIDATE"]}
+        }
+      }
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["path", "sha256"],
+        "properties": {
+          "path": {"type": "string", "minLength": 1},
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+        }
+      }
+    },
+    "supersedes": {"type": "array", "items": {"type": "string", "pattern": "^evidence-[a-z0-9][a-z0-9-]*$"}, "uniqueItems": true},
+    "limitations": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "comparison_note": {"type": "string"}
+  }
+}

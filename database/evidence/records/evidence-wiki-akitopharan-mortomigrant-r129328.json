@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0.0",
+  "id": "evidence-wiki-akitopharan-mortomigrant-r129328",
+  "subject": {
+    "kind": "card",
+    "name": "Akitopharan Mortomigrant"
+  },
+  "source": {
+    "authority": "COMMUNITY_WIKI",
+    "title": "Akitopharan Mortomigrant — Blox Cards Wiki",
+    "url": "https://blox-cards.fandom.com/wiki/Akitopharan_Mortomigrant?oldid=129328",
+    "revision": "129328",
+    "updated_at": "2026-12-09T19:33:27Z",
+    "observed_at": null,
+    "checked_on": "2026-12-14",
+    "locator": "Main card table, page 39115; pinned revision read through the MediaWiki API.",
+    "content_sha256": "4b4d2be1b5e19f56910a0c52053cc8217a8cb54a7447148393ad64e36ab37334"
+  },
+  "game_version": null,
+  "verification": "DOCUMENTED_NOT_LIVE_VERIFIED",
+  "claims": [
+    {
+      "field": "costs_raw",
+      "value": "2C 2G 2B 2Y",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "color",
+      "value": "Yellow",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rarity",
+      "value": "Rare",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.health",
+      "value": 500,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.power",
+      "value": 500,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rules.summary",
+      "value": "On cast, offers three effects: split one selected fighter into two smaller versions; search for a deck action; or grant allied fighters 100 Health and Power. The page separately describes free action tokens corresponding to these options.",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "source.categories",
+      "value": [
+        "Demon Wars",
+        "Demon Wars Act 2: Mediaeval Clash",
+        "Tokens"
+      ],
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    }
+  ],
+  "card_links": [],
+  "artifacts": [],
+  "supersedes": [],
+  "limitations": [
+    "Community documentation is not an official ruling or observed execution.",
+    "The revision timestamp dates the wiki edit, not a game patch or release. A latest page may preserve prerelease or outdated information.",
+    "Source identity links are candidates; no source snapshot, card status, ownership or legality is changed.",
+    "How many options can be retained or used, choice-token generation timing, and the page's non-inert tip require rules verification. The companion tokens are Copied Record, Dowaged Starstone and Uplifting Chantey."
+  ]
+}

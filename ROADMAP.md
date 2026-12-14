@@ -18,6 +18,8 @@ Completion here means a reproducible foundation with explicit limitations. It do
 - [x] Generate card pages, source-library indexes, and links to exact source records and definitions.
 - [x] Seed the Debt interaction graph and generate reverse links.
 - [x] Preserve original research, conflicts, and user observations independently from imported metadata.
+- [x] Add a separate dated evidence ledger, 21 revision-pinned community card claims, source comparisons, generated pages and candidate backlinks.
+- [x] Import a focused 16-record quest/reward dataset, including beginner completion, Duelist Devil and Demon Wars rewards, with safe parsing and exact provenance.
 - [ ] Reconcile source identities across repositories and released versions with evidence.
 - [ ] Normalize ability targets, conditions, sequencing, and resolution in a structured intermediate representation where permitted and verified.
 - [ ] Expand reviewed mechanics, token relations, actual set membership, quests, NPCs, and acquisition methods.
@@ -28,7 +30,9 @@ Completion here means a reproducible foundation with explicit limitations. It do
 - [x] Separate official set-level announcement evidence from individual playtest definitions.
 - [x] Identify the remake server's unsupported Debt behavior and prevent false simulation claims.
 - [x] Preserve High Treason's Debt discrepancy and Phlogiston Barrel's frequency discrepancy.
-- [ ] Obtain the current full mono-red and green/blue/yellow event deck exports.
+- [x] Recover and preserve Tekno's exact supplied rainbow export (40 cards / 15 names), without inferring ownership or official precon composition.
+- [x] Obtain dated community text for 12 of its 15 names and identify eight deck slots whose rules remain unresearched.
+- [ ] Obtain the full mono-red event export and verify both lists against the event's actual deck restrictions and current composition.
 - [ ] Verify current availability, costs, effects, restrictions, targets, and timing for their cards.
 - [ ] Resolve [the prioritized Debt questions](research/unresolved/debt-questions.md) with screenshots, official rulings, or reproducible in-game observations.
 - [ ] Compare later patches with pinned historical versions; no scheduled monitoring is currently configured.
@@ -38,6 +42,8 @@ Completion here means a reproducible foundation with explicit limitations. It do
 - [x] Search metadata and show exact definitions with ambiguity warnings.
 - [x] Traverse a curated graph while preserving conditions and evidence labels.
 - [x] Inspect supplied exports, aggregate aliases by identity, and compare explicit ownership without inventing missing quantities.
+- [x] Validate all inventory identities before inferring zero from complete-collection omissions; preserve unresolved names and distinct library-qualified identities.
+- [x] Write conditional rainbow matchup hypotheses that cite the new evidence and state their execution gaps.
 - [ ] Import complete or explicitly partial inventories for Tekno and Xavier.
 - [ ] Implement verified deck-legality, resource-curve, and acquisition-aware recommendation rules.
 - [ ] Expand the battle journal with game states, decisions, outcomes, and corrections.
@@ -50,4 +56,9 @@ Do not use the approximate reference remake as a complete rules engine. Follow t
 
 ## Next focused work package
 
-Collect and version the actual event lists and card definitions; resolve Debt timing and payoff interactions; then compare the two decks with explicit collection constraints. This is the next useful step toward reliable play advice.
+1. Obtain the full red faction export and current card text for Aenigma Scholar, Pumpkindread Knight and Urbis, the Holy Isles. The recovered rainbow export does not need to be requested again.
+2. Check Abbey Tyrant's cast/attack Power changes, The Phlogiston Plot's prepared effect, High Treason's Debt amount and actual Debt timing against a dated live game. Preserve both community and snapshot versions until resolved.
+3. Resolve candidate identities and literal cost discrepancies, then evaluate the [rainbow matchup hypotheses](strategy/matchups/medieval-clash-rainbow-working-notes.md) under the actual event restrictions.
+4. Add current definitions only with an explicit multi-version selection/import-report design. The evidence ledger is not a current-rules overlay, and the original card tooling still validates one imported snapshot.
+
+See [continuation verification and handoff](research/findings/continuation-verification.md) for completed work and remaining gates.

@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0.0",
+  "id": "evidence-wiki-the-phlogiston-plot-r129411",
+  "subject": {
+    "kind": "card",
+    "name": "The Phlogiston Plot"
+  },
+  "source": {
+    "authority": "COMMUNITY_WIKI",
+    "title": "The Phlogiston Plot — Blox Cards Wiki",
+    "url": "https://blox-cards.fandom.com/wiki/The_Phlogiston_Plot?oldid=129411",
+    "revision": "129411",
+    "updated_at": "2026-12-11T02:15:49Z",
+    "observed_at": null,
+    "checked_on": "2026-12-14",
+    "locator": "Main card table, page 39133; pinned revision read through the MediaWiki API.",
+    "content_sha256": "008c70e9360fe8b1c6e43fb59ad04666b4b53a27ddc04b67118436300aed1c20"
+  },
+  "game_version": null,
+  "verification": "DOCUMENTED_NOT_LIVE_VERIFIED",
+  "claims": [
+    {
+      "field": "costs_raw",
+      "value": "1C 3R",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "color",
+      "value": "Red",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rarity",
+      "value": "Epic",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.health",
+      "value": null,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.power",
+      "value": null,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rules.summary",
+      "value": "First applies 150 overloaded damage across enemy fighters and prepares itself. The prepared effect applies 450 overloaded damage across enemy fighters when Debt next obliterates its controller's baseplate.",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "source.categories",
+      "value": [
+        "Demon Wars",
+        "Demon Wars Act 2: Mediaeval Clash",
+        "Epic Cards"
+      ],
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "card_type",
+      "value": "ACTION",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    }
+  ],
+  "card_links": [
+    {
+      "card_id": "card-d42970d61da8f993",
+      "definition_id": "card-d42970d61da8f993@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    }
+  ],
+  "artifacts": [],
+  "supersedes": [],
+  "limitations": [
+    "Community documentation is not an official ruling or observed execution.",
+    "The revision timestamp dates the wiki edit, not a game patch or release. A latest page may preserve prerelease or outdated information.",
+    "Source identity links are candidates; no source snapshot, card status, ownership or legality is changed.",
+    "This is a material source conflict with the snapshot's hand, terrain and baseplate removal package and its alternative Neutral cost. It is not evidence of a confirmed patch date."
+  ],
+  "comparison_note": "The November source describes hand, terrain and baseplate removal with an alternative Neutral cost. The wiki describes an initial 150-damage enemy sweep and a prepared 450-damage sweep after a Debt event. Do not apply the historical wipe model to the current event on this evidence alone."
+}

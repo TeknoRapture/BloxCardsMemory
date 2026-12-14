@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0.0",
+  "id": "evidence-wiki-robert-haxbury-r129332",
+  "subject": {
+    "kind": "card",
+    "name": "Robert Haxbury"
+  },
+  "source": {
+    "authority": "COMMUNITY_WIKI",
+    "title": "Robert Haxbury — Blox Cards Wiki",
+    "url": "https://blox-cards.fandom.com/wiki/Robert_Haxbury?oldid=129332",
+    "revision": "129332",
+    "updated_at": "2026-12-09T19:34:08Z",
+    "observed_at": null,
+    "checked_on": "2026-12-14",
+    "locator": "Main card table, page 39121; pinned revision read through the MediaWiki API.",
+    "content_sha256": "0aa673bf182daa8b9ed5b2ccdaa8a42c74d674986fba5b7a65c866f966629531"
+  },
+  "game_version": null,
+  "verification": "DOCUMENTED_NOT_LIVE_VERIFIED",
+  "claims": [
+    {
+      "field": "costs_raw",
+      "value": "2C 3Y",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "color",
+      "value": "Blue",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rarity",
+      "value": "Epic",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.health",
+      "value": 1000,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.power",
+      "value": 100,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rules.summary",
+      "value": "Lists Haste. On cast, has the opposing player summon an unlocked Henry Haxbury token with 1000 Health and 0 Power.",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "source.categories",
+      "value": [
+        "Demon Wars",
+        "Demon Wars Act 2: Mediaeval Clash",
+        "Tokens"
+      ],
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    }
+  ],
+  "card_links": [],
+  "artifacts": [],
+  "supersedes": [],
+  "limitations": [
+    "Community documentation is not an official ruling or observed execution.",
+    "The revision timestamp dates the wiki edit, not a game patch or release. A latest page may preserve prerelease or outdated information.",
+    "Source identity links are candidates; no source snapshot, card status, ownership or legality is changed.",
+    "The page labels Robert Blue but prints a 2C 3Y cost. Preserve both claims rather than correcting color or cost. The companion Henry token has separate behavior and must not be conflated with the main Henry Haxbury card."
+  ]
+}

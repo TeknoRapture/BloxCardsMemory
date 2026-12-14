@@ -3,6 +3,8 @@
 Start with a specific question, then follow the relevant evidence:
 
 - [Card library indexes](cards.md): generated pages for source identities and their artwork variants.
+- [Dated evidence](evidence.md): revision-pinned community claims and preserved user exports, including subjects missing from the original import.
+- [Acquisition and quest evidence](../database/acquisition/README.md): pinned beginner rewards, Duelist Devil quests, and faction rewards.
 - [Debt card backlinks](mechanics/debt.md): the first reviewed interaction cluster.
 - [Debt rules and evidence](../mechanics/resources/debt.md): conditions, declared timing, and runtime limitations.
 - [Medieval Clash investigation](../strategy/balance-analysis/medieval-clash.md): source-backed findings and counterplay questions.

@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0.0",
+  "id": "evidence-wiki-margaret-castor-the-forgotten-r129207",
+  "subject": {
+    "kind": "card",
+    "name": "Margaret Castor the Forgotten"
+  },
+  "source": {
+    "authority": "COMMUNITY_WIKI",
+    "title": "Margaret Castor the Forgotten — Blox Cards Wiki",
+    "url": "https://blox-cards.fandom.com/wiki/Margaret_Castor_the_Forgotten?oldid=129207",
+    "revision": "129207",
+    "updated_at": "2026-11-30T00:49:31Z",
+    "observed_at": null,
+    "checked_on": "2026-12-14",
+    "locator": "Main card table, page 39060; pinned revision read through the MediaWiki API.",
+    "content_sha256": "0646818244c843b07b8a7c8a8efe809ab02ea193f8ae0590a4a3e6c362af249f"
+  },
+  "game_version": null,
+  "verification": "DOCUMENTED_NOT_LIVE_VERIFIED",
+  "claims": [
+    {
+      "field": "costs_raw",
+      "value": "RRR",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "color",
+      "value": "Red",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rarity",
+      "value": "Epic",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.health",
+      "value": 400,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.power",
+      "value": 400,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rules.summary",
+      "value": "A Debt-triggered obliteration of its controller's baseplate is described as summoning this card without restricting its origin zone.",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "source.categories",
+      "value": [
+        "Demon Wars",
+        "Demon Wars Act 2: Mediaeval Clash"
+      ],
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    }
+  ],
+  "card_links": [
+    {
+      "card_id": "card-36811ca47d9d5f04",
+      "definition_id": "card-36811ca47d9d5f04@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "ALIAS_CANDIDATE"
+    }
+  ],
+  "artifacts": [],
+  "supersedes": [],
+  "limitations": [
+    "Community documentation is not an official ruling or observed execution.",
+    "The revision timestamp dates the wiki edit, not a game patch or release. A latest page may preserve prerelease or outdated information.",
+    "Source identity links are candidates; no source snapshot, card status, ownership or legality is changed.",
+    "The likely relationship to snapshot Margaret Castor is a candidate identity match, not an established alias. The wiki lists Epic rarity and unrestricted origin-zone wording; the snapshot lists Rare and specific baseplate/graveyard trigger zones."
+  ],
+  "comparison_note": "Margaret Castor is a candidate source identity only. The wiki describes Epic rarity and summoning from any zone, while the candidate November record is Rare with baseplate/graveyard trigger zones. The rename and runtime scope remain unverified."
+}

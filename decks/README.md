@@ -1,5 +1,7 @@
 # Deck source index
 
+**Current project evidence:** Tekno's full [rainbow faction export](event/README.md) is now preserved (40 cards / 15 names), with later documentation links and an explicit source-lookup report. The source inventory below remains historical.
+
 **Current status:** this index describes dated source material. It does not contain verified current event lists or a complete inventory for either player.
 
 Use the [source inventory](../research/findings/source-inventory.md), [primary manifest](../sources/manifests/primary-repository.json), and [secondary findings](../research/findings/source-inventory-secondary.md) before turning a historical list into a recommendation.

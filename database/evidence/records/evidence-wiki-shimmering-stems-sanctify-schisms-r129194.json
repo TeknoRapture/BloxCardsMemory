@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0.0",
+  "id": "evidence-wiki-shimmering-stems-sanctify-schisms-r129194",
+  "subject": {
+    "kind": "card",
+    "name": "Shimmering Stems Sanctify Schisms"
+  },
+  "source": {
+    "authority": "COMMUNITY_WIKI",
+    "title": "Shimmering Stems Sanctify Schisms — Blox Cards Wiki",
+    "url": "https://blox-cards.fandom.com/wiki/Shimmering_Stems_Sanctify_Schisms?oldid=129194",
+    "revision": "129194",
+    "updated_at": "2026-11-29T06:45:48Z",
+    "observed_at": null,
+    "checked_on": "2026-12-14",
+    "locator": "Main card table, page 39047; pinned revision read through the MediaWiki API.",
+    "content_sha256": "b3b4d1c59e0f04a5afb850e80f45c9247b5f8ea4599d855aab4dfef03378c7dc"
+  },
+  "game_version": null,
+  "verification": "DOCUMENTED_NOT_LIVE_VERIFIED",
+  "claims": [
+    {
+      "field": "costs_raw",
+      "value": "3G 3B 3Y",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "color",
+      "value": "Green",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rarity",
+      "value": "Rare",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.health",
+      "value": 1000,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.power",
+      "value": 1000,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rules.summary",
+      "value": "Lists Overload, Dextrous and Haste. Its cast effect attaches its controller's other fighters to itself, then splits itself into two smaller versions.",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "source.categories",
+      "value": [
+        "Demon Wars",
+        "Demon Wars Act 2: Mediaeval Clash"
+      ],
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    }
+  ],
+  "card_links": [],
+  "artifacts": [],
+  "supersedes": [],
+  "limitations": [
+    "Community documentation is not an official ruling or observed execution.",
+    "The revision timestamp dates the wiki edit, not a game patch or release. A latest page may preserve prerelease or outdated information.",
+    "Source identity links are candidates; no source snapshot, card status, ownership or legality is changed."
+  ]
+}

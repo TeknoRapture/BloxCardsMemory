@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0.0",
+  "id": "evidence-wiki-civilised-brute-r129196",
+  "subject": {
+    "kind": "card",
+    "name": "Civilised Brute"
+  },
+  "source": {
+    "authority": "COMMUNITY_WIKI",
+    "title": "Civilised Brute — Blox Cards Wiki",
+    "url": "https://blox-cards.fandom.com/wiki/Civilised_Brute?oldid=129196",
+    "revision": "129196",
+    "updated_at": "2026-11-29T06:46:26Z",
+    "observed_at": null,
+    "checked_on": "2026-12-14",
+    "locator": "Main card table, page 39045; pinned revision read through the MediaWiki API.",
+    "content_sha256": "ff2ba2520e543846bc67e87393a6d7a3c8f37963c696ce86f9ed3b6f60674541"
+  },
+  "game_version": null,
+  "verification": "DOCUMENTED_NOT_LIVE_VERIFIED",
+  "claims": [
+    {
+      "field": "costs_raw",
+      "value": "1G 2B 1Y",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "color",
+      "value": "Blue",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rarity",
+      "value": "Common",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.health",
+      "value": 900,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.power",
+      "value": 300,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rules.summary",
+      "value": "At the beginning of its controller's turns, searches the deck for a card whose color is not Blue.",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "source.categories",
+      "value": [
+        "Demon Wars",
+        "Demon Wars Act 2: Mediaeval Clash"
+      ],
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    }
+  ],
+  "card_links": [],
+  "artifacts": [],
+  "supersedes": [],
+  "limitations": [
+    "Community documentation is not an official ruling or observed execution.",
+    "The revision timestamp dates the wiki edit, not a game patch or release. A latest page may preserve prerelease or outdated information.",
+    "Source identity links are candidates; no source snapshot, card status, ownership or legality is changed."
+  ]
+}

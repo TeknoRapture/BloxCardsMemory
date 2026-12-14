@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0.0",
+  "id": "evidence-wiki-drakobloxxer-cavalry-r129302",
+  "subject": {
+    "kind": "card",
+    "name": "Drakobloxxer Cavalry"
+  },
+  "source": {
+    "authority": "COMMUNITY_WIKI",
+    "title": "Drakobloxxer Cavalry — Blox Cards Wiki",
+    "url": "https://blox-cards.fandom.com/wiki/Drakobloxxer_Cavalry?oldid=129302",
+    "revision": "129302",
+    "updated_at": "2026-12-08T18:24:25Z",
+    "observed_at": null,
+    "checked_on": "2026-12-14",
+    "locator": "Main card table, page 39117; pinned revision read through the MediaWiki API.",
+    "content_sha256": "626268f026c46f828cedc7314b73e7ad0a702662b26fa859772187365f29447b"
+  },
+  "game_version": null,
+  "verification": "DOCUMENTED_NOT_LIVE_VERIFIED",
+  "claims": [
+    {
+      "field": "costs_raw",
+      "value": "3R",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "color",
+      "value": "Red",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rarity",
+      "value": "Uncommon",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.health",
+      "value": 400,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.power",
+      "value": 400,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rules.summary",
+      "value": "The first qualifying departure from its controller's baseplate each turn causes that player to lose 600 life and draw once. The trigger is also listed as active while this card occupies the baseplate.",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "source.categories",
+      "value": [
+        "Demon Wars",
+        "Demon Wars Act 2: Mediaeval Clash"
+      ],
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    }
+  ],
+  "card_links": [
+    {
+      "card_id": "card-82b800010a27e841",
+      "definition_id": "card-82b800010a27e841@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    }
+  ],
+  "artifacts": [],
+  "supersedes": [],
+  "limitations": [
+    "Community documentation is not an official ruling or observed execution.",
+    "The revision timestamp dates the wiki edit, not a game patch or release. A latest page may preserve prerelease or outdated information.",
+    "Source identity links are candidates; no source snapshot, card status, ownership or legality is changed.",
+    "Self-departure eligibility, simultaneous departures and multiple copies remain unverified."
+  ]
+}

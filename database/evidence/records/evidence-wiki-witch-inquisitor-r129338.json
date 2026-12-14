@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "id": "evidence-wiki-witch-inquisitor-r129338",
+  "subject": {
+    "kind": "card",
+    "name": "Witch Inquisitor"
+  },
+  "source": {
+    "authority": "COMMUNITY_WIKI",
+    "title": "Witch Inquisitor — Blox Cards Wiki",
+    "url": "https://blox-cards.fandom.com/wiki/Witch_Inquisitor?oldid=129338",
+    "revision": "129338",
+    "updated_at": "2026-12-09T19:52:16Z",
+    "observed_at": null,
+    "checked_on": "2026-12-14",
+    "locator": "Main card table, page 39134; pinned revision read through the MediaWiki API.",
+    "content_sha256": "60fc2b155a0ce496b86ec7024a84d611828d1c4981d14c13c0ce72d8f7cd70a5"
+  },
+  "game_version": null,
+  "verification": "DOCUMENTED_NOT_LIVE_VERIFIED",
+  "claims": [
+    {
+      "field": "costs_raw",
+      "value": "3C 1G 1B 1Y",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "color",
+      "value": "Green",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rarity",
+      "value": "Rare",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.health",
+      "value": 300,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.power",
+      "value": 600,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rules.summary",
+      "value": "Has Haste. On cast, lowers every fighter's Power by 300 until that fighter's next endstep.",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "source.categories",
+      "value": [],
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    }
+  ],
+  "card_links": [],
+  "artifacts": [],
+  "supersedes": [],
+  "limitations": [
+    "Community documentation is not an official ruling or observed execution.",
+    "The revision timestamp dates the wiki edit, not a game patch or release. A latest page may preserve prerelease or outdated information.",
+    "Source identity links are candidates; no source snapshot, card status, ownership or legality is changed.",
+    "The effect includes allied fighters. Fighter-specific next-endstep timing and Haste semantics still need live confirmation. The page is not in the queried Act2 category."
+  ]
+}

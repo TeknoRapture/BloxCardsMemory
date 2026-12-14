@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0.0",
+  "id": "evidence-wiki-sacrilege-of-the-monasteries-r129192",
+  "subject": {
+    "kind": "card",
+    "name": "Sacrilege of the Monasteries"
+  },
+  "source": {
+    "authority": "COMMUNITY_WIKI",
+    "title": "Sacrilege of the Monasteries — Blox Cards Wiki",
+    "url": "https://blox-cards.fandom.com/wiki/Sacrilege_of_the_Monasteries?oldid=129192",
+    "revision": "129192",
+    "updated_at": "2026-11-29T06:45:09Z",
+    "observed_at": null,
+    "checked_on": "2026-12-14",
+    "locator": "Main card table, page 39042; pinned revision read through the MediaWiki API.",
+    "content_sha256": "9bada4669440fadde55900f28c676ae2359a902b654bcbc32f5b29b12c4a5138"
+  },
+  "game_version": null,
+  "verification": "DOCUMENTED_NOT_LIVE_VERIFIED",
+  "claims": [
+    {
+      "field": "costs_raw",
+      "value": "3R",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "color",
+      "value": "Red",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rarity",
+      "value": "Rare",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.health",
+      "value": null,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.power",
+      "value": null,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rules.summary",
+      "value": "Revives a starter from the controller's graveyard, makes that fighter Red and a Doge, and grants 600 Health and Power per prior Debt obliteration of that player's baseplate.",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "source.categories",
+      "value": [
+        "Demon Wars",
+        "Demon Wars Act 2: Mediaeval Clash"
+      ],
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "card_type",
+      "value": "ACTION",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    }
+  ],
+  "card_links": [
+    {
+      "card_id": "card-812d5fc01c9c7aae",
+      "definition_id": "card-812d5fc01c9c7aae@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    }
+  ],
+  "artifacts": [],
+  "supersedes": [],
+  "limitations": [
+    "Community documentation is not an official ruling or observed execution.",
+    "The revision timestamp dates the wiki edit, not a game patch or release. A latest page may preserve prerelease or outdated information.",
+    "Source identity links are candidates; no source snapshot, card status, ownership or legality is changed.",
+    "Do not merge this title with snapshot Sacrilege solely because both mention monasteries and Debt. The page describes revival and scaling, unlike the snapshot self-baseplate removal spell."
+  ]
+}

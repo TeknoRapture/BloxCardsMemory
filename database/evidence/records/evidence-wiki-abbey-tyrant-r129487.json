@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0.0",
+  "id": "evidence-wiki-abbey-tyrant-r129487",
+  "subject": {
+    "kind": "card",
+    "name": "Abbey Tyrant"
+  },
+  "source": {
+    "authority": "COMMUNITY_WIKI",
+    "title": "Abbey Tyrant — Blox Cards Wiki",
+    "url": "https://blox-cards.fandom.com/wiki/Abbey_Tyrant?oldid=129487",
+    "revision": "129487",
+    "updated_at": "2026-12-13T22:43:53Z",
+    "observed_at": null,
+    "checked_on": "2026-12-14",
+    "locator": "Main card table, page 39118; pinned revision read through the MediaWiki API.",
+    "content_sha256": "247fef19c946c7d5577dd80488409830d1f609b658eeee45e0c727a2dc3b7f60"
+  },
+  "game_version": null,
+  "verification": "DOCUMENTED_NOT_LIVE_VERIFIED",
+  "claims": [
+    {
+      "field": "costs_raw",
+      "value": "3R",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "color",
+      "value": "Red",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rarity",
+      "value": "Common",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.health",
+      "value": 800,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.power",
+      "value": 0,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rules.summary",
+      "value": "When cast and when it attacks, this card gains Power equal to 50 times its controller's Debt at the trigger.",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "source.categories",
+      "value": [
+        "Demon Wars",
+        "Demon Wars Act 2: Mediaeval Clash"
+      ],
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    }
+  ],
+  "card_links": [
+    {
+      "card_id": "card-aa2337453a5365d5",
+      "definition_id": "card-aa2337453a5365d5@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    }
+  ],
+  "artifacts": [],
+  "supersedes": [],
+  "limitations": [
+    "Community documentation is not an official ruling or observed execution.",
+    "The revision timestamp dates the wiki edit, not a game patch or release. A latest page may preserve prerelease or outdated information.",
+    "Source identity links are candidates; no source snapshot, card status, ownership or legality is changed.",
+    "The wiki wording describes gaining Power at cast/attack triggers, not the snapshot's continuously updated 100-times-Debt Power value. Duration and repeated-trigger behavior need live verification."
+  ],
+  "comparison_note": "The November source uses an update-driven Power assignment of 100 times Debt. This wiki revision instead describes additive 50-times-Debt gains at cast and attack triggers. These are incompatible rule models; an official patch and current execution have not been established."
+}

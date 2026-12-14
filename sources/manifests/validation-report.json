@@ -2,9 +2,11 @@
   "valid": true,
   "card_records": 8622,
   "top_level_records": 4378,
-  "relative_links_checked": 26404,
+  "relative_links_checked": 26648,
   "graph_nodes": 23,
   "graph_edges": 26,
+  "evidence_records": 22,
+  "acquisition_records": 16,
   "errors": [],
   "error_count": 0
 }

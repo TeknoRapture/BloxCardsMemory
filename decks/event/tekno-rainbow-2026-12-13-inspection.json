@@ -1,0 +1,157 @@
+{
+  "total_cards": 40,
+  "distinct_inputs": 15,
+  "rows": [
+    {
+      "input": "Aenigma Scholar",
+      "copies": 3,
+      "resolution": "unknown",
+      "candidates": []
+    },
+    {
+      "input": "Akitopharan Mortomigrant",
+      "copies": 2,
+      "resolution": "unknown",
+      "candidates": []
+    },
+    {
+      "input": "Civilised Brute",
+      "copies": 3,
+      "resolution": "unknown",
+      "candidates": []
+    },
+    {
+      "input": "Defiled Dogsbody",
+      "copies": 3,
+      "resolution": "unknown",
+      "candidates": []
+    },
+    {
+      "input": "Frinigus",
+      "copies": 4,
+      "resolution": "ambiguous",
+      "candidates": [
+        {
+          "id": "card-77fb915f96c89f21",
+          "source_key": "Frinigus",
+          "library": "BeckonMaster"
+        },
+        {
+          "id": "card-a2ccf5234e4f95fc",
+          "source_key": "Frinigus-Sun",
+          "library": "BeckonMaster"
+        }
+      ]
+    },
+    {
+      "input": "Glaecium",
+      "copies": 3,
+      "resolution": "ambiguous",
+      "candidates": [
+        {
+          "id": "card-d40c4a17a47193f3",
+          "source_key": "MoGlaecium",
+          "library": "BotCards"
+        },
+        {
+          "id": "card-0e9eac60165c2c8b",
+          "source_key": "Glaecium-Hal",
+          "library": "SolarConquest"
+        },
+        {
+          "id": "card-40830aed372f9b58",
+          "source_key": "Glaecium",
+          "library": "SolarConquest"
+        }
+      ]
+    },
+    {
+      "input": "Herald of Court Susminstre",
+      "copies": 3,
+      "resolution": "resolved",
+      "inputs": [
+        {
+          "name": "Herald of Court Susminstre",
+          "copies": 3
+        }
+      ],
+      "card_id": "card-c2849457c9f9e900",
+      "source_key": "Herald of Court Susminstre",
+      "status": {
+        "release": "UNRELEASED_PLAYTEST",
+        "release_basis": "PLAYTEST_PROVENANCE_OR_TEST_LIBRARY",
+        "scope": "UNKNOWN",
+        "scope_basis": "CURRENT_AVAILABILITY_NOT_VERIFIED",
+        "verification": "SOURCE_SNAPSHOT_ONLY"
+      },
+      "costs": {
+        "Green": 2
+      },
+      "source_url": "https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture.lua#L67-L117",
+      "owned": null,
+      "shortfall": null,
+      "ownership_status": "unknown"
+    },
+    {
+      "input": "Imperial Usurer",
+      "copies": 3,
+      "resolution": "unknown",
+      "candidates": []
+    },
+    {
+      "input": "Pathetic Oddsmaker",
+      "copies": 4,
+      "resolution": "ambiguous",
+      "candidates": [
+        {
+          "id": "card-19e0b9215cc9f595",
+          "source_key": "Pathetic Oddsmaker-Sun",
+          "library": "PitsWipma"
+        },
+        {
+          "id": "card-6f1a5916c96d667b",
+          "source_key": "Pathetic Oddsmaker",
+          "library": "PitsWipma"
+        }
+      ]
+    },
+    {
+      "input": "Pumpkindread Knight",
+      "copies": 3,
+      "resolution": "unknown",
+      "candidates": []
+    },
+    {
+      "input": "Robert Haxbury",
+      "copies": 1,
+      "resolution": "unknown",
+      "candidates": []
+    },
+    {
+      "input": "Shimmering Stems Sanctify Schisms",
+      "copies": 2,
+      "resolution": "unknown",
+      "candidates": []
+    },
+    {
+      "input": "Studbomb",
+      "copies": 2,
+      "resolution": "unknown",
+      "candidates": []
+    },
+    {
+      "input": "Urbis, the Holy Isles",
+      "copies": 2,
+      "resolution": "unknown",
+      "candidates": []
+    },
+    {
+      "input": "Witch Inquisitor",
+      "copies": 2,
+      "resolution": "unknown",
+      "candidates": []
+    }
+  ],
+  "legality": "NOT_EVALUATED",
+  "warning": "Source-snapshot lookup only. No live legality, acquisition, win rate, or complete inventory is inferred."
+}

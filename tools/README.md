@@ -58,3 +58,24 @@ python3 tools/validate.py
 Validation checks every card against the schema, immutable shard hashes, stable IDs, playtest status, graph endpoints, variant parents, collection shape, and relative Markdown targets. Unit tests exercise safe parsing, settings inheritance, unsupported code, identity ambiguity, alias counting, and incomplete inventories. Tests use synthetic examples; the committed factual snapshot is also validated as a whole.
 
 Generated card pages and library indexes must be regenerated after changing canonical data. Narrative research pages remain hand-reviewed and source-linked.
+
+## Later evidence and selected quests
+
+```bash
+python3 tools/evidence.py search "Witch Inquisitor"
+python3 tools/evidence.py show "Abbey Tyrant"
+python3 tools/evidence.py compare "Herald of Court Susminstre"
+python3 tools/evidence.py validate
+python3 tools/cards.py deck decks/event/tekno-rainbow-2026-12-13.txt --collection collections/Tekno/inventory.json
+python3 tools/acquisition.py search "Travelling Student"
+python3 tools/acquisition.py search "Spicy316"
+python3 tools/acquisition.py show CompleteStarterQuests
+python3 tools/acquisition.py import --fetch
+python3 tools/acquisition.py wiki
+```
+
+The [evidence ledger](../database/evidence/README.md) stores dated community documentation and user reports separately from card snapshots. `compare` reports structured metadata differences only; it does not interpret prose, infer unexplained cost notation, or select current rules. Every source link retains its candidate identity basis. Observed execution claims require a timestamp and hashed recording; community claims remain unverified documentation. Evidence validation uses the existing `jsonschema` development dependency.
+
+The [acquisition tool](../database/acquisition/README.md) imports a reviewed selection of 16 quest records from two hash-pinned source files. It keeps prerequisites, raw counters and rewards separate from claims about current availability or NPC battle gates. The importer reads Lua data without executing it. Its generated quest index has its own `wiki` command; `build_wiki.py` generates card and evidence pages.
+
+The full validator now checks evidence records and acquisition data too. A collection's identities are resolved against the catalogue before any complete-inventory omission is treated as zero. Unknown IDs and conflicting selectors fail validation.

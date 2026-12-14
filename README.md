@@ -1,8 +1,18 @@
 # BloxCardsMemory
 
-A persistent, crosslinked Blox Cards research and strategy repository for Tekno and Xavier. The initial foundation is implemented: a pinned source inventory, safe metadata importer, structured card catalogue, generated wiki, lookup tools, and the first reviewed Debt case.
+A persistent, crosslinked Blox Cards research and strategy repository for Tekno and Xavier. The implemented foundation now includes a pinned card catalogue, a separate ledger of later evidence, a preserved player deck export, selected quest and acquisition facts, generated wiki navigation, and reviewed Debt research.
 
 **Every imported definition is source-snapshot evidence. None has been independently verified as a current live-game definition. New and playtesting cards remain marked `UNRELEASED_PLAYTEST` until verified.**
+
+## Continuation progress — December 14, 2026
+
+- Preserved Tekno's recovered rainbow faction export: **40 cards across 15 names**. [Saved deck and inspection](decks/event/README.md).
+- Added **21 revision-pinned community card records** plus the deck report in a separate **22-record evidence ledger**. Twelve rainbow names have text evidence; Aenigma Scholar, Pumpkindread Knight and Urbis, the Holy Isles still lack usable rule text. [Evidence index](wiki/evidence.md).
+- Identified material disagreements between the November snapshot and newer documentation for Abbey Tyrant, The Phlogiston Plot, Royal Torturer and other cards. Neither source is silently promoted to live truth. [Research findings](research/findings/current-evidence-2026-12-14.md).
+- Imported **16 pinned quest/reward records**, including the Beginner Tasks completion reward for Travelling Student and the Duelist Devil chain involving Spicy316 and Stars321. [Quest index](wiki/quests/README.md).
+- Added evidence validation and candidate backlinks, and corrected inventory validation so malformed identities cannot become false zero ownership. [Continuation verification and handoff](research/findings/continuation-verification.md).
+
+Use both the historical card lookup and the later evidence lookup before advising on the event. The full red faction export, live rules checks and confirmed inventories remain outstanding.
 
 ## Start here
 
@@ -11,6 +21,9 @@ A persistent, crosslinked Blox Cards research and strategy repository for Tekno 
 | What are we building? | [Approved project prompt](PROJECT_PROMPT.md) and [roadmap](ROADMAP.md) |
 | Where is a card? | [Card library indexes](wiki/cards.md) or `python3 tools/cards.py search NAME` |
 | Which new cards are in the source? | [DWFuture index](wiki/sets/dwfuture.md), explicitly unreleased/playtest relative to its snapshot |
+| What newer evidence exists for a card? | [Dated evidence index](wiki/evidence.md), [ledger policy](database/evidence/README.md), or `python3 tools/evidence.py search NAME` |
+| What is in Tekno's rainbow deck? | [Preserved event export](decks/event/README.md) and [conditional research notes](strategy/matchups/medieval-clash-rainbow-working-notes.md) |
+| Where do Beginner Tasks and the duelist quests fit? | [Quest guides](wiki/quests/README.md) and [structured acquisition data](database/acquisition/README.md) |
 | How does the Debt package work? | [Reviewed Debt mechanics](mechanics/resources/debt.md), [card backlinks](wiki/mechanics/debt.md), and [Medieval Clash investigation](strategy/balance-analysis/medieval-clash.md) |
 | How reliable and complete are the sources? | [Primary inventory](research/findings/source-inventory.md), [secondary inventory](research/findings/source-inventory-secondary.md), and [versioning policy](sources/provenance/versioning.md) |
 | What does each player own? | [Collection policy](collections/README.md); both inventories currently have unknown coverage |
@@ -69,4 +82,4 @@ The last command returns no records until current definitions have actually been
 
 ## Next evidence to collect
 
-The highest-priority next work is current card-level verification and complete event deck lists, followed by confirmed player inventories. The [Debt verification queue](research/unresolved/debt-questions.md) identifies exact unresolved interactions. The [roadmap](ROADMAP.md) keeps strategic automation and simulation behind their evidence requirements.
+The highest-priority next work is the missing red faction export, current card-level verification (especially the three rainbow names without text), and confirmed player inventories. Tekno's supplied rainbow export is already preserved; its identity as the official unmodified event precon is still unverified. The [Debt verification queue](research/unresolved/debt-questions.md) identifies exact unresolved interactions. The [roadmap](ROADMAP.md) keeps strategic automation and simulation behind their evidence requirements.

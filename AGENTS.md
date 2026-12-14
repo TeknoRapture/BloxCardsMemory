@@ -7,6 +7,7 @@ This repository is external, inspectable memory for Blox Cards research and play
 ## Evidence before advice
 
 - Verify card identities and abilities from records and their cited sources. Do not invent names, costs, effects, acquisition methods, locations, controls, deck restrictions, or owned cards.
+- Check [later evidence](wiki/evidence.md) as well as the historical catalogue. The continuation found material rule disagreements and many rainbow-deck names absent from the November source; a missing source match is not proof a card does not exist.
 - Distinguish source-snapshot facts, verified current observations, user reports, historical information, hypotheses, and strategic interpretations. A source code definition is evidence of that definition, not proof the live server executes it.
 - The I0MU repository describes itself as a playtesting remake. Its card metadata is useful; its partial runtime is not an authoritative live-game rules engine. Read the source findings before using it for simulation.
 - Report conflicting card text and implementation explicitly. Do not silently choose a value or merge incompatible versions.
@@ -24,6 +25,8 @@ This repository is external, inspectable memory for Blox Cards research and play
 
 - Structured records are canonical. Generated wiki pages and indexes must be rebuilt from them rather than hand-edited.
 - Keep stable source-derived identities; Roblox image asset IDs are not canonical card IDs. Cross-source identity matches require evidence.
+- Keep dated claims in `database/evidence/records/`, with exact revision/date/hash and candidate identity links. Community text and user exports never automatically promote source records. Use explicit supersession for corrections and keep prior evidence accessible.
+- The original JSONL importer/validator currently represents one source snapshot. Adding later JSONL versions requires explicit version selection and per-snapshot reports; use the evidence ledger for observations in the meantime.
 - Preserve exact source repository, commit, path, line span, and hashes. Unknown fields remain unknown, not guessed defaults.
 - Label graph edges with evidence and conditions. A possible synergy is not a proven infinite loop, legal combo, reliable counter, or favorable matchup.
 - Add source links and useful reverse links for new findings. Avoid loading the entire catalogue into context when a targeted lookup works.
@@ -32,6 +35,7 @@ This repository is external, inspectable memory for Blox Cards research and play
 
 - Keep Tekno's and Xavier's inventories separate. Deck exports establish deck contents; they do not establish a complete inventory or prove ownership of every listed card.
 - Collection coverage may be partial. An unlisted card in a partial collection has unknown ownership, not necessarily zero copies.
+- Tekno's full rainbow export from December 13 is preserved in `decks/event/tekno-rainbow-2026-12-13.txt` (40 cards / 15 names). Consult its evidence page instead of asking him to resend it. No complete red faction export is yet recorded.
 - Prioritize obtainable non-Robux options unless instructed otherwise. Verify acquisition and event restrictions before recommending purchases or substitutions.
 - Record useful observations, failed advice, corrections, and unresolved interactions. A single game report must not become a universal rule or a statistically supported balance conclusion.
 - Evaluate game balance with evidence. Do not infer developer motives from card strength or fictional faction themes.

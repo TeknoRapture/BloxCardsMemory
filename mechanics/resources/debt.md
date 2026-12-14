@@ -1,5 +1,7 @@
 # Debt and the baseplate threshold event
 
+**Continuation note:** The source-defined mechanics below remain historical evidence. [Later revision-pinned documentation](../../research/findings/current-evidence-2026-12-14.md) disagrees on Abbey Tyrant, The Phlogiston Plot and other cards; those claims are kept separately and do not establish live execution.
+
 **Evidence status:** `SOURCE_SNAPSHOT_ONLY`. This page describes the card-definition tables in the unofficial [I0MU/BloxCards snapshot](https://github.com/I0MU/BloxCards/tree/66ae8cd9918e49832b5abc569bf9a9c0d27fe529), inspected on 2026-12-14. It does not establish current official gameplay.
 
 Definitions from `DWFuture.lua` remain **UNRELEASED / PLAYTEST relative to this snapshot**. Their [library settings](https://github.com/I0MU/BloxCards/blob/66ae8cd9918e49832b5abc569bf9a9c0d27fe529/ReplicatedStorage/CardLibrary/DWFuture/Settings.lua) enable `PlayTest`. A set announcement or an expected update does not verify a particular card's release or rules.

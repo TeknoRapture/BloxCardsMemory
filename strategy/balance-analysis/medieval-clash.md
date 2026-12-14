@@ -1,5 +1,7 @@
 # Medieval Clash: initial Debt investigation
 
+**Continuation note:** This page analyzes the November source snapshot. [Later community evidence](../../research/findings/current-evidence-2026-12-14.md) differs materially for several cards. See the [preserved rainbow export and conditional matchup notes](../matchups/medieval-clash-rainbow-working-notes.md) before applying this historical model to current play.
+
 **Status:** an evidence-backed research case, with no verified current matchup result. The playtest card definitions discussed here are `UNRELEASED_PLAYTEST` relative to source snapshot `66ae8cd9918e49832b5abc569bf9a9c0d27fe529`, and their verification status is `SOURCE_SNAPSHOT_ONLY`. This page was first assembled on 2026-12-14.
 
 ## Finding

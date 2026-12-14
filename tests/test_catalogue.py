@@ -1,10 +1,11 @@
 """Risk-focused checks for identity resolution, inventory uncertainty, and graph edges."""
+from copy import deepcopy
 from pathlib import Path
 import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
-from cards import graph_walk, inspect_deck, parse_deck
+from cards import graph_walk, inspect_deck, inventory_quantity, parse_deck, validate_inventory
 
 
 def record(id_, key, name=None, aliases=None):
@@ -61,6 +62,78 @@ class CatalogueTests(unittest.TestCase):
         for quantity in (-1, "2", True, None):
             with self.subTest(quantity=quantity), self.assertRaises(ValueError):
                 inspect_deck({"Example": 1}, [record("card-a", "Example")], {"coverage": "complete", "cards": [{"card_id": "card-a", "quantity": quantity}]})
+
+    def test_library_qualified_inventory_keys_have_independent_quantities(self):
+        data = [record("card-a", "Shared key"), record("card-b", "Shared key")]
+        data[1]["library"] = "AnotherLibrary"
+        inventory = {"coverage": "partial", "cards": [
+            {"source_key": "Shared key", "library": "Synthetic", "quantity": 1},
+            {"source_key": "Shared key", "library": "AnotherLibrary", "quantity": 3},
+        ]}
+        validate_inventory(inventory)
+        result = inspect_deck({"card-a": 2, "card-b": 2}, data, inventory)
+        self.assertEqual([row["owned"] for row in result["rows"]], [1, 3])
+        self.assertEqual([row["shortfall"] for row in result["rows"]], [1, 0])
+
+    def test_unknown_inventory_ids_fail_before_inferring_missing_copies(self):
+        data = [record("card-a", "Example")]
+        for coverage in ("partial", "complete"):
+            with self.subTest(coverage=coverage), self.assertRaisesRegex(ValueError, "Unknown inventory card_id"):
+                inspect_deck({"Example": 2}, data, {"coverage": coverage, "cards": [
+                    {"card_id": "card-typo", "quantity": 3},
+                ]})
+
+    def test_inventory_alias_conflicts_are_checked_even_outside_the_deck(self):
+        data = [record("card-a", "Example"), record("card-b", "Another card")]
+        inventory = {"coverage": "complete", "cards": [
+            {"card_id": "card-b", "quantity": 1},
+            {"source_key": "Another card", "quantity": 3},
+        ]}
+        with self.assertRaisesRegex(ValueError, "Conflicting inventory quantities"):
+            inspect_deck({"Example": 2}, data, inventory)
+
+    def test_equal_inventory_aliases_are_not_added_or_mutated(self):
+        data = [record("card-a", "Example")]
+        inventory = {"coverage": "partial", "cards": [
+            {"card_id": "card-a", "quantity": 2},
+            {"source_key": "Example", "library": "Synthetic", "quantity": 2},
+        ]}
+        before = deepcopy(inventory)
+        result = inspect_deck({"Example": 3}, data, inventory)
+        self.assertEqual(result["rows"][0]["owned"], 2)
+        self.assertEqual(result["rows"][0]["shortfall"], 1)
+        self.assertEqual(inventory, before)
+
+    def test_conflicting_inventory_selectors_are_rejected(self):
+        data = [record("card-a", "Example"), record("card-b", "Another card")]
+        selectors = [
+            {"card_id": "card-a", "id": "card-b"},
+            {"card_id": "card-a", "source_key": "Another card"},
+            {"card_id": "card-a", "library": "AnotherLibrary"},
+        ]
+        for selector in selectors:
+            with self.subTest(selector=selector), self.assertRaises(ValueError):
+                inspect_deck({"Example": 1}, data, {"coverage": "partial", "cards": [dict(selector, quantity=2)]})
+
+    def test_consistent_inventory_selectors_disambiguate_a_shared_key(self):
+        data = [record("card-a", "Shared key"), record("card-b", "Shared key")]
+        data[1]["library"] = "AnotherLibrary"
+        inventory = {"coverage": "partial", "cards": [
+            {"card_id": "card-a", "id": "card-a", "source_key": "Shared key", "quantity": 2},
+        ]}
+        self.assertEqual(inspect_deck({"card-a": 1}, data, inventory)["rows"][0]["owned"], 2)
+
+    def test_malformed_inventory_shapes_raise_a_validation_error(self):
+        for inventory in (None, [], {"coverage": [], "cards": []}, {"coverage": "partial", "cards": [{"card_id": [], "quantity": 1}]}):
+            with self.subTest(inventory=inventory), self.assertRaises(ValueError):
+                validate_inventory(inventory)
+
+    def test_standalone_inventory_lookup_requires_catalogue_and_resolves_identity(self):
+        data = [record("card-a", "Example")]
+        inventory = {"coverage": "complete", "cards": [{"source_key": "Example", "quantity": 2}]}
+        self.assertEqual(inventory_quantity(inventory, data[0], data), 2)
+        with self.assertRaisesRegex(ValueError, "requires the card catalogue"):
+            inventory_quantity(inventory, data[0])
 
     def test_graph_walk_preserves_edge_direction_and_qualifications(self):
         graph = {"nodes": [{"id": "a", "label": "A"}, {"id": "b", "label": "B"}, {"id": "c", "label": "C"}],

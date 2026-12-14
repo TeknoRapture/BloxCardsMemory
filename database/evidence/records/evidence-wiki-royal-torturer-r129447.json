@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0.0",
+  "id": "evidence-wiki-royal-torturer-r129447",
+  "subject": {
+    "kind": "card",
+    "name": "Royal Torturer"
+  },
+  "source": {
+    "authority": "COMMUNITY_WIKI",
+    "title": "Royal Torturer — Blox Cards Wiki",
+    "url": "https://blox-cards.fandom.com/wiki/Royal_Torturer?oldid=129447",
+    "revision": "129447",
+    "updated_at": "2026-12-13T13:53:46Z",
+    "observed_at": null,
+    "checked_on": "2026-12-14",
+    "locator": "Main card table, page 39162; pinned revision read through the MediaWiki API.",
+    "content_sha256": "84e94f7dd010470d1af4abab43b8d367e501a8a22684f9787ea5d7ae40e5fff3"
+  },
+  "game_version": null,
+  "verification": "DOCUMENTED_NOT_LIVE_VERIFIED",
+  "claims": [
+    {
+      "field": "costs_raw",
+      "value": "1C 3R",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "color",
+      "value": "Red",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rarity",
+      "value": "Common",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.health",
+      "value": 400,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.power",
+      "value": 650,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rules.summary",
+      "value": "Its cast trigger adds 4 Debt to each player.",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "source.categories",
+      "value": [
+        "Demon Wars",
+        "Demon Wars Act 2: Mediaeval Clash"
+      ],
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    }
+  ],
+  "card_links": [
+    {
+      "card_id": "card-f9dcd6e6ee9c7cc0",
+      "definition_id": "card-f9dcd6e6ee9c7cc0@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    }
+  ],
+  "artifacts": [],
+  "supersedes": [],
+  "limitations": [
+    "Community documentation is not an official ruling or observed execution.",
+    "The revision timestamp dates the wiki edit, not a game patch or release. A latest page may preserve prerelease or outdated information.",
+    "Source identity links are candidates; no source snapshot, card status, ownership or legality is changed.",
+    "The wiki value is 4 Debt per player; the pinned snapshot value is 3."
+  ],
+  "comparison_note": "The November source lists Uncommon, 500/400 and 3 Debt per player. The wiki lists Common, 400/650 and 4 Debt per player. This comparison identifies documentation differences, not an official patch date."
+}

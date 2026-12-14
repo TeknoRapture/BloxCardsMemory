@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0.0",
+  "id": "evidence-wiki-stud-debt-r128061",
+  "subject": {
+    "kind": "card",
+    "name": "Stud Debt"
+  },
+  "source": {
+    "authority": "COMMUNITY_WIKI",
+    "title": "Stud Debt — Blox Cards Wiki",
+    "url": "https://blox-cards.fandom.com/wiki/Stud_Debt?oldid=128061",
+    "revision": "128061",
+    "updated_at": "2026-09-07T10:00:58Z",
+    "observed_at": null,
+    "checked_on": "2026-12-14",
+    "locator": "Main card table, page 38601; pinned revision read through the MediaWiki API.",
+    "content_sha256": "0d7fed2514a33682dbf3404355b9bc57620fa4c3c100612fa7b09c95f58587ac"
+  },
+  "game_version": null,
+  "verification": "DOCUMENTED_NOT_LIVE_VERIFIED",
+  "claims": [
+    {
+      "field": "costs_raw",
+      "value": "N/A (Scales with how much debt you have)",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "color",
+      "value": "Colourless",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rarity",
+      "value": "Token",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.health",
+      "value": null,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.power",
+      "value": null,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rules.summary",
+      "value": "The token tracks owed studs through its cost. Allied fighter generation repays the amount first; repayment removes the token. At its controller's endstep, an amount of at least 10 is described as obliterating the baseplate.",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "source.categories",
+      "value": [
+        "Demon Wars",
+        "Demon Wars Act 1: The Conquerors",
+        "Tokens"
+      ],
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "card_type",
+      "value": "ACTION",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    }
+  ],
+  "card_links": [
+    {
+      "card_id": "card-7cd505f444fb2a28",
+      "definition_id": "card-7cd505f444fb2a28@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    }
+  ],
+  "artifacts": [],
+  "supersedes": [],
+  "limitations": [
+    "Community documentation is not an official ruling or observed execution.",
+    "The revision timestamp dates the wiki edit, not a game patch or release. A latest page may preserve prerelease or outdated information.",
+    "Source identity links are candidates; no source snapshot, card status, ownership or legality is changed.",
+    "The page is last revised in September; retrieval in December does not demonstrate a December live rules check. Its separate baseplate-removal tip is a community suggestion, not a tested rules result."
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0.0",
+  "id": "evidence-wiki-lowly-squire-r129449",
+  "subject": {
+    "kind": "card",
+    "name": "Lowly Squire"
+  },
+  "source": {
+    "authority": "COMMUNITY_WIKI",
+    "title": "Lowly Squire — Blox Cards Wiki",
+    "url": "https://blox-cards.fandom.com/wiki/Lowly_Squire?oldid=129449",
+    "revision": "129449",
+    "updated_at": "2026-12-13T14:33:40Z",
+    "observed_at": null,
+    "checked_on": "2026-12-14",
+    "locator": "Main card table, page 39058; pinned revision read through the MediaWiki API.",
+    "content_sha256": "9c0f13a4a10534d2ec5d542fe8384800bd2728681f1e9a166eaf32977f852d76"
+  },
+  "game_version": null,
+  "verification": "DOCUMENTED_NOT_LIVE_VERIFIED",
+  "claims": [
+    {
+      "field": "costs_raw",
+      "value": "2R",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "color",
+      "value": "Red",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rarity",
+      "value": "Common",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.health",
+      "value": 400,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.power",
+      "value": 400,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rules.summary",
+      "value": "On cast, searches for a deck card whose cost contains exactly three Red and gives its controller 10 Debt.",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "source.categories",
+      "value": [
+        "Demon Wars",
+        "Demon Wars Act 2: Mediaeval Clash"
+      ],
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    }
+  ],
+  "card_links": [
+    {
+      "card_id": "card-9b2915bd8250f068",
+      "definition_id": "card-9b2915bd8250f068@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    }
+  ],
+  "artifacts": [],
+  "supersedes": [],
+  "limitations": [
+    "Community documentation is not an official ruling or observed execution.",
+    "The revision timestamp dates the wiki edit, not a game patch or release. A latest page may preserve prerelease or outdated information.",
+    "Source identity links are candidates; no source snapshot, card status, ownership or legality is changed.",
+    "Exactly three Red is a constraint on the Red component as written; this source does not prove that the entire cost must consist only of Red."
+  ]
+}

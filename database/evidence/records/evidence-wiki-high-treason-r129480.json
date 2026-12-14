@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0.0",
+  "id": "evidence-wiki-high-treason-r129480",
+  "subject": {
+    "kind": "card",
+    "name": "High Treason"
+  },
+  "source": {
+    "authority": "COMMUNITY_WIKI",
+    "title": "High Treason — Blox Cards Wiki",
+    "url": "https://blox-cards.fandom.com/wiki/High_Treason?oldid=129480",
+    "revision": "129480",
+    "updated_at": "2026-12-13T17:14:51Z",
+    "observed_at": null,
+    "checked_on": "2026-12-14",
+    "locator": "Main card table, page 39167; pinned revision read through the MediaWiki API.",
+    "content_sha256": "ddffc19ca7429f5301c61c33ac58e818c87c036321b027f7fdc89a9e3726345b"
+  },
+  "game_version": null,
+  "verification": "DOCUMENTED_NOT_LIVE_VERIFIED",
+  "claims": [
+    {
+      "field": "costs_raw",
+      "value": "3R",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "color",
+      "value": "Red",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rarity",
+      "value": "Rare",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.health",
+      "value": null,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.power",
+      "value": null,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rules.summary",
+      "value": "The action inflicts 1300 damage on one selected fighter and adds 13 Debt to its caster.",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "source.categories",
+      "value": [
+        "Demon Wars",
+        "Demon Wars Act 2: Mediaeval Clash"
+      ],
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "card_type",
+      "value": "ACTION",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    }
+  ],
+  "card_links": [
+    {
+      "card_id": "card-38732712b9f4d7f1",
+      "definition_id": "card-38732712b9f4d7f1@66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+      "identity_match": "DISPLAY_NAME_CANDIDATE"
+    }
+  ],
+  "artifacts": [],
+  "supersedes": [],
+  "limitations": [
+    "Community documentation is not an official ruling or observed execution.",
+    "The revision timestamp dates the wiki edit, not a game patch or release. A latest page may preserve prerelease or outdated information.",
+    "Source identity links are candidates; no source snapshot, card status, ownership or legality is changed.",
+    "The 13-Debt claim agrees with the snapshot prose but does not resolve the snapshot operation table's conflicting value of 8 through observed execution."
+  ],
+  "comparison_note": "The wiki's 13 Debt agrees with the November prose but does not settle the snapshot operation table's conflicting value of 8. No execution trace was obtained."
+}

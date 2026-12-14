@@ -18,48 +18,72 @@ def parse_deck(text):
     return counts
 
 
-def validate_inventory(inventory):
-    if inventory.get("coverage") not in {"unknown", "partial", "complete"} or not isinstance(inventory.get("cards"), list):
+def validate_inventory(inventory, records=None):
+    """Validate every entry; return canonical quantities when records are supplied.
+
+    A complete inventory may imply zero for an omitted identity only after all
+    supplied identities have resolved. Unknown IDs must not silently look like
+    omissions. Without a catalogue this performs structural validation only.
+    """
+    if not isinstance(inventory, dict) or inventory.get("coverage") not in ("unknown", "partial", "complete") or not isinstance(inventory.get("cards"), list):
         raise ValueError("Inventory requires coverage unknown/partial/complete and a cards list")
+    by_id = {}
+    if records is not None:
+        for record in records:
+            by_id.setdefault(record["id"], []).append(record)
     quantities = {}
     for entry in inventory["cards"]:
         if not isinstance(entry, dict):
             raise ValueError("Inventory entries must be objects")
-        identity = entry.get("card_id") or entry.get("id") or entry.get("source_key")
+        for selector in ("card_id", "id", "source_key", "library"):
+            if selector in entry and (not isinstance(entry[selector], str) or not entry[selector].strip()):
+                raise ValueError("Inventory " + selector + " must be a nonempty string")
+        explicit_id = entry.get("card_id") or entry.get("id")
+        source_key = entry.get("source_key")
+        library = entry.get("library")
+        label = explicit_id or source_key
         quantity = entry.get("quantity")
-        if not isinstance(identity, str) or not identity.strip():
+        if not label:
             raise ValueError("Inventory entry requires a card identity")
+        if entry.get("card_id") and entry.get("id") and entry["card_id"] != entry["id"]:
+            raise ValueError("Conflicting inventory card_id and id selectors")
         if not isinstance(quantity, int) or isinstance(quantity, bool) or quantity < 0:
-            raise ValueError("Inventory quantity must be a nonnegative integer for " + identity)
+            raise ValueError("Inventory quantity must be a nonnegative integer for " + label)
+        if records is None:
+            # Different library-qualified keys are distinct until resolved.
+            identity = ("card_id", explicit_id) if explicit_id else ("source_key", library, source_key)
+        elif explicit_id:
+            candidates = by_id.get(explicit_id, [])
+            if not candidates:
+                raise ValueError("Unknown inventory card_id: " + explicit_id)
+            if not any((source_key is None or record["source_key"] == source_key)
+                       and (library is None or record["library"] == library) for record in candidates):
+                raise ValueError("Inventory selectors disagree for " + explicit_id)
+            identity = explicit_id
+        else:
+            identities = {record["id"] for record in records if record["source_key"] == source_key
+                          and (library is None or record["library"] == library)}
+            if len(identities) != 1:
+                raise ValueError("Inventory source_key must resolve to one identity; use card_id or qualify its library: " + source_key)
+            identity = next(iter(identities))
         if identity in quantities and quantities[identity] != quantity:
-            raise ValueError("Conflicting inventory quantities for " + identity)
+            raise ValueError("Conflicting inventory quantities for " + label)
         quantities[identity] = quantity
+    return quantities if records is not None else None
 
 
 def inventory_quantity(inventory, record, records=None):
-    known = []
-    for entry in inventory.get("cards", []):
-        identity = entry.get("card_id") or entry.get("id")
-        if not identity and entry.get("source_key"):
-            candidates = [r for r in (records or []) if r["source_key"] == entry["source_key"] and (not entry.get("library") or r["library"] == entry["library"])]
-            identities = {r["id"] for r in candidates}
-            if len(identities) != 1:
-                raise ValueError("Inventory source_key must resolve to one identity; use card_id or qualify its library: " + entry["source_key"])
-            identity = next(iter(identities))
-        if identity == record["id"]:
-            quantity = entry.get("quantity")
-            if isinstance(quantity, int) and not isinstance(quantity, bool) and quantity >= 0:
-                known.append(quantity)
-    if known:
-        if len(set(known)) != 1:
-            raise ValueError("Conflicting inventory quantities for " + record["source_key"])
-        return known[0]
-    return 0 if inventory.get("coverage") == "complete" else None
+    if records is None:
+        raise ValueError("Inventory quantity lookup requires the card catalogue")
+    quantities = validate_inventory(inventory, records)
+    if record["id"] not in {item["id"] for item in records}:
+        raise ValueError("Unknown card identity for inventory lookup: " + record["id"])
+    return quantities.get(record["id"], 0 if inventory["coverage"] == "complete" else None)
 
 
 def inspect_deck(counts, records, inventory=None, source_keys=False):
     if inventory is not None:
-        validate_inventory(inventory)
+        quantities = validate_inventory(inventory, records)
     rows = []
     resolved = {}
     for name, copies in sorted(counts.items(), key=lambda x: x[0].casefold()):
@@ -80,7 +104,7 @@ def inspect_deck(counts, records, inventory=None, source_keys=False):
         rows.append(row)
     if inventory is not None:
         for row, record in resolved.values():
-            owned = inventory_quantity(inventory, record, records)
+            owned = quantities.get(record["id"], 0 if inventory["coverage"] == "complete" else None)
             row["owned"] = owned
             row["shortfall"] = None if owned is None else max(0, row["copies"] - owned)
             row["ownership_status"] = "unknown" if owned is None else "quantity_recorded"

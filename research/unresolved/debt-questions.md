@@ -1,5 +1,7 @@
 # Debt verification queue
 
+**Continuation evidence:** [Twenty-one dated community card revisions](../findings/current-evidence-2026-12-14.md) provide competing descriptions, including a 13-Debt High Treason claim. They do not resolve live execution. Tekno's [full rainbow export](../../decks/event/README.md) has been recovered; the red list and three rainbow rules remain missing.
+
 **Scope:** unresolved questions raised by the 2026-12-14 inspection of the unofficial [pinned source snapshot](https://github.com/I0MU/BloxCards/tree/66ae8cd9918e49832b5abc569bf9a9c0d27fe529). Open items must not be promoted into verified live rules.
 
 ## Source conflicts
@@ -26,7 +28,7 @@
 
 ## Matchup and ownership gaps
 
-- Complete current event deck exports for both factions are needed. The available conversation excerpt is truncated and must not be reconstructed from guesses.
+- The full red event export is still needed. Tekno's complete supplied rainbow export is preserved, while its status as the official unmodified precon and its live legality remain unverified.
 - Separate confirmed card ownership, copies owned and acquisition costs for Tekno and Xavier. A deck export is evidence about that deck, not an exhaustive inventory.
 - Identify actual zero-cost or alternate-cost routes in played games. Record whether each action was a paid cast, an alternate-cost cast or a summon from another zone.
 - Validate candidate counters against the event's real restrictions before recommending a purchase or deck change.

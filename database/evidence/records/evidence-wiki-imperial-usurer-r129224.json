@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0.0",
+  "id": "evidence-wiki-imperial-usurer-r129224",
+  "subject": {
+    "kind": "card",
+    "name": "Imperial Usurer"
+  },
+  "source": {
+    "authority": "COMMUNITY_WIKI",
+    "title": "Imperial Usurer — Blox Cards Wiki",
+    "url": "https://blox-cards.fandom.com/wiki/Imperial_Usurer?oldid=129224",
+    "revision": "129224",
+    "updated_at": "2026-11-30T05:49:31Z",
+    "observed_at": null,
+    "checked_on": "2026-12-14",
+    "locator": "Main card table, page 39071; pinned revision read through the MediaWiki API.",
+    "content_sha256": "039d043880054547eddca1f3a93b2b053b4c26acf7e449a2d66a4915c275c8dd"
+  },
+  "game_version": null,
+  "verification": "DOCUMENTED_NOT_LIVE_VERIFIED",
+  "claims": [
+    {
+      "field": "costs_raw",
+      "value": "1W 1B 1G",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "color",
+      "value": "Yellow",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rarity",
+      "value": "Common",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.health",
+      "value": 400,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "stats.power",
+      "value": 400,
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "rules.summary",
+      "value": "At its controller's endstep, resets its own stats.",
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    },
+    {
+      "field": "source.categories",
+      "value": [
+        "Demon Wars",
+        "Demon Wars Act 2: Mediaeval Clash"
+      ],
+      "basis": "DOCUMENT_TEXT",
+      "confidence": "HIGH"
+    }
+  ],
+  "card_links": [],
+  "artifacts": [],
+  "supersedes": [],
+  "limitations": [
+    "Community documentation is not an official ruling or observed execution.",
+    "The revision timestamp dates the wiki edit, not a game patch or release. A latest page may preserve prerelease or outdated information.",
+    "Source identity links are candidates; no source snapshot, card status, ownership or legality is changed.",
+    "The printed cost uses W: 1W 1B 1G. Its meaning has not been normalized or silently corrected."
+  ]
+}

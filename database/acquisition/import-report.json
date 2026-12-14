@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "commit": "66ae8cd9918e49832b5abc569bf9a9c0d27fe529",
+  "output": "database/acquisition/i0mu-66ae8cd-quests.json",
+  "output_sha256": "2a2073fbe044f7fd23d0eacdedea79a3a7baf3174537e208bd90f4d3c759e6cf",
+  "quest_count": 16,
+  "verified_input_blobs": [
+    {
+      "path": "ReplicatedStorage/Quest/AllSpecialQuests.lua",
+      "blob_sha": "a24cb0e926d3183abfa308d8bc59801c2033b65e"
+    },
+    {
+      "path": "ReplicatedStorage/Quest/AllQuests.lua",
+      "blob_sha": "31b2eb32aaad0e543fea869bd4b209122f9fb689"
+    }
+  ]
+}

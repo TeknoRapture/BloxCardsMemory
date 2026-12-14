@@ -7,3 +7,7 @@ This project publishes original research, factual metadata, identifiers, source 
 Do not add a license purporting to license someone else's source. Before incorporating a third-party implementation, full card-text corpus, or assets, establish its applicable license or other permission and record the evidence here. No permission request has been sent to maintainers.
 
 The imported metadata is a research aid. This document records the project's conservative reuse choice; it is not a legal determination about all possible uses.
+
+## Continuation sources
+
+The wiki evidence ledger contains factual fields, short original ability summaries, permanent revision links and wikitext hashes. Complete article text and downloaded images remain outside the repository in ignored cache. Image-file existence is recorded as a research lead without republishing the image or inferring its rules. This pass does not establish redistribution rights for bulk wiki prose or artwork. The preserved rainbow deck export is user-provided project data.
